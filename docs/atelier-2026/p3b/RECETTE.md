@@ -26,8 +26,12 @@
 | G242 | PASS | Trois captures réelles et neuf combinaisons de taille d’écran et thème. |
 | G243 | PASS | Navigation clavier, zone de défilement nommée et focalisable; vérifications incomplètes conservées et contrôle ciblé du contraste de la marque. La recette ne couvre pas tous les lecteurs d’écran. |
 | G244 | PASS | [Protocole proposé à l’établissement](EXPERIMENTATION.md), sans expérimentation élève revendiquée. |
-| G245 | À CONFIRMER | Publication et vérification depuis GitHub du paquet de revue expurgé. |
+| G245 | PASS | Dossier expurgé vérifié en téléchargement anonyme. Voir l’attestation de transfert ci-dessous. |
 
 ## Décision proposée à la revue
 
 Soumettre le moteur à la revue P3-B avec les réserves R13 et G161 maintenues. La recette qualifie les trois laboratoires synthétiques et l’oracle de leurs contrats; elle ne mesure aucun bénéfice scolaire. Autoriser une phase P3-C uniquement après décision de revue. Les programmes de référence du corpus officiel et les preuves privées restent exclus du transfert.
+
+## Attestation de transfert
+
+Les 32 fichiers du commit public `8f939063e58547a60c336a5fbdd5a1f0842e077c` ont répondu HTTP 200 sans authentification et ont été comparés octet pour octet avec le paquet audité. L’ascendance est limitée à la revue publique P3-A-R. Les 308 fichiers protégés conservent leurs empreintes. Le contrôle GitHub a retrouvé `main` à `5f058924130b44cb2d6a9a8576a0dd68e37ce3a0`, Pages configuré sur `main` et aucune exécution Actions sur `revue-p3b`. [Dossier public](https://github.com/darksathili-jpg/soutien_NSI/tree/revue-p3b/docs/atelier-2026/p3b)
