@@ -1,0 +1,287 @@
+[
+  {
+    "schema_version": "1.1.0",
+    "id": "rle",
+    "titre": "Suites bornées",
+    "diffusion": "synthetique",
+    "references": [
+      "../p3a/INSTITUTION.md",
+      "../p3a/SCIENCES.md"
+    ],
+    "questions": [
+      {
+        "id": 1,
+        "source": {
+          "nature": "synthetique",
+          "reference": "lab/rle.py"
+        },
+        "contrat": "Prédire la longueur restituée pour une suite de 254 à 511 symboles.",
+        "modes": [
+          "apprentissage"
+        ],
+        "objectifs": [
+          "Distinguer longueur observée et compteur stocké."
+        ],
+        "capacites": [
+          "P-SPEC",
+          "T-BUG"
+        ],
+        "competences": [
+          "P",
+          "A",
+          "C",
+          "O"
+        ],
+        "aides": [
+          {
+            "niveau": 1,
+            "texte": "Choisir la longueur voisine de la borne.",
+            "demande_explicite": true,
+            "modes": [
+              "apprentissage"
+            ]
+          },
+          {
+            "niveau": 2,
+            "texte": "Comparer le compteur stocké à la longueur initiale.",
+            "demande_explicite": true,
+            "modes": [
+              "apprentissage"
+            ]
+          }
+        ],
+        "tests": [
+          {
+            "id": "execution",
+            "categorie": "frontiere",
+            "type": "automatique",
+            "consigne": "Comparer le résultat au contrat versionné.",
+            "modes": [
+              "apprentissage"
+            ],
+            "oracle": {
+              "contrat": "contrats-v1.json",
+              "cas": "suite-bornee"
+            }
+          }
+        ],
+        "oral": [
+          "Quel effet produit le passage de 255 à 256 ?"
+        ],
+        "auto_explication": [
+          "Quel effet produit le passage de 255 à 256 ?"
+        ],
+        "transfert": [
+          "Reprendre avec une borne de 15."
+        ],
+        "laboratoire": {
+          "id": "rle",
+          "modes": [
+            "apprentissage"
+          ]
+        },
+        "diagnostics": [
+          {
+            "observation": "Écart sur le cas exécuté.",
+            "limite": "Le cas ne suffit pas à identifier la cause.",
+            "suite": "Construire un contre-exemple plus court.",
+            "test": "execution",
+            "modes": [
+              "apprentissage"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schema_version": "1.1.0",
+    "id": "references",
+    "titre": "Sommets et références",
+    "diffusion": "synthetique",
+    "references": [
+      "../p3a/INSTITUTION.md",
+      "../p3a/SCIENCES.md"
+    ],
+    "questions": [
+      {
+        "id": 1,
+        "source": {
+          "nature": "synthetique",
+          "reference": "lab/references.py"
+        },
+        "contrat": "Prédire les coordonnées lues par une face après remplacement d'un sommet.",
+        "modes": [
+          "apprentissage"
+        ],
+        "objectifs": [
+          "Distinguer l'objet référencé de sa position dans une liste."
+        ],
+        "capacites": [
+          "T-OBJ",
+          "T-BUG"
+        ],
+        "competences": [
+          "P",
+          "A",
+          "C",
+          "O"
+        ],
+        "aides": [
+          {
+            "niveau": 1,
+            "texte": "Dessiner deux liens vers le sommet.",
+            "demande_explicite": true,
+            "modes": [
+              "apprentissage"
+            ]
+          },
+          {
+            "niveau": 2,
+            "texte": "Suivre l'identité des deux sommets avant et après.",
+            "demande_explicite": true,
+            "modes": [
+              "apprentissage"
+            ]
+          }
+        ],
+        "tests": [
+          {
+            "id": "execution",
+            "categorie": "frontiere",
+            "type": "automatique",
+            "consigne": "Comparer le résultat au contrat versionné.",
+            "modes": [
+              "apprentissage"
+            ],
+            "oracle": {
+              "contrat": "contrats-v1.json",
+              "cas": "partage-remplacement"
+            }
+          }
+        ],
+        "oral": [
+          "Quel objet lit la face ?"
+        ],
+        "auto_explication": [
+          "Quel objet lit la face ?"
+        ],
+        "transfert": [
+          "Ajouter une seconde face qui partage le sommet."
+        ],
+        "laboratoire": {
+          "id": "references",
+          "modes": [
+            "apprentissage"
+          ]
+        },
+        "diagnostics": [
+          {
+            "observation": "Écart sur le cas exécuté.",
+            "limite": "Le cas ne suffit pas à identifier la cause.",
+            "suite": "Construire un contre-exemple plus court.",
+            "test": "execution",
+            "modes": [
+              "apprentissage"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schema_version": "1.1.0",
+    "id": "sql",
+    "titre": "Consultations fictives",
+    "diffusion": "synthetique",
+    "references": [
+      "../p3a/INSTITUTION.md",
+      "../p3a/SCIENCES.md"
+    ],
+    "questions": [
+      {
+        "id": 1,
+        "source": {
+          "nature": "synthetique",
+          "reference": "lab/sql.py"
+        },
+        "contrat": "Prédire les événements retenus pour une date et un motif donnés.",
+        "modes": [
+          "apprentissage"
+        ],
+        "objectifs": [
+          "Relier l'identifiant de l'animal à la bonne table et appliquer le filtre."
+        ],
+        "capacites": [
+          "T-SQL",
+          "P-TABLE"
+        ],
+        "competences": [
+          "P",
+          "A",
+          "C",
+          "O"
+        ],
+        "aides": [
+          {
+            "niveau": 1,
+            "texte": "Comparer un événement exactement à la date frontière.",
+            "demande_explicite": true,
+            "modes": [
+              "apprentissage"
+            ]
+          },
+          {
+            "niveau": 2,
+            "texte": "Distinguer chaque filtre et le prédicat de jointure.",
+            "demande_explicite": true,
+            "modes": [
+              "apprentissage"
+            ]
+          }
+        ],
+        "tests": [
+          {
+            "id": "execution",
+            "categorie": "frontiere",
+            "type": "automatique",
+            "consigne": "Comparer le résultat au contrat versionné.",
+            "modes": [
+              "apprentissage"
+            ],
+            "oracle": {
+              "contrat": "contrats-v1.json",
+              "cas": "jointure-frontiere"
+            }
+          }
+        ],
+        "oral": [
+          "Que change une condition non stricte ?"
+        ],
+        "auto_explication": [
+          "Que change une condition non stricte ?"
+        ],
+        "transfert": [
+          "Transférer le raisonnement à un catalogue d'emprunts."
+        ],
+        "laboratoire": {
+          "id": "sql",
+          "modes": [
+            "apprentissage"
+          ]
+        },
+        "diagnostics": [
+          {
+            "observation": "Écart sur le cas exécuté.",
+            "limite": "Le cas ne suffit pas à identifier la cause.",
+            "suite": "Construire un contre-exemple plus court.",
+            "test": "execution",
+            "modes": [
+              "apprentissage"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

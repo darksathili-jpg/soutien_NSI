@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "cas": {
+    "partage-remplacement": {
+      "laboratoire": "references",
+      "donnees": {"operation": "remplacer", "positions": [2, 7, 9]},
+      "attendu": {"partage": [false, false], "meme_instance_faces": true, "remplace": true}
+    },
+    "partage-mutation": {
+      "laboratoire": "references",
+      "donnees": {"operation": "modifier", "positions": [4, 4, 0]},
+      "attendu": {"partage": [true, true], "meme_instance_faces": true, "remplace": false}
+    },
+    "suite-bornee": {
+      "laboratoire": "rle",
+      "donnees": {"bits": 2, "pixels": [2, 2, 2, 2, 1, 1]},
+      "attendu": {"couples": [[4, 2], [2, 1]], "stockes": [[3, 2], [2, 1]], "sortie": [2, 2, 2, 1, 1], "identique": false}
+    },
+    "suite-vide": {
+      "laboratoire": "rle",
+      "donnees": {"bits": 8, "pixels": []},
+      "attendu": {"couples": [], "stockes": [], "sortie": [], "identique": true}
+    },
+    "jointure-frontiere": {
+      "laboratoire": "sql",
+      "donnees": {"objets": [["A", "science"], ["B", "arts"]], "emprunts": [["N1", "A", 6], ["N2", "A", 8], ["N3", "A", 8], ["N4", "B", 8]]},
+      "attendu": {"colonnes": ["code", "jour"], "lignes": [["N2", 8], ["N3", 8]]}
+    },
+    "jointure-vide": {
+      "laboratoire": "sql",
+      "donnees": {"objets": [["A", "science"], ["B", "arts"]], "emprunts": [["N1", "A", 6], ["N2", "B", 8]]},
+      "attendu": {"colonnes": ["code", "jour"], "lignes": []}
+    }
+  }
+}

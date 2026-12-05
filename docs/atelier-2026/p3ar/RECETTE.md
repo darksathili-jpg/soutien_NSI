@@ -1,0 +1,25 @@
+# Barrières P3-A-R
+
+| Barrière | Statut | Éléments de recette |
+|---|---|---|
+| R01 | PASS | Rejeu du portail 2025, du prototype P3-A et de son schéma, du guide P2-G et du cycle de vie P2-H. Aucun changement dans le socle. G161 reste BLOCKED. |
+| R02 | PASS | 308 SHA-256 de fichiers protégés et 79 SHA-256 du kit P0 vérifiés. Dossier de révision seul ajouté. |
+| R03 | PASS | Liste de sommets, deux assemblages et distinction entre remplacement et mutation en Python. |
+| R04 | PASS | Compteurs d’identité et comparaisons `is` exercés dans le vrai Worker Pyodide sur deux cas de partage. |
+| R05 | PASS | Encodage RLE, représentation bornée, décodage et comparaison effectivement exécutés dans Python. |
+| R06 | PASS | Requêtes et plan réels, SQLite 3.39.0, frontière, doublons, résultat vide, jointure incorrecte et erreur SQL. |
+| R07 | PASS | Schéma v1.1 et tests négatifs sur la cohérence des modes, des identifiants et des références. |
+| R08 | PASS | Six oracles exécutés avec CPython et Pyodide, à partir du même contrat de test v1. |
+| R09 | PASS | Exclusion des références privées en diffusion synthétique et projection de simulation distincte, testée contre la reprise de sources d’apprentissage. |
+| R10 | PASS | Trois parcours automatisés avec prédiction, exécution, inspection, édition réelle, puis code changé pour une situation de transfert. Reprise après une exception Python. |
+| R11 | PASS | Hypothèse exigée avant affichage du programme. Indices à la demande et affichage progressif après la prédiction. |
+| R12 | PASS | Nouvelles données et nouveaux objectifs de transfert, testés avec un programme réellement modifié. |
+| R13 | PARTIEL | Trois thèmes, coloration Python et captures réelles. Indices MicroAlbert textuels. Aucun visuel MicroAlbert identifié et autorisé dans les ressources accessibles. |
+| R14 | PASS | Parcours clavier et focus vérifiés. Contrôles axe-core des neuf couples taille/thème, avec correction du focus de défilement. |
+| R15 | À CONFIRMER | Le contrôle concerne la branche GitHub de revue et l’accessibilité des documents publiés. |
+
+[Résultats de recette expurgés](recette/resultats.json) · [Clair](recette/references-clair.jpg) · [Sombre](recette/rle-sombre.jpg) · [Vidéoprojecteur](recette/sql-projecteur.jpg)
+
+## Décision proposée
+
+Soumettre la révision à la revue P3-A-R avec le visuel MicroAlbert comme réserve explicite. Aucun gain d’apprentissage n’a été mesuré auprès d’élèves. Les actions constatées et les essais synthétiques qualifient les mécanismes de travail, les résultats scientifiques et la recette d’interface. La phase P3-B reste à autoriser après la revue.

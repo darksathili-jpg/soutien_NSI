@@ -1,0 +1,398 @@
+{
+  "version": "156.0.8078.79",
+  "errors": [],
+  "external": [],
+  "parcours": [
+    {
+      "lab": "references",
+      "observation": "Avant\nRegistre des sommets\n[0] → #1 · x=4[1] → #2 · x=4[2] → #3 · x=0\nAssemblage 1\n[0] → #1 · x=4[1] → #2 · x=4\nAssemblage 2\n[0] → #3 · x=0[1] → #1 · x=4\nAprès\nRegistre des sommets\n[0] → #4 · x=8[1] → #2 · x=4[2] → #3 · x=0\nAssemblage 1\n[0] → #1 · x=4[1] → #2 · x=4\nAssemblage 2\n[0] → #3 · x=0[1] → #4 · x=8\n\nIdentité avec le sommet 0 après l’opération — assemblage 1 : non, assemblage 2 : oui. Les deux assemblages pointent vers la même instance : non."
+    },
+    {
+      "lab": "rle",
+      "observation": "Entrée · 19 pixels\n\n5 · 5 · 5 · 5 · 5 · 5 · 5 · 5 · 5 · 5 · 3 · 0 · 0 · 0 · 0 · 0 · 1 · 1 · 1\n\nRestitution · 19 pixels\n\n5 · 5 · 5 · 5 · 5 · 5 · 5 · 5 · 5 · 5 · 3 · 0 · 0 · 0 · 0 · 0 · 1 · 1 · 1\n\nCouples produits — compteur, valeur\nCompteur\tValeur\n10\t5\n1\t3\n5\t0\n3\t1\nCouples stockés — compteur, valeur\nCompteur\tValeur\n3\t5\n3\t5\n3\t5\n1\t5\n1\t3\n3\t0\n2\t0\n3\t1\n\nLa suite est reconstruite exactement."
+    },
+    {
+      "lab": "sql",
+      "observation": "Projection produite par la requête\nsection\tn\nhistoire\t2\nmusique\t1\nRequête et plan SQLite\n\n2 ligne(s). L’ordre est spécifié par ORDER BY lorsqu’il est présent."
+    }
+  ],
+  "formats": [
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    }
+  ],
+  "oracles": {
+    "partage-remplacement": {
+      "avant": [
+        [
+          {
+            "instance": 1,
+            "x": 2
+          },
+          {
+            "instance": 2,
+            "x": 7
+          },
+          {
+            "instance": 3,
+            "x": 9
+          }
+        ],
+        [
+          {
+            "instance": 1,
+            "x": 2
+          },
+          {
+            "instance": 2,
+            "x": 7
+          }
+        ],
+        [
+          {
+            "instance": 3,
+            "x": 9
+          },
+          {
+            "instance": 1,
+            "x": 2
+          }
+        ]
+      ],
+      "apres": [
+        [
+          {
+            "instance": 4,
+            "x": 6
+          },
+          {
+            "instance": 2,
+            "x": 7
+          },
+          {
+            "instance": 3,
+            "x": 9
+          }
+        ],
+        [
+          {
+            "instance": 1,
+            "x": 2
+          },
+          {
+            "instance": 2,
+            "x": 7
+          }
+        ],
+        [
+          {
+            "instance": 3,
+            "x": 9
+          },
+          {
+            "instance": 1,
+            "x": 2
+          }
+        ]
+      ],
+      "partage": [
+        false,
+        false
+      ],
+      "meme_instance_faces": true,
+      "remplace": true
+    },
+    "partage-mutation": {
+      "avant": [
+        [
+          {
+            "instance": 1,
+            "x": 4
+          },
+          {
+            "instance": 2,
+            "x": 4
+          },
+          {
+            "instance": 3,
+            "x": 0
+          }
+        ],
+        [
+          {
+            "instance": 1,
+            "x": 4
+          },
+          {
+            "instance": 2,
+            "x": 4
+          }
+        ],
+        [
+          {
+            "instance": 3,
+            "x": 0
+          },
+          {
+            "instance": 1,
+            "x": 4
+          }
+        ]
+      ],
+      "apres": [
+        [
+          {
+            "instance": 1,
+            "x": 8
+          },
+          {
+            "instance": 2,
+            "x": 4
+          },
+          {
+            "instance": 3,
+            "x": 0
+          }
+        ],
+        [
+          {
+            "instance": 1,
+            "x": 8
+          },
+          {
+            "instance": 2,
+            "x": 4
+          }
+        ],
+        [
+          {
+            "instance": 3,
+            "x": 0
+          },
+          {
+            "instance": 1,
+            "x": 8
+          }
+        ]
+      ],
+      "partage": [
+        true,
+        true
+      ],
+      "meme_instance_faces": true,
+      "remplace": false
+    },
+    "suite-bornee": {
+      "original": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "couples": [
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "stockes": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "sortie": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "identique": false
+    },
+    "suite-vide": {
+      "original": [],
+      "couples": [],
+      "stockes": [],
+      "sortie": [],
+      "identique": true
+    },
+    "jointure-frontiere": {
+      "colonnes": [
+        "code",
+        "jour"
+      ],
+      "lignes": [
+        [
+          "N2",
+          8
+        ],
+        [
+          "N3",
+          8
+        ]
+      ],
+      "tronque": false,
+      "sqlite": "3.39.0",
+      "requete": "SELECT e.code, e.jour\nFROM emprunts AS e\nJOIN objets AS o ON e.objet = o.code\nWHERE o.section = 'science' AND e.jour > 6\nORDER BY e.jour, e.code",
+      "plan": [
+        "SCAN e",
+        "SEARCH o USING INDEX sqlite_autoindex_objets_1 (code=?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    },
+    "jointure-vide": {
+      "colonnes": [
+        "code",
+        "jour"
+      ],
+      "lignes": [],
+      "tronque": false,
+      "sqlite": "3.39.0",
+      "requete": "SELECT e.code, e.jour\nFROM emprunts AS e\nJOIN objets AS o ON e.objet = o.code\nWHERE o.section = 'science' AND e.jour > 6\nORDER BY e.jour, e.code",
+      "plan": [
+        "SCAN e",
+        "SEARCH o USING INDEX sqlite_autoindex_objets_1 (code=?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    }
+  },
+  "sql": {
+    "multiensemble": [
+      [
+        8
+      ],
+      [
+        8
+      ]
+    ],
+    "distinct": [
+      [
+        8
+      ]
+    ],
+    "jointure-incorrecte": [],
+    "erreur": "erreur SQLite attendue"
+  },
+  "regression": {
+    "p1": "Portail 2025 et 2026 rejoué",
+    "p3a": "Schéma et maquettes d'origine rejoués",
+    "p2g": "Guide natif et capture existante rejoués",
+    "p2h": "Cycle de vie, suppression par transition et délai URL rejoués"
+  },
+  "integrite": {
+    "fichiers_2025": 308,
+    "originaux_p0": 79,
+    "g161": "BLOCKED"
+  },
+  "interruption": {
+    "cas": "exception Python intentionnelle",
+    "observation": "programme conservé puis corrigé et exécuté"
+  }
+}
