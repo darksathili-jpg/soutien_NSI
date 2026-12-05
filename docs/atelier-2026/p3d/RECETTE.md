@@ -26,6 +26,12 @@
 | G292 | PASS | Trois captures et neuf combinaisons de format/thème dans Chromium. |
 | G293 | PASS | Commandes clavier, alternative textuelle du graphe, contrastes et résultats axe-core détaillés. |
 | G294 | PASS | Corpus Python, états réels et variantes exécutés. Aucun effet auprès d’élèves n’est revendiqué. |
-| G295 | À CONFIRMER | [Décision](DECISION.md). Vérification GitHub du paquet de revue en attente. |
+| G295 | PASS | [Décision](DECISION.md) et vérification GitHub décrite ci-dessous. |
 
 R13 demeure PARTIEL. G161 demeure BLOCKED. Les campagnes historiques du socle P2-H restent traçables; le stockage et le moteur du socle n’ont pas été modifiés.
+
+## Attestation de transfert
+
+Le commit de revue est issu de la branche publique auditée P3-C. Les 66 ajouts sont confinés au dossier P3-D. Les empreintes des fichiers ajoutés et des 525 objets de l’historique de base ont été contrôlées contre l’inventaire d’exclusion. Les 308 empreintes de 2025 correspondent. Le relevé détaillé des 79 originaux est conservé dans l’espace privé.
+
+Les 66 fichiers de la livraison initiale ont été relus anonymement sur GitHub et comparés octet par octet. La référence de `main` est restée à `5f058924130b44cb2d6a9a8576a0dd68e37ce3a0`. GitHub Pages reste en mode historique sur `main` et GitHub Actions retourne zéro exécution pour `revue-p3d`. [Livraison initiale vérifiée](https://github.com/darksathili-jpg/soutien_NSI/commit/f22e482ecbb4654b75dd17bb7b09b7a5e68f3c8f)
