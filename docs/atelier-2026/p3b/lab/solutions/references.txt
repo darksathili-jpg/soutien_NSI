@@ -1,0 +1,5 @@
+Variante synthétique des deux assemblages.
+Dans la branche de remplacement, ces deux instructions créent une nouvelle instance puis modifient seulement le lien du second assemblage. Le premier conserve l’ancienne instance.
+
+sommets[0] = Sommet(sommets[0].x + 4)
+faces[1][1] = sommets[0]

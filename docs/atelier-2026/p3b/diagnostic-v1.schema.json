@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagnostic formatif Atelier NSI v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["code", "contrat", "observation", "attendu", "obtenu", "portee", "action"],
+  "properties": {
+    "code": {"enum": ["syntaxe", "exception", "dependance", "delai", "arret", "format", "precondition", "incorrect", "invariant", "conforme", "insuffisant"]},
+    "contrat": {"type": "string", "minLength": 1},
+    "observation": {"type": "string", "minLength": 1},
+    "attendu": {},
+    "obtenu": {},
+    "portee": {"type": "string", "minLength": 1},
+    "action": {"type": "string", "minLength": 1},
+    "cas": {"type": "integer", "minimum": 1}
+  }
+}

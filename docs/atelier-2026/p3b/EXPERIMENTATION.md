@@ -1,0 +1,9 @@
+# Protocole d’expérimentation à soumettre à l’établissement
+
+Question principale. Comparer le repérage d’un écart et sa justification avec un diagnostic descriptif seul ou avec des aides graduées disponibles à la demande. Les deux conditions conservent le même environnement Python, le même temps, un indice minimal de dépannage et l’accès final à une variante synthétique commentée.
+
+Préparer deux versions de difficulté comparable par laboratoire et contrebalancer contexte et ordre. Réaliser un prétest court avec des situations différentes, une session de travail, une tâche de transfert sans aide et, si possible, un rappel différé. Employer des situations synthétiques réellement distinctes des originaux. Les variantes sont testées avec des collègues avant toute utilisation en classe. Consigner l’autorisation institutionnelle et les modalités d’information, d’accès et de retrait applicables.
+
+Mesure principale proposée. Faire évaluer à l’aveugle par deux correcteurs la capacité à justifier un cas discriminant sur la tâche de transfert, avec une grille définie avant l’essai. Mesures secondaires. Comparer reprise après erreur, distinction entre exception et écart fonctionnel, et révision argumentée de la prédiction. Mesurer l’accord entre correcteurs, signaler les données manquantes et publier des résultats agrégés. Les ouvertures d’aides peuvent renseigner l’usage du dispositif mais ne servent ni à noter, ni à inférer la compétence PACO ou l’autonomie.
+
+Risques et limites. Biais d’ordre, échanges entre élèves, écart d’expertise, effet de nouveauté et variabilité de la charge de lecture. Prévoir des consignes d’accessibilité et un parcours équivalent au clavier. Collecter le minimum de données et conserver localement les productions pseudonymisées pendant la durée convenue. La recette technique ne constitue pas cette expérimentation.

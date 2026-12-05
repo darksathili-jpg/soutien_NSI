@@ -1,0 +1,5 @@
+Variante synthétique du canal des balises.
+On peut envoyer chaque pixel séparément sous la forme [1, valeur]. Le compteur 1 est admissible pour toute capacité de l’exercice. Cette représentation est volontairement peu compacte. Placer l’affectation ci-dessous avant le décodage du stock, et conserver le décodage sur stockes.
+
+stockes = [[1, pixel] for pixel in entree]
+sortie = decoder(stockes)

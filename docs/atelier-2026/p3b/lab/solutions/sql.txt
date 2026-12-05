@@ -1,0 +1,9 @@
+Variante synthétique du centre de prêt.
+Regrouper les emprunts à partir du jour 12 par section. Le COUNT(*) conserve une contribution par emprunt. La clause ORDER BY fixe l’ordre.
+
+SELECT o.section, COUNT(*)
+FROM emprunts AS e
+JOIN objets AS o ON e.objet = o.code
+WHERE e.jour >= 12
+GROUP BY o.section
+ORDER BY o.section

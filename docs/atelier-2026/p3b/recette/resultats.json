@@ -1,0 +1,303 @@
+{
+  "version": "156.0.8078.79",
+  "reseau": [],
+  "erreurs": [],
+  "cas": [
+    {
+      "lab": "references",
+      "category": "conforme",
+      "diagnostic": "Contrat\nreferences v1\nObservation\nLe résultat est conforme sur les cas vérifiés.\nAttendu\nLes observations attendues pour ces cas.\nObtenu\n3 cas conformes.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nExpliquez pourquoi un cas différent pourrait encore être utile."
+    },
+    {
+      "lab": "references",
+      "category": "exception",
+      "diagnostic": "Contrat\nreferences v1\nObservation\nLe programme s’est interrompu pendant son exécution.\nAttendu\nUne exécution qui produit un résultat.\nObtenu\nCas 1, ligne 1 : ValueError: intentionnel\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nIsolez le plus petit cas qui provoque le même message."
+    },
+    {
+      "lab": "references",
+      "category": "format",
+      "diagnostic": "Contrat\nRéférences v1\nObservation\nLe résultat ne suit pas le contrat de représentation.\nAttendu\nUne observation structurée exploitable.\nObtenu\n[]\nPortée\nÉcart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nVérifiez les clés, les types et la structure de resultat."
+    },
+    {
+      "lab": "references",
+      "category": "syntaxe",
+      "diagnostic": "Contrat\nreferences v1\nObservation\nLe programme a été refusé à la compilation.\nAttendu\nUn programme Python compilable.\nObtenu\nLigne 1 : invalid syntax\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nRelevez la ligne signalée et lisez aussi la précédente."
+    },
+    {
+      "lab": "references",
+      "category": "conforme",
+      "diagnostic": "Contrat\nreferences v1\nObservation\nLe résultat est conforme sur les cas vérifiés.\nAttendu\nLes observations attendues pour ces cas.\nObtenu\n3 cas conformes.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nExpliquez pourquoi un cas différent pourrait encore être utile."
+    },
+    {
+      "lab": "references",
+      "category": "delai",
+      "diagnostic": "Contrat\nreferences v1\nObservation\nLe délai de cette phase est dépassé.\nAttendu\nUne réponse dans le délai.\nObtenu\nDélai de 6 secondes dépassé.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nRéduisez le cas d’essai et recherchez une opération qui se répète."
+    },
+    {
+      "lab": "references",
+      "category": "conforme",
+      "diagnostic": "Contrat\nreferences v1\nObservation\nLe résultat est conforme sur les cas vérifiés.\nAttendu\nLes observations attendues pour ces cas.\nObtenu\n3 cas conformes.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nExpliquez pourquoi un cas différent pourrait encore être utile."
+    },
+    {
+      "lab": "references",
+      "category": "conforme",
+      "diagnostic": "Contrat\nreferences v1\nObservation\nLe résultat est conforme sur les cas vérifiés.\nAttendu\nLes observations attendues pour ces cas.\nObtenu\n2 cas conformes.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nExpliquez pourquoi un cas différent pourrait encore être utile."
+    },
+    {
+      "lab": "rle",
+      "category": "incorrect",
+      "diagnostic": "Contrat\nRLE-stockage v1\nObservation\nLe résultat diffère du témoin indépendant.\nAttendu\n[2,2,2,2,2,2,2,2,5,5,1]\nObtenu\n[2,2,2,2,2,2,2,5,5,1]\nPortée\nÉcart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nComparez la longueur d’une seule suite avant et après stockage."
+    },
+    {
+      "lab": "rle",
+      "category": "precondition",
+      "diagnostic": "Contrat\nrle v1\nObservation\nL’entrée n’est pas dans le domaine.\nAttendu\nUne entrée respectant les préconditions.\nObtenu\nChoisissez de 1 à 8 bits.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nCorrigez les données, puis relancez."
+    },
+    {
+      "lab": "rle",
+      "category": "invariant",
+      "diagnostic": "Contrat\nRLE-stockage v1\nObservation\nLa sortie annoncée ne correspond pas au décodage des couples stockés.\nAttendu\n[2,2,2,2,2,2,2,5,5,1]\nObtenu\n[2,2,2,2,2,2,2,2,5,5,1]\nPortée\nÉcart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nDécodez uniquement la liste stockée sur un cas qui franchit la borne."
+    },
+    {
+      "lab": "rle",
+      "category": "conforme",
+      "diagnostic": "Contrat\nrle v1\nObservation\nLe résultat est conforme sur les cas vérifiés.\nAttendu\nLes observations attendues pour ces cas.\nObtenu\n4 cas conformes.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nExpliquez pourquoi un cas différent pourrait encore être utile."
+    },
+    {
+      "lab": "rle",
+      "category": "conforme",
+      "diagnostic": "Contrat\nrle v1\nObservation\nLe résultat est conforme sur les cas vérifiés.\nAttendu\nLes observations attendues pour ces cas.\nObtenu\n4 cas conformes.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nExpliquez pourquoi un cas différent pourrait encore être utile."
+    },
+    {
+      "lab": "sql",
+      "category": "conforme",
+      "diagnostic": "Contrat\nsql v1\nObservation\nLe résultat est conforme sur les cas vérifiés.\nAttendu\nLes observations attendues pour ces cas.\nObtenu\n3 cas conformes.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nExpliquez pourquoi un cas différent pourrait encore être utile."
+    },
+    {
+      "lab": "sql",
+      "category": "incorrect",
+      "diagnostic": "Contrat\nSQL-centre de prêt v1\nObservation\nLes tuples ou leur multiplicité diffèrent.\nAttendu\n[[\"N1\",8],[\"N2\",8]]\nObtenu\n[[\"N\",8],[\"N1\",8],[\"N2\",8]]\nPortée\nÉcart sur le cas 2. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nIsolez un emprunt à la frontière et un objet d’une autre section, puis comparez leur présence."
+    },
+    {
+      "lab": "sql",
+      "category": "incorrect",
+      "diagnostic": "Contrat\nSQL-centre de prêt v1\nObservation\nLes tuples ou leur multiplicité diffèrent.\nAttendu\n[[\"E2\",8],[\"E3\",8],[\"E5\",10]]\nObtenu\n[[\"E1\",6],[\"E2\",8],[\"E3\",8],[\"E5\",10]]\nPortée\nÉcart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nIsolez un emprunt à la frontière et un objet d’une autre section, puis comparez leur présence."
+    },
+    {
+      "lab": "sql",
+      "category": "conforme",
+      "diagnostic": "Contrat\nsql v1\nObservation\nLe résultat est conforme sur les cas vérifiés.\nAttendu\nLes observations attendues pour ces cas.\nObtenu\n3 cas conformes.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nExpliquez pourquoi un cas différent pourrait encore être utile."
+    },
+    {
+      "lab": "sql",
+      "category": "conforme",
+      "diagnostic": "Contrat\nsql v1\nObservation\nLe résultat est conforme sur les cas vérifiés.\nAttendu\nLes observations attendues pour ces cas.\nObtenu\n2 cas conformes.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nExpliquez pourquoi un cas différent pourrait encore être utile."
+    },
+    {
+      "lab": "sql",
+      "category": "dependance",
+      "diagnostic": "Contrat\nsql v1\nObservation\nLe moteur ou une dépendance n’a pas pu être chargé.\nAttendu\nLes composants locaux vérifiés.\nObtenu\nError: Roue SQLite absente. Exécuter prepare.py avant le service local.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nVérifiez la préparation et les ressources du serveur local."
+    },
+    {
+      "lab": "sql",
+      "category": "conforme",
+      "diagnostic": "Contrat\nsql v1\nObservation\nLe résultat est conforme sur les cas vérifiés.\nAttendu\nLes observations attendues pour ces cas.\nObtenu\n2 cas conformes.\nPortée\nCe constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\nProchain essai\nExpliquez pourquoi un cas différent pourrait encore être utile."
+    }
+  ],
+  "axe": [
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "solutions": [
+    "references.txt"
+  ],
+  "contraste": {
+    "version": "156.0.8078.79",
+    "marque": [
+      {
+        "theme": "clair",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(0, 98, 73)",
+        "ratio": 7.38583385988107
+      },
+      {
+        "theme": "sombre",
+        "foreground": "rgb(20, 38, 50)",
+        "background": "rgb(144, 232, 205)",
+        "ratio": 10.797889592895233
+      },
+      {
+        "theme": "projecteur",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(0, 86, 64)",
+        "ratio": 8.731269598778818
+      }
+    ],
+    "focusZoneCode": true
+  },
+  "integrite": {
+    "fichiers_2025": 308,
+    "originaux_p0": 79,
+    "R13": "PARTIEL",
+    "G161": "BLOCKED"
+  },
+  "tests": {
+    "p3a.log": "PASS 7 essais, clavier, focus, 9 formats et 3 thèmes, contrôle axe-core.",
+    "p3ar.log": "PASS trois parcours, six oracles Pyodide, quatre sondes SQLite et neuf formats axe-core.",
+    "schema.log": "PASS : 11 catégories et rejet de la portée manquante.",
+    "oracles.log": "✔ faux positif, constante, compteurs, valeurs et booléen falsifié (1.342545ms)\n✔ segmentations alternatives et frontières (6.578922ms)\n✔ SQLite : coïncidence sur une entrée, discriminant sur la suivante (0.522358ms)\n✔ structure, diagnostic ambigu, budget d’aides selon mode (1.511905ms)\nℹ tests 4\nℹ suites 0\nℹ pass 4\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 119.856636",
+    "chromium-final.log": "PASS : parcours réels Pyodide/SQLite, oracles, reprise, désynchronisation, aides et neuf vues axe."
+  },
+  "incident_corrige": "Le premier essai a montré que l’ancien programme restait visible pendant un chargement de laboratoire. L’éditeur est désormais masqué durant la transition et le retour vérifie le brouillon local."
+}

@@ -1,0 +1,75 @@
+const wheel = 'sqlite3-1.0.0-cp312-cp312-pyodide_2024_0_wasm32.whl';
+const sqliteHash = '43061928762b03482676a1e11dcef99a003148e59fe914b6a3e41180c382cfc3';
+
+self.onmessage = async ({data}) => {
+  const consoleLines = [];
+  let phase = 'initialisation';
+  const send = payload => self.postMessage({...payload,id:data.id});
+  try {
+    const indexURL = new URL('../../../../site/assets/python/', self.location).href;
+    importScripts(new URL('pyodide.js', indexURL).href);
+    const py = await loadPyodide({indexURL, jsglobals: Object.create(null)});
+    if (py.version !== '0.27.7') throw Error('Version Python non qualifiée.');
+    if (data.sql) {
+      phase = 'chargement de SQLite';
+      const response = await fetch(new URL(wheel, self.location));
+      if (!response.ok) throw Error('Roue SQLite absente. Exécuter prepare.py avant le service local.');
+      const bytes = await response.arrayBuffer();
+      const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
+      const hash = Array.from(digest, octet => octet.toString(16).padStart(2, '0')).join('');
+      if (hash !== sqliteHash) throw Error('Empreinte SQLite incorrecte.');
+      py.unpackArchive(bytes, 'zip', {extractDir: '/sqlite-package'});
+      py.runPython("import sys; sys.path.insert(0, '/sqlite-package'); import sqlite3");
+    }
+    phase = 'exécution';
+    send({started: true});
+    py.setStdout({batched: line => {
+      if (consoleLines.length < 20) consoleLines.push(line.slice(0, 150));
+    }});
+    py.globals.set('entree_json', JSON.stringify(data.inputs));
+    py.globals.set('code_eleve', data.code);
+    py.globals.set('support', data.support);
+    const json = py.runPython(`
+import json
+from sys import version_info
+def run():
+    try:
+        program = compile(code_eleve, "<programme>", "exec")
+    except SyntaxError as error:
+        return {"category":"syntaxe", "error":f"Ligne {error.lineno} : {error.msg}"}
+    observations = []
+    for case_number, donnees in enumerate(json.loads(entree_json), 1):
+        executions = []
+        espace = {"donnees": donnees}
+        try:
+            exec(compile(support, "<support>", "exec"), espace)
+            if "interroger" in espace:
+                query = espace["interroger"]
+                def recorded(sql):
+                    result = query(sql)
+                    executions.append(json.loads(json.dumps(result)))
+                    return result
+                espace["interroger"] = recorded
+            exec(program, espace)
+        except Exception as error:
+            import traceback
+            frames = traceback.extract_tb(error.__traceback__)
+            line = next((frame.lineno for frame in reversed(frames) if frame.filename == "<programme>"), None)
+            return {"category":"exception", "error":f"Cas {case_number}, ligne {line or '?'} : {type(error).__name__}: {error}"}
+        if "resultat" not in espace:
+            return {"category":"format", "error":f"Cas {case_number} : la variable resultat est absente."}
+        output = {"result":espace["resultat"], "execution":executions[-1] if executions else None}
+        try:
+            if len(json.dumps(output, allow_nan=False)) > 200000:
+                raise ValueError("taille maximale dépassée")
+        except (TypeError, ValueError, RecursionError) as error:
+            return {"category":"format", "error":f"Cas {case_number} : {error}"}
+        observations.append(output)
+    return {"observations":observations, "python":".".join(map(str, version_info[:3]))}
+json.dumps(run(), ensure_ascii=False)
+`);
+    send({...JSON.parse(json),consoleLines,pyodide:py.version});
+  } catch (error) {
+    send({category:phase==='exécution'?'exception':'dependance',error:String(error).slice(-2000),phase,consoleLines});
+  }
+};
