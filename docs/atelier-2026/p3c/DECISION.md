@@ -1,6 +1,6 @@
 # Décision proposée et risques résiduels
 
-Soumettre les trois pilotes synthétiques à la revue P3-C. Une éventuelle P3-D demande une décision explicite et devrait conserver les situations synthétiques, les corrections volontaires et la qualification indépendante. Les preuves concernent l’application et ses oracles, pas une amélioration démontrée chez des élèves.
+Avis favorable conditionnel pour l’étape P3-D, sous réserve de la décision de revue. Les deux moteurs concordent sur les cas et les mutants, et l’interface présente désormais le cas réellement diagnostiqué. Conserver les situations synthétiques, les corrections volontaires et la qualification indépendante. Les preuves concernent l’application et ses oracles, pas une amélioration démontrée chez des élèves.
 
 | Risque | Contrôle | Suivi |
 |---|---|---|

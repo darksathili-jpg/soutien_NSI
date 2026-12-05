@@ -26,6 +26,10 @@
 | G267 | PASS | Ressources synthétiques seulement, demande explicite, accès masqué en entraînement, projection simulation préservée. |
 | G268 | PASS | Rejeu P3-B et tests P3-C de reprise et brouillon; stockage durable du socle inchangé. |
 | G269 | PASS | Clavier, trois thèmes, neuf combinaisons de format/thème et captures. |
-| G270 | À CONFIRMER | [Décision](DECISION.md). Vérification GitHub du paquet de revue en attente. |
+| G270 | PASS | [Décision](DECISION.md) et vérification GitHub du paquet de revue. |
 
 Les statuts et les captures concernent des scénarios techniques sur données synthétiques. R13 reste PARTIEL et G161 reste BLOCKED. Les vérifications incomplètes d’axe restent dans la trace avec les limites d’accessibilité de cette recette.
+
+## Attestation de transfert
+
+Les 50 fichiers du commit public `214c5cc38a88e373b6aced31cb62e983f79e92f3` ont répondu HTTP 200 sans authentification et correspondent octet pour octet aux fichiers audités. Leur ascendance reprend uniquement le dossier public de revue P3-B. Le contrôle a retrouvé `main` à `5f058924130b44cb2d6a9a8576a0dd68e37ce3a0`, Pages configuré sur `main` et aucune exécution Actions sur `revue-p3c`. [Dossier public](https://github.com/darksathili-jpg/soutien_NSI/tree/revue-p3c/docs/atelier-2026/p3c)
