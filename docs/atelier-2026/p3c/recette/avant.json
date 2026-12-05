@@ -1,0 +1,33 @@
+{
+  "version": "3.39.0",
+  "contradiction": true,
+  "diagnosticCas2AvecCas1": true,
+  "normal": [
+    [
+      "E2",
+      8
+    ],
+    [
+      "E3",
+      8
+    ],
+    [
+      "E5",
+      10
+    ]
+  ],
+  "reverse": [
+    [
+      "E5",
+      10
+    ],
+    [
+      "E3",
+      8
+    ],
+    [
+      "E2",
+      8
+    ]
+  ]
+}

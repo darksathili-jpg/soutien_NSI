@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "titre": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contrat": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prerequis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "analyse": {
+      "type": "string",
+      "minLength": 1
+    },
+    "raisonnement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "algorithme": {
+      "type": "string",
+      "minLength": 1
+    },
+    "trace": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tests": {
+      "type": "string",
+      "minLength": 1
+    },
+    "erreurs": {
+      "type": "string",
+      "minLength": 1
+    },
+    "comparaison": {
+      "type": "string",
+      "minLength": 1
+    },
+    "auto_explication": {
+      "type": "string",
+      "minLength": 1
+    },
+    "oral": {
+      "type": "string",
+      "minLength": 1
+    },
+    "transfert": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "const": "1.0.0"
+    },
+    "laboratoire": {
+      "enum": [
+        "references",
+        "rle",
+        "sql"
+      ]
+    },
+    "phase": {
+      "enum": [
+        "initial",
+        "transfert"
+      ]
+    },
+    "variantes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "titre",
+          "programme"
+        ],
+        "properties": {
+          "titre": {
+            "type": "string",
+            "minLength": 1
+          },
+          "programme": {
+            "type": "string",
+            "pattern": "^[a-z-]+\\.py$"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "version",
+    "laboratoire",
+    "phase",
+    "titre",
+    "contrat",
+    "raisonnement",
+    "variantes"
+  ]
+}

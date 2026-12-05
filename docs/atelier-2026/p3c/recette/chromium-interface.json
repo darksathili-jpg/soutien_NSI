@@ -1,0 +1,113 @@
+{
+  "chromium": "156.0.8078.79",
+  "erreurs": [],
+  "externes": [],
+  "axe": [
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    }
+  ],
+  "parcours": {
+    "declarationsRejetees": true,
+    "selectionAuCas2": true,
+    "selectionClavier": true,
+    "interruptionEtBrouillon": true,
+    "correctionSurDemande": true
+  },
+  "rejeu_p3b": "PASS : parcours réels Pyodide/SQLite, oracles, reprise, désynchronisation, aides et neuf vues axe.",
+  "schema": "PASS six dossiers, liaisons et compilation, rejet d’un chemin extérieur.",
+  "copie": "PASS copie du véritable programme synthétique, identique au fichier.",
+  "integrite": {
+    "fichiers2025": 308,
+    "originauxP0": 79,
+    "R13": "PARTIEL",
+    "G161": "BLOCKED"
+  }
+}

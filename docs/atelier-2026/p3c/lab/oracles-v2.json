@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "contrats": {
+    "rle": {
+      "domaine": "Liste de 0 à 300 entiers, pixels de 0 à 5 et capacité de 1 à 8 bits.",
+      "types": "Couples de deux entiers et restitution sous forme d'une liste.",
+      "preconditions": ["Capacité entière positive", "Pixels dans le domaine"],
+      "postconditions": ["Restitution égale à l'entrée", "Sortie égale au décodage du stock"],
+      "invariants": ["Compteurs entiers bornés", "Valeurs du domaine", "Décodage indépendant du stockage", "Égalité avec l’entrée"],
+      "cas": {"nominal":"Bande fournie", "limites":"Bande vide, 255 et 256", "discriminants":"Suite de quatre pixels sur deux bits, transitions de valeurs"},
+      "tolerance": null,
+      "implementation": "Stockage sous forme de couples compteur–valeur. Aucune compacité exigée.",
+      "humain": "Justifier l'invariant et distinguer représentation logique et encodage binaire."
+    },
+    "references": {
+      "domaine": "Trois coordonnées entières et une opération de mutation ou de remplacement; remplacement seul au transfert.",
+      "types": "Objets avec attribut numérique x, listes du registre et des faces.",
+      "preconditions": ["Fonction transformer(operation, sommets, faces)", "Les objets du harnais sont transmis à la fonction"],
+      "postconditions": ["Coordonnée cible augmentée de quatre", "Liens inchangés ou réattachés selon la tâche"],
+      "invariants": ["Identités Python observées", "Coordonnées initiales et finales", "Références partagées"],
+      "cas": {"nominal":"Transformation choisie", "limites":"Deux valeurs égales", "discriminants":"Deux faces partagent le même sommet"},
+      "tolerance": null,
+      "implementation": "Observer l'effet sur les objets; l'affectation par tranche et l'affectation directe sont admises.",
+      "humain": "Expliquer le lien entre identité, valeur, affectation et état partagé."
+    },
+    "sql": {
+      "domaine": "Deux relations synthétiques, clés textuelles ASCII et jours entiers.",
+      "types": "Deux colonnes, tuples ordonnés et valeurs entières pour le jour ou le total.",
+      "preconditions": ["Requête SQLite unique et résultat renvoyé", "Clés étrangères valides dans le témoin"],
+      "postconditions": ["Tuple et multiplicité du témoin indépendant", "Tri extérieur attendu, même sous perturbation"],
+      "invariants": ["Projection", "Multiplicité", "Tri par les clés du contrat", "Tri sous perturbation SQLite"],
+      "cas": {"nominal":"Centre de prêt", "limites":"Jour frontière et résultat vide", "discriminants":"Clé fortuite, permutations et clé secondaire"},
+      "tolerance": null,
+      "implementation": "Aucun plan imposé; joindre ou sélectionner par sous-requête équivalente.",
+      "humain": "Vérifier la garantie du tri extérieur et justifier les clés; la perturbation ne couvre pas tous les plans."
+    }
+  }
+}

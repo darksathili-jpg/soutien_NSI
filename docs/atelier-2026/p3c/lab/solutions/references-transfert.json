@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "laboratoire": "references",
+  "phase": "transfert",
+  "titre": "Tuiles : réattacher un seul assemblage",
+  "contrat": "Remplacer le sommet du registre, réattacher la seconde face, conserver l’ancienne instance dans la première.",
+  "prerequis": "Liste, attribut, appel de fonction et comparaison par is.",
+  "analyse": "L’identité désigne une instance. Deux instances distinctes peuvent avoir le même attribut. L’égalité de valeurs n’implique aucun partage.",
+  "raisonnement": "Conserver l’ancienne instance dans le premier assemblage et affecter la nouvelle instance à la case du second.",
+  "algorithme": "Créer la nouvelle instance, modifier le registre puis l’emplacement de la seconde face.",
+  "trace": "Sur [4, 4, 0], la nouvelle instance a x=8. Le premier assemblage conserve son ancienne instance de coordonnée 4. Le second partage la nouvelle instance avec le registre.",
+  "tests": "Vérifier trois liens séparément après l’opération, y compris les deux anciennes instances de coordonnée égale.",
+  "erreurs": "Confondre valeur et identité, ou modifier le mauvais emplacement d’une face.",
+  "comparaison": "Affectation simple et remplacement par une tranche unitaire modifient le même emplacement. En transfert, un lien supplémentaire doit changer.",
+  "auto_explication": "Pourquoi modifier la seconde face ne suffit-il pas à changer le registre?",
+  "oral": "Dessinez les liens avant et après et justifiez la comparaison par identité.",
+  "transfert": "Réattacher le second assemblage, conserver le premier.",
+  "variantes": [
+    {
+      "programme": "references-transfert.py",
+      "titre": "Réattacher un seul lien"
+    }
+  ]
+}
