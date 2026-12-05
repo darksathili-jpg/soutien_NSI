@@ -16,10 +16,16 @@
 | R12 | PASS | Nouvelles données et nouveaux objectifs de transfert, testés avec un programme réellement modifié. |
 | R13 | PARTIEL | Trois thèmes, coloration Python et captures réelles. Indices MicroAlbert textuels. Aucun visuel MicroAlbert identifié et autorisé dans les ressources accessibles. |
 | R14 | PASS | Parcours clavier et focus vérifiés. Contrôles axe-core des neuf couples taille/thème, avec correction du focus de défilement. |
-| R15 | À CONFIRMER | Le contrôle concerne la branche GitHub de revue et l’accessibilité des documents publiés. |
+| R15 | PASS | La branche revue-p3ar est accessible. Les 27 fichiers du premier commit de transfert ont été téléchargés sans authentification et comparés octet pour octet. |
 
 [Résultats de recette expurgés](recette/resultats.json) · [Clair](recette/references-clair.jpg) · [Sombre](recette/rle-sombre.jpg) · [Vidéoprojecteur](recette/sql-projecteur.jpg)
 
 ## Décision proposée
 
 Soumettre la révision à la revue P3-A-R avec le visuel MicroAlbert comme réserve explicite. Aucun gain d’apprentissage n’a été mesuré auprès d’élèves. Les actions constatées et les essais synthétiques qualifient les mécanismes de travail, les résultats scientifiques et la recette d’interface. La phase P3-B reste à autoriser après la revue.
+
+## Attestation de transfert
+
+Le commit de transfert `20d73240404b2f029b52f93dbd9fcbc902db6eb4` descend du dossier de revue P3-A public `25117dfa3d91736ebfa8a893ec995bc4a2fb50ce`. Chaque fichier ajouté a répondu HTTP 200 sans authentification et son contenu correspond à l’arbre contrôlé avant transfert. L’index a également été relu via le nom de branche. Le contrôle GitHub a retrouvé `main` à `5f058924130b44cb2d6a9a8576a0dd68e37ce3a0`, GitHub Pages configuré sur `main` et aucune exécution Actions sur `revue-p3ar`.
+
+[Commit de transfert](https://github.com/darksathili-jpg/soutien_NSI/commit/20d73240404b2f029b52f93dbd9fcbc902db6eb4) · [Dossier de revue](https://github.com/darksathili-jpg/soutien_NSI/tree/revue-p3ar/docs/atelier-2026/p3ar)
