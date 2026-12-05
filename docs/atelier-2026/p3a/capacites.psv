@@ -1,0 +1,14 @@
+code|niveau|contenu|capacite_liee
+P-BASE|Première|Types et valeurs de base; constructions élémentaires|Représenter des données et mobiliser séquences, conditions et boucles
+P-TAB|Première|P-uplets, tableaux indexés et dictionnaires|Itérer, lire ou construire des données selon leurs indices ou clés
+P-TABLE|Première|Traitement de données en tables|Importer, rechercher, trier ou combiner des lignes selon les descripteurs
+P-SPEC|Première|Spécification|Prototyper, décrire les préconditions et les postconditions
+P-TEST|Première|Mise au point de programmes|Utiliser des jeux de tests et en délimiter la portée
+P-PARC|Première|Parcours séquentiel d'un tableau|Rechercher une occurrence ou un extremum, calculer une moyenne
+P-VOIS|Première|Algorithme des k plus proches voisins|Classer un élément par le voisinage; distinguer adaptation en régression
+T-DATA|Terminale|Structures de données, interface et implémentation|Choisir une structure et distinguer l'interface de son implémentation
+T-OBJ|Terminale|Vocabulaire de la programmation objet|Définir une classe, accéder aux attributs et méthodes
+T-SQL|Terminale|Modèle relationnel et langage SQL|Identifier relation, attribut et clefs; écrire des requêtes SELECT, FROM, WHERE, JOIN
+T-REC|Terminale|Récursivité|Écrire et analyser un programme récursif
+T-API|Terminale|Modularité|Utiliser et documenter modules, API et bibliothèques
+T-BUG|Terminale|Mise au point des programmes et gestion des bugs|Identifier et traiter des causes typiques liées au type, aux effets de bord, aux indices et aux comparaisons

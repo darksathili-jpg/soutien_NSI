@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laboratoires d’apprentissage · Atelier NSI</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="laboratoires.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#laboratoires">Aller aux laboratoires</a>
+  <header class="masthead">
+    <strong>Atelier NSI</strong>
+    <label>Affichage
+      <select id="theme">
+        <option value="clair">Clair</option>
+        <option value="sombre">Sombre</option>
+        <option value="projecteur">Vidéoprojecteur</option>
+      </select>
+    </label>
+  </header>
+  <main id="laboratoires">
+    <h1>Laboratoires d’apprentissage</h1>
+    <p class="intro">Maquettes de revue sur données synthétiques. Prévoyez un résultat, observez l’essai, puis expliquez ce qui a changé.</p>
+    <nav aria-label="Laboratoires">
+      <a href="#rle">Compression RLE</a><a href="#references">Objets 3D</a><a href="#relations">Données relationnelles</a>
+    </nav>
+    <section class="lab" id="rle" aria-labelledby="titre-rle">
+      <h2 id="titre-rle">Compression RLE</h2>
+      <p>Un compteur stocké sur un octet est écrêté à 255. Combien de valeurs seront restituées ?</p>
+      <form data-lab="rle">
+        <div class="inputs">
+          <label>Longueur de la suite
+            <select name="longueur"><option>254</option><option>255</option><option selected>256</option><option>510</option><option>511</option></select>
+          </label>
+          <label>Votre prédiction <input name="prediction" type="number" min="0" max="511" required></label>
+        </div>
+        <button>Observer la restitution</button>
+        <output aria-live="polite"></output>
+      </form>
+      <details>
+        <summary>Une piste pour raisonner</summary>
+        <p>Comparez les cas voisins de 255. Quelle grandeur le compteur représente-t-il exactement ?</p>
+      </details>
+      <p class="transfer">Construisez ensuite un cas avec une limite de 15. Quelles longueurs suffisent à distinguer deux hypothèses ?</p>
+    </section>
+    <section class="lab" id="references" aria-labelledby="titre-references">
+      <h2 id="titre-references">Sommets et références</h2>
+      <p>Une face et la liste des sommets pointent vers le même objet, dont la coordonnée vaut 3.</p>
+      <form data-lab="references">
+        <div class="inputs">
+          <label>Opération
+            <select name="operation"><option value="remplacer">Remplacer le sommet dans la liste</option><option value="modifier">Modifier le sommet partagé</option></select>
+          </label>
+          <label>Coordonnée lue par la face <input name="prediction" type="number" required></label>
+        </div>
+        <button>Observer les deux références</button>
+        <output aria-live="polite"></output>
+      </form>
+      <details>
+        <summary>Une piste pour raisonner</summary>
+        <p>Tracez une flèche depuis la face et une autre depuis la liste. Quelle flèche l’opération change-t-elle ?</p>
+      </details>
+      <p class="transfer">Imaginez une deuxième face qui partage le sommet. Décrivez le résultat pour chacune.</p>
+    </section>
+    <section class="lab" id="relations" aria-labelledby="titre-relations">
+      <h2 id="titre-relations">Dates et données relationnelles</h2>
+      <p>Repérez les vaccinations après la date choisie pour les animaux de la table des chats. L’exercice illustre un filtre sur deux tables.</p>
+      <div class="tables">
+        <table><caption>Chats</caption><thead><tr><th scope="col">Identifiant</th></tr></thead><tbody><tr><td>C1</td></tr><tr><td>C2</td></tr></tbody></table>
+        <table><caption>Consultations</caption><thead><tr><th scope="col">Animal</th><th scope="col">Jour</th><th scope="col">Motif</th></tr></thead>
+          <tbody id="consultations"></tbody>
+        </table>
+      </div>
+      <form data-lab="relations">
+        <div class="inputs">
+          <label>Jour frontière <select name="jour"><option>5</option><option selected>6</option><option>7</option></select></label>
+          <label>Nombre de lignes retenues <input name="prediction" type="number" min="0" max="4" required></label>
+        </div>
+        <button>Observer le filtre</button>
+        <output aria-live="polite"></output>
+      </form>
+      <details>
+        <summary>Une piste pour raisonner</summary>
+        <p>Examinez séparément l’identifiant, le motif et la comparaison de date. Quel critère élimine chaque ligne ?</p>
+      </details>
+      <p class="transfer">Ajoutez mentalement une deuxième vaccination pour C1. Comment retenir sa dernière date quel que soit l’ordre des lignes ?</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light;
+  --bg: #f3f8f8;
+  --paper: #fff;
+  --fg: #12283a;
+  --muted: #365569;
+  --line: #819eab;
+  --accent: #00654f;
+  --button: #fff;
+  --focus: #007761;
+  --code: #e7f2ef;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+:root[data-theme="sombre"] {
+  color-scheme: dark;
+  --bg: #0e1721;
+  --paper: #152534;
+  --fg: #edf6fc;
+  --muted: #c1d5e0;
+  --line: #6a879b;
+  --accent: #8fe6d1;
+  --button: #0e1721;
+  --focus: #b6f5e5;
+  --code: #233d4b;
+}
+:root[data-theme="projecteur"] {
+  --bg: #fafcfc;
+  --fg: #0a202a;
+  --muted: #203d4b;
+  --line: #607884;
+  --accent: #00503f;
+  --focus: #00624f;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); }
+.masthead { padding: .8rem max(1rem, (100% - 64rem) / 2); background: var(--paper); border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: .75rem; align-items: center; }
+main { width: min(64rem, 100% - 2rem); margin: 2rem auto 4rem; }
+h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); line-height: 1.15; margin-bottom: .6rem; }
+h2 { line-height: 1.2; margin: 0; }
+p { max-width: 70ch; }
+.intro, .transfer { color: var(--muted); }
+a { color: var(--accent); text-underline-offset: .2em; }
+nav { display: flex; flex-wrap: wrap; gap: .45rem 1.4rem; margin-block: 1rem; }
+.lab { border: 1px solid var(--line); border-radius: .65rem; background: var(--paper); padding: clamp(1rem, 4vw, 2rem); margin-block: 1.25rem; }
+.inputs, .tables { display: flex; flex-wrap: wrap; gap: .8rem; align-items: flex-start; }
+label { display: grid; gap: .25rem; font-weight: 600; }
+input, select, button { font: inherit; max-width: 100%; color: var(--fg); background: var(--paper); border: 1px solid var(--line); border-radius: .4rem; padding: .35rem .65rem; min-height: 44px; }
+input { width: 10rem; }
+button { margin-block: .85rem; background: var(--accent); color: var(--button); font-weight: 700; border-color: var(--accent); cursor: pointer; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+output:not(:empty) { display: block; padding: .75rem; margin-bottom: .85rem; background: var(--code); border-radius: .35rem; }
+summary { color: var(--accent); cursor: pointer; font-weight: 600; }
+table { border-collapse: collapse; margin-bottom: .75rem; }
+caption { text-align: left; font-weight: 700; }
+td, th { text-align: left; padding: .25rem .45rem; border-bottom: 1px solid var(--line); }
+.skip { position: absolute; top: .5rem; left: 1rem; transform: translateY(-200%); padding: .5rem; background: var(--paper); }
+.skip:focus { transform: none; }
+@media (min-width: 1000px) {
+  :root[data-theme="projecteur"] { font-size: 112.5%; }
+}

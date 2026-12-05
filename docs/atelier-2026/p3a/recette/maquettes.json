@@ -1,0 +1,80 @@
+{
+  "chromium": "156.0.8078.79",
+  "erreurs_javascript": 0,
+  "requetes_externes": 0,
+  "essais_synthetiques": 7,
+  "formats": [
+    {
+      "largeur": 390,
+      "hauteur": 844,
+      "theme": "clair",
+      "debordement": false,
+      "violations_axe": 0,
+      "checks_axe_incomplets": 1
+    },
+    {
+      "largeur": 390,
+      "hauteur": 844,
+      "theme": "sombre",
+      "debordement": false,
+      "violations_axe": 0,
+      "checks_axe_incomplets": 1
+    },
+    {
+      "largeur": 390,
+      "hauteur": 844,
+      "theme": "projecteur",
+      "debordement": false,
+      "violations_axe": 0,
+      "checks_axe_incomplets": 1
+    },
+    {
+      "largeur": 1440,
+      "hauteur": 900,
+      "theme": "clair",
+      "debordement": false,
+      "violations_axe": 0,
+      "checks_axe_incomplets": 0
+    },
+    {
+      "largeur": 1440,
+      "hauteur": 900,
+      "theme": "sombre",
+      "debordement": false,
+      "violations_axe": 0,
+      "checks_axe_incomplets": 0
+    },
+    {
+      "largeur": 1440,
+      "hauteur": 900,
+      "theme": "projecteur",
+      "debordement": false,
+      "violations_axe": 0,
+      "checks_axe_incomplets": 0
+    },
+    {
+      "largeur": 1920,
+      "hauteur": 1080,
+      "theme": "clair",
+      "debordement": false,
+      "violations_axe": 0,
+      "checks_axe_incomplets": 0
+    },
+    {
+      "largeur": 1920,
+      "hauteur": 1080,
+      "theme": "sombre",
+      "debordement": false,
+      "violations_axe": 0,
+      "checks_axe_incomplets": 0
+    },
+    {
+      "largeur": 1920,
+      "hauteur": 1080,
+      "theme": "projecteur",
+      "debordement": false,
+      "violations_axe": 0,
+      "checks_axe_incomplets": 0
+    }
+  ]
+}

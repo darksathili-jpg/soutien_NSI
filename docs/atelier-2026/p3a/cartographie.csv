@@ -1,0 +1,107 @@
+id;q;page;capacites;PACO;prerequis;dependances
+01;1;2;P-TAB P-SPEC;CO;listes, indices, tuples et dictionnaires, distinguer arguments, résultat et domaine;PIL
+01;2;3;P-TAB P-TEST;PCA;listes, indices, tuples et dictionnaires, assertions et distinction valeur attendue / valeur observée;PIL
+01;3;3;T-BUG T-API;ACO;savoir lire une trace et isoler un test minimal, import, signature et distinction données / calcul;PIL
+01;4;3;T-BUG P-SPEC;PACO;savoir lire une trace et isoler un test minimal, distinguer arguments, résultat et domaine;PIL
+02;1;2;P-TABLE P-PARC;PC;critères de sélection et lecture des descripteurs, parcours, accumulateurs et initialisation;donnees, donnees_completes, math
+02;2;3;P-TAB P-PARC;PC;listes, indices, tuples et dictionnaires, parcours, accumulateurs et initialisation;donnees, donnees_completes, math
+02;3;3;P-TEST T-BUG;PACO;assertions et distinction valeur attendue / valeur observée, savoir lire une trace et isoler un test minimal;donnees, donnees_completes, math
+02;4;3;P-VOIS P-TABLE;PACO;distance, ordre et choix des voisins, critères de sélection et lecture des descripteurs;donnees, donnees_completes, math
+03;1;3;P-BASE P-SPEC;PC;types de base, affectation, condition et représentation, distinguer arguments, résultat et domaine;calendar, ics
+03;2;3;P-BASE P-TEST;PCA;types de base, affectation, condition et représentation, assertions et distinction valeur attendue / valeur observée;calendar, ics
+03;3;3;P-TEST P-SPEC;PAO;assertions et distinction valeur attendue / valeur observée, distinguer arguments, résultat et domaine;calendar, ics
+03;4;4;T-BUG T-API;PACO;savoir lire une trace et isoler un test minimal, import, signature et distinction données / calcul;calendar, ics
+04;1;3;T-OBJ P-PARC;PC;instance, attribut, appel de méthode, parcours, accumulateurs et initialisation;mesures, plantes
+04;2;3;P-TAB T-OBJ;PCA;listes, indices, tuples et dictionnaires, instance, attribut, appel de méthode;mesures, plantes
+04;3;4;P-TEST T-BUG;ACO;assertions et distinction valeur attendue / valeur observée, savoir lire une trace et isoler un test minimal;mesures, plantes
+04;4;4;P-TAB T-BUG;PA;listes, indices, tuples et dictionnaires, savoir lire une trace et isoler un test minimal;mesures, plantes
+05;1;2;P-TAB T-API;PC;listes, indices, tuples et dictionnaires, import, signature et distinction données / calcul;json
+05;2;3;T-REC P-TAB;PC;cas de base et appels sur des sous-problèmes, listes, indices, tuples et dictionnaires;json
+05;3;3;T-REC T-BUG;ACO;cas de base et appels sur des sous-problèmes, savoir lire une trace et isoler un test minimal;json
+05;4;3;P-TEST T-REC;PAO;assertions et distinction valeur attendue / valeur observée, cas de base et appels sur des sous-problèmes;json
+06;1;3;P-TAB T-OBJ;PC;listes, indices, tuples et dictionnaires, instance, attribut, appel de méthode;
+06;2;3;P-TAB T-OBJ;PC;listes, indices, tuples et dictionnaires, instance, attribut, appel de méthode;
+06;3;3;P-TEST P-TAB;PAO;assertions et distinction valeur attendue / valeur observée, listes, indices, tuples et dictionnaires;
+06;4;3;P-PARC T-BUG;PACO;parcours, accumulateurs et initialisation, savoir lire une trace et isoler un test minimal;
+06;5;4;T-OBJ T-API;PC;instance, attribut, appel de méthode, import, signature et distinction données / calcul;
+07;1;2;T-OBJ P-SPEC;PC;instance, attribut, appel de méthode, distinguer arguments, résultat et domaine;random
+07;2;3;P-BASE T-OBJ;PCA;types de base, affectation, condition et représentation, instance, attribut, appel de méthode;random
+07;3;3;T-OBJ T-API;CO;instance, attribut, appel de méthode, import, signature et distinction données / calcul;random
+07;4;3;T-OBJ P-TEST;PACO;instance, attribut, appel de méthode, assertions et distinction valeur attendue / valeur observée;random
+08;1;2;P-BASE T-BUG;PCO;types de base, affectation, condition et représentation, savoir lire une trace et isoler un test minimal;
+08;2;3;P-BASE P-TEST;PC;types de base, affectation, condition et représentation, assertions et distinction valeur attendue / valeur observée;
+08;3;3;P-BASE T-BUG;PACO;types de base, affectation, condition et représentation, savoir lire une trace et isoler un test minimal;
+08;4;3;P-TAB T-BUG;PACO;listes, indices, tuples et dictionnaires, savoir lire une trace et isoler un test minimal;
+09;1;3;T-OBJ P-SPEC;PC;instance, attribut, appel de méthode, distinguer arguments, résultat et domaine;Face, Objet3D, Sommet, math, matplotlib.pyplot, mpl_toolkits.mplot3d.art3d
+09;2;3;T-OBJ T-DATA;PACO;instance, attribut, appel de méthode, association et interface, indépendantes de la représentation;Face, Objet3D, Sommet, math, matplotlib.pyplot, mpl_toolkits.mplot3d.art3d
+09;3;4;T-OBJ P-PARC;PCO;instance, attribut, appel de méthode, parcours, accumulateurs et initialisation;Face, Objet3D, Sommet, math, matplotlib.pyplot, mpl_toolkits.mplot3d.art3d
+09;4;4;T-BUG T-OBJ;PACO;savoir lire une trace et isoler un test minimal, instance, attribut, appel de méthode;Face, Objet3D, Sommet, math, matplotlib.pyplot, mpl_toolkits.mplot3d.art3d
+10;1;2;P-TABLE P-PARC;PC;critères de sélection et lecture des descripteurs, parcours, accumulateurs et initialisation;
+10;2;3;P-TABLE P-BASE;PCA;critères de sélection et lecture des descripteurs, types de base, affectation, condition et représentation;
+10;3;3;P-TAB T-BUG;PACO;listes, indices, tuples et dictionnaires, savoir lire une trace et isoler un test minimal;
+10;4;4;P-TEST T-BUG;PACO;assertions et distinction valeur attendue / valeur observée, savoir lire une trace et isoler un test minimal;
+11;1;3;P-TAB P-VOIS;PC;listes, indices, tuples et dictionnaires, distance, ordre et choix des voisins;donnees_habitats, math
+11;2;3;P-TAB P-VOIS;PC;listes, indices, tuples et dictionnaires, distance, ordre et choix des voisins;donnees_habitats, math
+11;3;3;P-TEST P-VOIS;CAO;assertions et distinction valeur attendue / valeur observée, distance, ordre et choix des voisins;donnees_habitats, math
+11;4;3;P-TAB T-BUG;PACO;listes, indices, tuples et dictionnaires, savoir lire une trace et isoler un test minimal;donnees_habitats, math
+11;5;4;P-VOIS P-SPEC;ACO;distance, ordre et choix des voisins, distinguer arguments, résultat et domaine;donnees_habitats, math
+12;1;2;T-OBJ P-SPEC;PC;instance, attribut, appel de méthode, distinguer arguments, résultat et domaine;csv
+12;2;2;T-OBJ P-BASE;PC;instance, attribut, appel de méthode, types de base, affectation, condition et représentation;csv
+12;3;3;P-TABLE T-BUG;PACO;critères de sélection et lecture des descripteurs, savoir lire une trace et isoler un test minimal;csv
+12;4;3;P-PARC T-OBJ;CO;parcours, accumulateurs et initialisation, instance, attribut, appel de méthode;csv
+13;1;3;P-TABLE P-TAB;PC;critères de sélection et lecture des descripteurs, listes, indices, tuples et dictionnaires;
+13;2;3;P-TAB P-SPEC;PC;listes, indices, tuples et dictionnaires, distinguer arguments, résultat et domaine;
+13;3;3;P-PARC P-SPEC;PCO;parcours, accumulateurs et initialisation, distinguer arguments, résultat et domaine;
+13;4;4;P-TEST P-SPEC;PC;assertions et distinction valeur attendue / valeur observée, distinguer arguments, résultat et domaine;
+13;5;4;T-API T-BUG;ACO;import, signature et distinction données / calcul, savoir lire une trace et isoler un test minimal;
+13;6;4;T-API T-BUG;PACO;import, signature et distinction données / calcul, savoir lire une trace et isoler un test minimal;
+14;1;3;T-OBJ P-TAB;PC;instance, attribut, appel de méthode, listes, indices, tuples et dictionnaires;copy, random, simulation_evacuation, tkinter
+14;2;3;P-BASE T-OBJ;PACO;types de base, affectation, condition et représentation, instance, attribut, appel de méthode;copy, random, simulation_evacuation, tkinter
+14;3;3;T-OBJ P-TAB;PC;instance, attribut, appel de méthode, listes, indices, tuples et dictionnaires;copy, random, simulation_evacuation, tkinter
+14;4;4;P-PARC T-BUG;PACO;parcours, accumulateurs et initialisation, savoir lire une trace et isoler un test minimal;copy, random, simulation_evacuation, tkinter
+15;1;4;P-BASE P-SPEC;PC;types de base, affectation, condition et représentation, distinguer arguments, résultat et domaine;sqlite3
+15;2;4;P-TEST P-SPEC;PAO;assertions et distinction valeur attendue / valeur observée, distinguer arguments, résultat et domaine;sqlite3
+15;3;5;T-SQL T-API;PACO;relations, clefs, jointure et prédicats, import, signature et distinction données / calcul;sqlite3
+15;4;5;P-TAB T-BUG;PACO;listes, indices, tuples et dictionnaires, savoir lire une trace et isoler un test minimal;sqlite3
+16;1;3;P-PARC P-TABLE;PC;parcours, accumulateurs et initialisation, critères de sélection et lecture des descripteurs;csv, matplotlib.pyplot
+16;2;3;P-TEST P-PARC;CAO;assertions et distinction valeur attendue / valeur observée, parcours, accumulateurs et initialisation;csv, matplotlib.pyplot
+16;3;3;P-PARC T-BUG;PACO;parcours, accumulateurs et initialisation, savoir lire une trace et isoler un test minimal;csv, matplotlib.pyplot
+16;4;3;P-TABLE T-API;PCO;critères de sélection et lecture des descripteurs, import, signature et distinction données / calcul;csv, matplotlib.pyplot
+17;1;3;P-TABLE P-PARC;PC;critères de sélection et lecture des descripteurs, parcours, accumulateurs et initialisation;csv
+17;2;3;P-TEST P-PARC;PAO;assertions et distinction valeur attendue / valeur observée, parcours, accumulateurs et initialisation;csv
+17;3;3;T-BUG P-TABLE;PACO;savoir lire une trace et isoler un test minimal, critères de sélection et lecture des descripteurs;csv
+18;1;2;P-TABLE P-PARC;PC;critères de sélection et lecture des descripteurs, parcours, accumulateurs et initialisation;
+18;2;2;P-TABLE P-BASE;PCA;critères de sélection et lecture des descripteurs, types de base, affectation, condition et représentation;
+18;3;3;P-TEST P-TABLE;PAO;assertions et distinction valeur attendue / valeur observée, critères de sélection et lecture des descripteurs;
+18;4;3;P-TAB T-BUG;PACO;listes, indices, tuples et dictionnaires, savoir lire une trace et isoler un test minimal;
+19;1;3;P-TAB P-BASE;PC;listes, indices, tuples et dictionnaires, types de base, affectation, condition et représentation;donnees
+19;2;3;P-TAB P-PARC;PC;listes, indices, tuples et dictionnaires, parcours, accumulateurs et initialisation;donnees
+19;3;3;P-TEST T-BUG;PAO;assertions et distinction valeur attendue / valeur observée, savoir lire une trace et isoler un test minimal;donnees
+19;4;3;P-TABLE P-PARC;PCO;critères de sélection et lecture des descripteurs, parcours, accumulateurs et initialisation;donnees
+20;1;2;P-TAB P-PARC;PC;listes, indices, tuples et dictionnaires, parcours, accumulateurs et initialisation;
+20;2;3;P-TAB P-BASE;PC;listes, indices, tuples et dictionnaires, types de base, affectation, condition et représentation;
+20;3;3;P-TEST P-SPEC;PAO;assertions et distinction valeur attendue / valeur observée, distinguer arguments, résultat et domaine;
+20;4;4;T-BUG P-TAB;PACO;savoir lire une trace et isoler un test minimal, listes, indices, tuples et dictionnaires;
+21;1;2;T-OBJ P-BASE;PC;instance, attribut, appel de méthode, types de base, affectation, condition et représentation;datetime
+21;2;3;T-OBJ P-TAB;PC;instance, attribut, appel de méthode, listes, indices, tuples et dictionnaires;datetime
+21;3;3;T-BUG P-TEST;PACO;savoir lire une trace et isoler un test minimal, assertions et distinction valeur attendue / valeur observée;datetime
+22;1;3;P-BASE P-SPEC;PC;types de base, affectation, condition et représentation, distinguer arguments, résultat et domaine;ascii
+22;2;3;P-TAB P-TEST;PCA;listes, indices, tuples et dictionnaires, assertions et distinction valeur attendue / valeur observée;ascii
+22;3;3;P-TAB T-API;PCO;listes, indices, tuples et dictionnaires, import, signature et distinction données / calcul;ascii
+22;4;4;P-BASE T-BUG;PACO;types de base, affectation, condition et représentation, savoir lire une trace et isoler un test minimal;ascii
+23;1;3;T-OBJ P-BASE;PC;instance, attribut, appel de méthode, types de base, affectation, condition et représentation;matplotlib.pyplot, transmission
+23;2;3;P-BASE P-TEST;PC;types de base, affectation, condition et représentation, assertions et distinction valeur attendue / valeur observée;matplotlib.pyplot, transmission
+23;3;3;T-API T-BUG;ACO;import, signature et distinction données / calcul, savoir lire une trace et isoler un test minimal;matplotlib.pyplot, transmission
+23;4;3;T-BUG T-OBJ;PACO;savoir lire une trace et isoler un test minimal, instance, attribut, appel de méthode;matplotlib.pyplot, transmission
+zero1;1;2;P-BASE P-SPEC;PC;types de base, affectation, condition et représentation, distinguer arguments, résultat et domaine;calendar, ics
+zero1;2;2;P-BASE P-TEST;PCA;types de base, affectation, condition et représentation, assertions et distinction valeur attendue / valeur observée;calendar, ics
+zero1;3;2;P-TEST P-SPEC;PAO;assertions et distinction valeur attendue / valeur observée, distinguer arguments, résultat et domaine;calendar, ics
+zero1;4;3;T-BUG T-API;PACO;savoir lire une trace et isoler un test minimal, import, signature et distinction données / calcul;calendar, ics
+zero2;1;2;P-TABLE P-PARC;PC;critères de sélection et lecture des descripteurs, parcours, accumulateurs et initialisation;donnees, donnees_completes, math
+zero2;2;2;P-TAB P-PARC;PC;listes, indices, tuples et dictionnaires, parcours, accumulateurs et initialisation;donnees, donnees_completes, math
+zero2;3;2;P-TEST T-BUG;PACO;assertions et distinction valeur attendue / valeur observée, savoir lire une trace et isoler un test minimal;donnees, donnees_completes, math
+zero2;4;3;P-VOIS P-TABLE;PACO;distance, ordre et choix des voisins, critères de sélection et lecture des descripteurs;donnees, donnees_completes, math
+zero3;1;2;P-TAB P-SPEC;CO;listes, indices, tuples et dictionnaires, distinguer arguments, résultat et domaine;PIL
+zero3;2;2;P-TAB P-TEST;PCA;listes, indices, tuples et dictionnaires, assertions et distinction valeur attendue / valeur observée;PIL
+zero3;3;2;T-BUG T-API;ACO;savoir lire une trace et isoler un test minimal, import, signature et distinction données / calcul;PIL
+zero3;4;2;T-BUG P-SPEC;PACO;savoir lire une trace et isoler un test minimal, distinguer arguments, résultat et domaine;PIL
