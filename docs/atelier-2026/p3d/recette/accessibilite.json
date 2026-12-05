@@ -1,0 +1,159 @@
+{
+  "version": "156.0.8078.79",
+  "clavier": true,
+  "vues": [
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".mark"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

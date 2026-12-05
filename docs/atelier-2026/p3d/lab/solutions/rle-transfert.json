@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "laboratoire": "rle",
+  "phase": "transfert",
+  "titre": "Bande de balises : reconstruire après stockage",
+  "contrat": "Émettre des couples compteur–valeur bornés et retrouver la bande initiale à partir de ces couples.",
+  "prerequis": "Itérer sur une liste, différencier une valeur et un effectif.",
+  "analyse": "Le regroupement maximal et le stockage sont deux opérations distinctes. Une suite de longueur 4 ne tient pas dans un compteur de 2 bits.",
+  "raisonnement": "Après chaque émission, le préfixe restituable et le suffixe restant forment la suite initiale.",
+  "algorithme": "Former les suites. Émettre un préfixe d’au plus la borne jusqu’à épuisement puis décoder les couples stockés.",
+  "trace": "Avec dix balises égales à 5 et une capacité de deux bits, les longueurs 3, 3, 3 et 1 représentent la suite sans écrêtage.",
+  "tests": "Bande vide, alternance, répétition à la borne et immédiatement au-delà; comparer entrée et décodage.",
+  "erreurs": "Décoder les couples non stockés peut masquer une perte de stockage. Un booléen ne prouve rien à lui seul.",
+  "comparaison": "Un couple par pixel privilégie la simplicité. Le fractionnement réduit les couples lors de répétitions. Ni la taille mémoire Python ni la taille d’un flux empaqueté ne se déduisent directement du nombre de couples.",
+  "auto_explication": "Pourquoi doit-on soustraire la taille de chaque tranche au reste ?",
+  "oral": "Justifiez l’invariant avant et après une émission.",
+  "transfert": "Choisir une capacité et comparer les deux représentations sur une bande alternée et une bande uniforme.",
+  "variantes": [
+    {
+      "titre": "Fondamental · listes et boucles",
+      "programme": "rle-fondamental.py"
+    },
+    {
+      "programme": "rle-fractionne.py",
+      "titre": "Approfondissement · Fractionner à la borne"
+    },
+    {
+      "programme": "rle-unitaire.py",
+      "titre": "Consolidation · Un couple par pixel"
+    }
+  ]
+}

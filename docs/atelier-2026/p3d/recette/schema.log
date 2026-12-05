@@ -1,0 +1,10 @@
+test_bad_values (__main__.Validation.test_bad_values) ... ok
+test_examples (__main__.Validation.test_examples) ... ok
+test_ids (__main__.Validation.test_ids) ... ok
+test_oracles (__main__.Validation.test_oracles) ... ok
+test_simulation_projection (__main__.Validation.test_simulation_projection) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.038s
+
+OK

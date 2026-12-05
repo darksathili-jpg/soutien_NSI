@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "laboratoire": "sql",
+  "phase": "initial",
+  "titre": "Centre de prêt : sélection et ordre",
+  "contrat": "Retourner le code et le jour, pour les emprunts scientifiques après le jour 6, triés par jour puis code croissants.",
+  "prerequis": "Clés, lignes, projection et comparaison stricte.",
+  "analyse": "La relation entre les tables repose sur le code objet, non sur le code emprunt. Deux emprunts distincts peuvent partager leur objet et leur jour.",
+  "raisonnement": "La jointure associe objet et emprunt. Les prédicats filtrent. La projection conserve les colonnes attendues.",
+  "algorithme": "Construire puis trier le résultat extérieur avec les deux clés.",
+  "trace": "E2 et E3, tous deux au jour 8, restent deux lignes. Un emprunt au jour 6 est écarté.",
+  "tests": "Frontière, plusieurs clés de tri, autre ordre d’insertion, projection, et résultat vide.",
+  "erreurs": "Une mauvaise clé peut réussir par coïncidence. L’ordre observé peut changer sans ordre demandé dans la requête extérieure.",
+  "comparaison": "Une jointure et une sous-requête IN sont équivalentes ici parce que code est une clé unique. GROUP BY répond à un contrat d’agrégation différent.",
+  "auto_explication": "Pourquoi l’ordre du jour seul est-il insuffisant ?",
+  "oral": "Justifiez la jointure et décrivez l’effet de DISTINCT sur une projection.",
+  "transfert": "Compter les emprunts à partir du jour 12 par section et trier les sections.",
+  "variantes": [
+    {
+      "programme": "sql-jointure.py",
+      "titre": "Jointure"
+    },
+    {
+      "programme": "sql-sous-requete.py",
+      "titre": "Sous-requête IN"
+    }
+  ]
+}

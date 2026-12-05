@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr" data-theme="clair">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>Laboratoires Python · Atelier NSI</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="atelier.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Aller au poste de travail</a>
+  <header class="masthead">
+    <div class="shell mast-inner">
+      <a href="./" class="brand"><span class="mark" aria-hidden="true">⌘</span> Atelier <em>NSI</em></a>
+      <label class="theme-label">Affichage <select id="theme"><option value="clair">Clair</option><option value="sombre">Sombre</option><option value="projecteur">Vidéoprojecteur</option></select></label>
+    </div>
+  </header>
+  <main class="shell" id="workspace" tabindex="-1">
+    <header class="intro">
+      <div class="subject"><span>TERMINALE · PROTOTYPE D’APPRENTISSAGE</span><h1>Laboratoires Python</h1></div>
+      <p>Formulez une hypothèse, examinez les données, puis faites évoluer le programme.</p>
+    </header>
+    <div class="toolbar">
+      <label for="lab">Laboratoire</label>
+      <select id="lab"><option value="references">Sommet partagé</option><option value="rle">Compression RLE</option><option value="sql">Requête relationnelle</option></select>
+      <label>Mode <select id="mode"><option value="apprentissage">Apprentissage</option><option value="entrainement">Entraînement</option></select></label><p id="phase" role="status">Prédire · étape 1 sur 5</p>
+    </div>
+    <ol class="steps" aria-label="Étapes PRIMM">
+      <li>Prédire</li><li>Exécuter</li><li>Examiner</li><li>Modifier</li><li>Créer</li>
+    </ol>
+    <div class="layout">
+      <aside class="card task" aria-labelledby="titre-tache">
+        <h2 id="titre-tache">Situation</h2>
+        <p id="brief"></p>
+        <div id="inputs"></div><label id="guide-label" hidden><input id="guide" type="checkbox" checked> Illustrer les étapes SQL guidées</label><button id="charger-rle" type="button" class="outline" hidden>Charger le fractionnement fondamental</button><p id="objectif" hidden></p>
+        <label id="hypothesis-label">Votre hypothèse <textarea id="hypothesis" rows="2" placeholder="Quelle observation attendez-vous ?"></textarea></label>
+        <button id="next-help" type="button" class="outline" hidden>Indice suivant · MicroAlbert</button><ol id="help-list"></ol><div id="transfer" hidden><h3>Nouvelle situation</h3><p id="transfer-task"></p></div><button id="solution-button" type="button" class="outline" hidden>Consulter la solution synthétique</button><section id="solution" hidden></section>
+      </aside>
+      <div class="workcolumn">
+      <section class="card coding" aria-labelledby="titre-python">
+        <div class="card-head"><h2 id="titre-python">Programme</h2><span class="file">Pyodide 0.27.7</span></div>
+        <div id="editor-shell" hidden><div id="editor"></div></div>
+        <p id="intro-code">Pour cette expérience, le programme devient visible après l’enregistrement de votre hypothèse.</p>
+        <div class="actions">
+          <button type="button" id="run">Enregistrer et exécuter</button>
+          <button type="button" id="stop" class="outline" hidden>Arrêter</button>
+          <button type="button" id="modify" class="outline" hidden>Modifier le programme</button>
+          <button type="button" id="make" class="outline" hidden>Ouvrir la situation de transfert</button>
+        </div>
+        <p id="status" role="status"></p>
+        <pre id="error" role="alert" hidden></pre>
+      </section>
+      <section class="card result" aria-labelledby="titre-resultat">
+        <div class="card-head"><h2 id="titre-resultat">Observations</h2><span class="file" id="engine"></span></div>
+        <p id="original-hypothesis" hidden></p><label id="revise" hidden>Révision ou auto-explication <textarea id="explanation" rows="2"></textarea></label><label id="cases-label" hidden>Cas de test <select id="cases"></select></label><div id="feedback" aria-live="polite"></div>
+        <section id="timeline" class="timeline" aria-label="États enregistrés" hidden></section><div id="visual"><p>Les résultats de l’exécution apparaîtront ici.</p></div>
+        <pre id="console" hidden></pre>
+      </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

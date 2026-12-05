@@ -1,0 +1,7277 @@
+[
+  {
+    "lab": "rle",
+    "source": "rle.py",
+    "inputs": [
+      {
+        "bits": 3,
+        "pixels": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          5,
+          5,
+          1
+        ]
+      }
+    ],
+    "trace": {
+      "version": 1,
+      "etats": [
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 1,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 11,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 16,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 23,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 24,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 2,
+          "fonction": "encoder",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "couples": []
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": []
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 7,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": []
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                1,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                1,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                1,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                3,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                3,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                3,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                4,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                4,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                4,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                5,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                5,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                5,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                6,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                6,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                6,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                7,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                7,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                7,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 2,
+            "couples": [
+              [
+                8,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 5,
+            "couples": [
+              [
+                8,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 7,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 5,
+            "couples": [
+              [
+                8,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 5,
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 5,
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 5,
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 5,
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 1,
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 7,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 1,
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 1,
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 1,
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 8,
+          "fonction": "encoder",
+          "variables": {
+            "pixel": 1,
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 25,
+          "fonction": "<module>",
+          "variables": {
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "stocker",
+          "variables": {
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 13,
+          "fonction": "stocker",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 13,
+          "fonction": "stocker",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 13,
+          "fonction": "stocker",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 13,
+          "fonction": "stocker",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 13,
+          "fonction": "stocker",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 26,
+          "fonction": "<module>",
+          "variables": {
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "stockes": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 17,
+          "fonction": "decoder",
+          "variables": {
+            "couples": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 18,
+          "fonction": "decoder",
+          "variables": {
+            "couples": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 19,
+          "fonction": "decoder",
+          "variables": {
+            "valeur": 2,
+            "compteur": 7,
+            "couples": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 18,
+          "fonction": "decoder",
+          "variables": {
+            "valeur": 2,
+            "compteur": 7,
+            "couples": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 19,
+          "fonction": "decoder",
+          "variables": {
+            "valeur": 5,
+            "compteur": 2,
+            "couples": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 18,
+          "fonction": "decoder",
+          "variables": {
+            "valeur": 5,
+            "compteur": 2,
+            "couples": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 19,
+          "fonction": "decoder",
+          "variables": {
+            "valeur": 1,
+            "compteur": 1,
+            "couples": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 18,
+          "fonction": "decoder",
+          "variables": {
+            "valeur": 1,
+            "compteur": 1,
+            "couples": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 20,
+          "fonction": "decoder",
+          "variables": {
+            "valeur": 1,
+            "compteur": 1,
+            "couples": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 20,
+          "fonction": "decoder",
+          "variables": {
+            "valeur": 1,
+            "compteur": 1,
+            "couples": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 28,
+          "fonction": "<module>",
+          "variables": {
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "stockes": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "sortie": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              5,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 29,
+          "fonction": "<module>",
+          "variables": {
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "stockes": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "sortie": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              5,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 30,
+          "fonction": "<module>",
+          "variables": {
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "stockes": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "sortie": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              5,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 31,
+          "fonction": "<module>",
+          "variables": {
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "stockes": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "sortie": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              5,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 32,
+          "fonction": "<module>",
+          "variables": {
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "stockes": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "sortie": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              5,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 27,
+          "fonction": "<module>",
+          "variables": {
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "stockes": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "sortie": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              5,
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 27,
+          "fonction": "<module>",
+          "variables": {
+            "couples": [
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "stockes": [
+              [
+                7,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "sortie": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              5,
+              5,
+              1
+            ]
+          }
+        }
+      ],
+      "tronquee": false,
+      "octetsEtats": 8710
+    },
+    "resultat": {
+      "original": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5,
+        5,
+        1
+      ],
+      "couples": [
+        [
+          8,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "stockes": [
+        [
+          7,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sortie": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5,
+        5,
+        1
+      ],
+      "identique": false
+    },
+    "execution": {
+      "entiers": true
+    }
+  },
+  {
+    "lab": "rle",
+    "source": "solutions/rle-fondamental.py",
+    "inputs": [
+      {
+        "bits": 8,
+        "pixels": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "trace": {
+      "version": 1,
+      "etats": [
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 2,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "<module>",
+          "variables": {
+            "borne": 255
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "borne": 255,
+            "couples": []
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": []
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": []
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                2,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                2,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                2,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                4,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                4,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                4,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                5,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                5,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                5,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                6,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                6,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                6,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                7,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                7,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                7,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                8,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                8,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                8,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                9,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                9,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                9,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                10,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                10,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                10,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                11,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                11,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                11,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                12,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                12,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                12,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                13,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                13,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                13,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                14,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                14,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                14,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                15,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                15,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                15,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                16,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                16,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                16,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                17,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                17,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                17,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                18,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                18,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                18,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                19,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                19,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                19,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                20,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                20,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                20,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                21,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                21,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                21,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                22,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                22,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                22,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                23,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                23,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                23,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                24,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                24,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                24,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                25,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                25,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                25,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                26,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                26,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                26,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                27,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                27,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                27,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                28,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                28,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                28,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                29,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                29,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                29,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                30,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                30,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                30,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                31,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                31,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                31,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                32,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                32,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                32,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                33,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                33,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                33,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                34,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                34,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                34,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                35,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                35,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                35,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                36,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                36,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                36,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                37,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                37,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                37,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                38,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                38,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                38,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                39,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                39,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                39,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                40,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                40,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                40,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                41,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                41,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                41,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                42,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                42,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                42,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                43,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                43,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                43,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                44,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                44,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                44,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                45,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                45,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                45,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                46,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                46,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                46,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                47,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                47,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                47,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                48,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                48,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                48,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                49,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                49,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                49,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                50,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                50,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                50,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                51,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                51,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                51,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                52,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 255,
+            "couples": [
+              [
+                52,
+                5
+              ]
+            ]
+          }
+        }
+      ],
+      "tronquee": true,
+      "octetsEtats": 21620
+    },
+    "resultat": {
+      "stockes": [
+        [
+          255,
+          5
+        ],
+        [
+          45,
+          5
+        ]
+      ],
+      "sortie": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "execution": {
+      "entiers": true
+    }
+  },
+  {
+    "lab": "references",
+    "source": "solutions/references-transfert.py",
+    "inputs": [
+      {
+        "operation": "remplacer",
+        "positions": [
+          4,
+          4,
+          0
+        ]
+      }
+    ],
+    "trace": {
+      "version": 1,
+      "tronquee": false,
+      "etats": [
+        {
+          "source": "harnais",
+          "phase": "Avant",
+          "liens": [
+            [
+              {
+                "instance": 1,
+                "x": 4
+              },
+              {
+                "instance": 2,
+                "x": 4
+              },
+              {
+                "instance": 3,
+                "x": 0
+              }
+            ],
+            [
+              {
+                "instance": 1,
+                "x": 4
+              },
+              {
+                "instance": 2,
+                "x": 4
+              }
+            ],
+            [
+              {
+                "instance": 3,
+                "x": 0
+              },
+              {
+                "instance": 1,
+                "x": 4
+              }
+            ]
+          ],
+          "ancien": 1
+        },
+        {
+          "source": "harnais",
+          "phase": "Après",
+          "liens": [
+            [
+              {
+                "instance": 4,
+                "x": 8
+              },
+              {
+                "instance": 2,
+                "x": 4
+              },
+              {
+                "instance": 3,
+                "x": 0
+              }
+            ],
+            [
+              {
+                "instance": 1,
+                "x": 4
+              },
+              {
+                "instance": 2,
+                "x": 4
+              }
+            ],
+            [
+              {
+                "instance": 3,
+                "x": 0
+              },
+              {
+                "instance": 4,
+                "x": 8
+              }
+            ]
+          ],
+          "ancien": 1
+        }
+      ]
+    },
+    "resultat": {
+      "avant": [
+        [
+          {
+            "instance": 1,
+            "x": 4
+          },
+          {
+            "instance": 2,
+            "x": 4
+          },
+          {
+            "instance": 3,
+            "x": 0
+          }
+        ],
+        [
+          {
+            "instance": 1,
+            "x": 4
+          },
+          {
+            "instance": 2,
+            "x": 4
+          }
+        ],
+        [
+          {
+            "instance": 3,
+            "x": 0
+          },
+          {
+            "instance": 1,
+            "x": 4
+          }
+        ]
+      ],
+      "apres": [
+        [
+          {
+            "instance": 4,
+            "x": 8
+          },
+          {
+            "instance": 2,
+            "x": 4
+          },
+          {
+            "instance": 3,
+            "x": 0
+          }
+        ],
+        [
+          {
+            "instance": 1,
+            "x": 4
+          },
+          {
+            "instance": 2,
+            "x": 4
+          }
+        ],
+        [
+          {
+            "instance": 3,
+            "x": 0
+          },
+          {
+            "instance": 4,
+            "x": 8
+          }
+        ]
+      ],
+      "partage": [
+        false,
+        true
+      ],
+      "meme_instance_faces": false,
+      "remplace": true,
+      "declarations": null
+    },
+    "execution": null
+  },
+  {
+    "lab": "references",
+    "source": "references.py",
+    "inputs": [
+      {
+        "operation": "modifier",
+        "positions": [
+          4,
+          4,
+          0
+        ]
+      }
+    ],
+    "trace": {
+      "version": 1,
+      "tronquee": false,
+      "etats": [
+        {
+          "source": "harnais",
+          "phase": "Avant",
+          "liens": [
+            [
+              {
+                "instance": 1,
+                "x": 4
+              },
+              {
+                "instance": 2,
+                "x": 4
+              },
+              {
+                "instance": 3,
+                "x": 0
+              }
+            ],
+            [
+              {
+                "instance": 1,
+                "x": 4
+              },
+              {
+                "instance": 2,
+                "x": 4
+              }
+            ],
+            [
+              {
+                "instance": 3,
+                "x": 0
+              },
+              {
+                "instance": 1,
+                "x": 4
+              }
+            ]
+          ],
+          "ancien": 1
+        },
+        {
+          "source": "harnais",
+          "phase": "Après",
+          "liens": [
+            [
+              {
+                "instance": 1,
+                "x": 8
+              },
+              {
+                "instance": 2,
+                "x": 4
+              },
+              {
+                "instance": 3,
+                "x": 0
+              }
+            ],
+            [
+              {
+                "instance": 1,
+                "x": 8
+              },
+              {
+                "instance": 2,
+                "x": 4
+              }
+            ],
+            [
+              {
+                "instance": 3,
+                "x": 0
+              },
+              {
+                "instance": 1,
+                "x": 8
+              }
+            ]
+          ],
+          "ancien": 1
+        }
+      ]
+    },
+    "resultat": {
+      "avant": [
+        [
+          {
+            "instance": 1,
+            "x": 4
+          },
+          {
+            "instance": 2,
+            "x": 4
+          },
+          {
+            "instance": 3,
+            "x": 0
+          }
+        ],
+        [
+          {
+            "instance": 1,
+            "x": 4
+          },
+          {
+            "instance": 2,
+            "x": 4
+          }
+        ],
+        [
+          {
+            "instance": 3,
+            "x": 0
+          },
+          {
+            "instance": 1,
+            "x": 4
+          }
+        ]
+      ],
+      "apres": [
+        [
+          {
+            "instance": 1,
+            "x": 8
+          },
+          {
+            "instance": 2,
+            "x": 4
+          },
+          {
+            "instance": 3,
+            "x": 0
+          }
+        ],
+        [
+          {
+            "instance": 1,
+            "x": 8
+          },
+          {
+            "instance": 2,
+            "x": 4
+          }
+        ],
+        [
+          {
+            "instance": 3,
+            "x": 0
+          },
+          {
+            "instance": 1,
+            "x": 8
+          }
+        ]
+      ],
+      "partage": [
+        true,
+        true
+      ],
+      "meme_instance_faces": true,
+      "remplace": false,
+      "declarations": null
+    },
+    "execution": null
+  },
+  {
+    "lab": "rle",
+    "source": "solutions/rle-fractionne.py",
+    "inputs": [
+      {
+        "bits": 2,
+        "pixels": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "trace": {
+      "version": 1,
+      "etats": [
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 1,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 3,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 4,
+          "fonction": "<module>",
+          "variables": {
+            "borne": 3
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "borne": 3,
+            "stockes": []
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 10,
+            "stockes": []
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 9,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 10,
+            "stockes": []
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 10,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 10,
+            "longueur": 3,
+            "stockes": []
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 11,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 10,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 7,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 9,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 7,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 10,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 7,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 11,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 7,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 4,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 9,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 4,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 10,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 4,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 11,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 4,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 1,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 9,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 1,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 10,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 1,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 11,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 1,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 0,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 5,
+            "borne": 3,
+            "restant": 0,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 3,
+            "borne": 3,
+            "restant": 1,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 9,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 3,
+            "borne": 3,
+            "restant": 1,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 10,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 3,
+            "borne": 3,
+            "restant": 1,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 11,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 3,
+            "borne": 3,
+            "restant": 1,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 3,
+            "borne": 3,
+            "restant": 0,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 3,
+            "borne": 3,
+            "restant": 0,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 0,
+            "borne": 3,
+            "restant": 5,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 9,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 0,
+            "borne": 3,
+            "restant": 5,
+            "longueur": 1,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 10,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 0,
+            "borne": 3,
+            "restant": 5,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 11,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 0,
+            "borne": 3,
+            "restant": 5,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 0,
+            "borne": 3,
+            "restant": 2,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 9,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 0,
+            "borne": 3,
+            "restant": 2,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 10,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 0,
+            "borne": 3,
+            "restant": 2,
+            "longueur": 2,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 11,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 0,
+            "borne": 3,
+            "restant": 2,
+            "longueur": 2,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 0,
+            "borne": 3,
+            "restant": 0,
+            "longueur": 2,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 0,
+            "borne": 3,
+            "restant": 0,
+            "longueur": 2,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 6,
+          "fonction": "<genexpr>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 1,
+            "borne": 3,
+            "restant": 3,
+            "longueur": 2,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 9,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 1,
+            "borne": 3,
+            "restant": 3,
+            "longueur": 2,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 10,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 1,
+            "borne": 3,
+            "restant": 3,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 11,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 1,
+            "borne": 3,
+            "restant": 3,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 8,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 1,
+            "borne": 3,
+            "restant": 0,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 5,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 1,
+            "borne": 3,
+            "restant": 0,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 12,
+          "fonction": "<module>",
+          "variables": {}
+        },
+        {
+          "source": "python",
+          "phase": "line",
+          "ligne": 13,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 1,
+            "borne": 3,
+            "restant": 0,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "sortie": [
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "source": "python",
+          "phase": "return",
+          "ligne": 13,
+          "fonction": "<module>",
+          "variables": {
+            "pixel": 1,
+            "borne": 3,
+            "restant": 0,
+            "longueur": 3,
+            "stockes": [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "sortie": [
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "tronquee": false,
+      "octetsEtats": 15613
+    },
+    "resultat": {
+      "stockes": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "sortie": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "execution": {
+      "entiers": true
+    }
+  },
+  {
+    "lab": "sql",
+    "source": "sql.py",
+    "inputs": [
+      {
+        "objets": [
+          [
+            "A",
+            "science"
+          ]
+        ],
+        "emprunts": [
+          [
+            "E2",
+            "A",
+            8
+          ],
+          [
+            "E3",
+            "A",
+            8
+          ],
+          [
+            "E5",
+            "A",
+            10
+          ]
+        ]
+      }
+    ],
+    "trace": {
+      "version": 1,
+      "etats": [
+        {
+          "source": "sqlite-guide",
+          "phase": "Relation objets · code PK",
+          "requete": "SELECT code, section FROM objets ORDER BY code",
+          "colonnes": [
+            "code",
+            "section"
+          ],
+          "lignes": [
+            [
+              "A",
+              "science"
+            ]
+          ]
+        },
+        {
+          "source": "sqlite-guide",
+          "phase": "Relation emprunts · code PK, objet FK",
+          "requete": "SELECT code, objet, jour FROM emprunts ORDER BY code",
+          "colonnes": [
+            "code",
+            "objet",
+            "jour"
+          ],
+          "lignes": [
+            [
+              "E2",
+              "A",
+              8
+            ],
+            [
+              "E3",
+              "A",
+              8
+            ],
+            [
+              "E5",
+              "A",
+              10
+            ]
+          ]
+        },
+        {
+          "source": "sqlite-guide",
+          "phase": "Jointure",
+          "requete": "SELECT e.code, e.jour, o.section FROM emprunts AS e JOIN objets AS o ON e.objet = o.code ORDER BY e.code",
+          "colonnes": [
+            "code",
+            "jour",
+            "section"
+          ],
+          "lignes": [
+            [
+              "E2",
+              8,
+              "science"
+            ],
+            [
+              "E3",
+              8,
+              "science"
+            ],
+            [
+              "E5",
+              10,
+              "science"
+            ]
+          ]
+        },
+        {
+          "source": "sqlite-guide",
+          "phase": "Sélection",
+          "requete": "SELECT e.code, e.jour, o.section FROM emprunts AS e JOIN objets AS o ON e.objet = o.code WHERE o.section = 'science' AND e.jour > 6 ORDER BY e.code",
+          "colonnes": [
+            "code",
+            "jour",
+            "section"
+          ],
+          "lignes": [
+            [
+              "E2",
+              8,
+              "science"
+            ],
+            [
+              "E3",
+              8,
+              "science"
+            ],
+            [
+              "E5",
+              10,
+              "science"
+            ]
+          ]
+        },
+        {
+          "source": "sqlite-guide",
+          "phase": "Projection avec multiplicité",
+          "requete": "SELECT e.jour FROM emprunts AS e JOIN objets AS o ON e.objet = o.code WHERE o.section = 'science' AND e.jour > 6 ORDER BY e.jour",
+          "colonnes": [
+            "jour"
+          ],
+          "lignes": [
+            [
+              8
+            ],
+            [
+              8
+            ],
+            [
+              10
+            ]
+          ]
+        },
+        {
+          "source": "sqlite-guide",
+          "phase": "Projection DISTINCT",
+          "requete": "SELECT DISTINCT e.jour FROM emprunts AS e JOIN objets AS o ON e.objet = o.code WHERE o.section = 'science' AND e.jour > 6 ORDER BY e.jour",
+          "colonnes": [
+            "jour"
+          ],
+          "lignes": [
+            [
+              8
+            ],
+            [
+              10
+            ]
+          ]
+        },
+        {
+          "source": "sqlite-guide",
+          "phase": "Tri sur deux clés",
+          "requete": "SELECT e.code, e.jour FROM emprunts AS e JOIN objets AS o ON e.objet = o.code WHERE o.section = 'science' AND e.jour > 6 ORDER BY e.jour, e.code",
+          "colonnes": [
+            "code",
+            "jour"
+          ],
+          "lignes": [
+            [
+              "E2",
+              8
+            ],
+            [
+              "E3",
+              8
+            ],
+            [
+              "E5",
+              10
+            ]
+          ]
+        },
+        {
+          "source": "sqlite-guide",
+          "phase": "Approfondissement · agrégation",
+          "requete": "SELECT o.section, COUNT(*) FROM emprunts AS e JOIN objets AS o ON e.objet = o.code GROUP BY o.section ORDER BY o.section",
+          "colonnes": [
+            "section",
+            "COUNT(*)"
+          ],
+          "lignes": [
+            [
+              "science",
+              3
+            ]
+          ]
+        }
+      ],
+      "tronquee": false
+    },
+    "resultat": {
+      "colonnes": [
+        "code",
+        "jour"
+      ],
+      "lignes": [
+        [
+          "E2",
+          8
+        ],
+        [
+          "E3",
+          8
+        ],
+        [
+          "E5",
+          10
+        ]
+      ],
+      "tronque": false,
+      "types": [
+        [
+          "str",
+          "int"
+        ],
+        [
+          "str",
+          "int"
+        ],
+        [
+          "str",
+          "int"
+        ]
+      ],
+      "sqlite": "3.39.0",
+      "requete": "SELECT e.code, e.jour\nFROM emprunts AS e\nJOIN objets AS o ON e.objet = o.code\nWHERE o.section = 'science' AND e.jour > 6\nORDER BY e.jour, e.code",
+      "plan": [
+        "SCAN e",
+        "SEARCH o USING INDEX sqlite_autoindex_objets_1 (code=?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    },
+    "execution": {
+      "colonnes": [
+        "code",
+        "jour"
+      ],
+      "lignes": [
+        [
+          "E2",
+          8
+        ],
+        [
+          "E3",
+          8
+        ],
+        [
+          "E5",
+          10
+        ]
+      ],
+      "tronque": false,
+      "types": [
+        [
+          "str",
+          "int"
+        ],
+        [
+          "str",
+          "int"
+        ],
+        [
+          "str",
+          "int"
+        ]
+      ],
+      "sqlite": "3.39.0",
+      "requete": "SELECT e.code, e.jour\nFROM emprunts AS e\nJOIN objets AS o ON e.objet = o.code\nWHERE o.section = 'science' AND e.jour > 6\nORDER BY e.jour, e.code",
+      "plan": [
+        "SCAN e",
+        "SEARCH o USING INDEX sqlite_autoindex_objets_1 (code=?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ],
+      "inverse": [
+        [
+          "E2",
+          8
+        ],
+        [
+          "E3",
+          8
+        ],
+        [
+          "E5",
+          10
+        ]
+      ],
+      "typesInverse": [
+        [
+          "str",
+          "int"
+        ],
+        [
+          "str",
+          "int"
+        ],
+        [
+          "str",
+          "int"
+        ]
+      ]
+    }
+  }
+]

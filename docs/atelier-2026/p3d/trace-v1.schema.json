@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "États enregistrés Atelier NSI",
+  "type": "object",
+  "required": ["version", "etats", "tronquee"],
+  "properties": {
+    "version": {"const": 1},
+    "tronquee": {"type": "boolean"},
+    "octetsEtats": {"type": "integer", "minimum": 0, "maximum": 65536},
+    "etats": {
+      "type": "array", "maxItems": 160,
+      "items": {
+        "type": "object",
+        "required": ["source", "phase"],
+        "properties": {
+          "source": {"enum": ["python", "harnais", "sqlite-guide"]},
+          "phase": {"type": "string"},
+          "ligne": {"type": "integer", "minimum": 1},
+          "fonction": {"type": "string"},
+          "variables": {"type": "object"},
+          "liens": {"type": "array"},
+          "ancien": {"type": "integer", "minimum": 1},
+          "requete": {"type": "string"},
+          "colonnes": {"type": "array"},
+          "lignes": {"type": "array"}
+        },
+        "allOf": [
+          {"if":{"properties":{"source":{"const":"python"}}},"then":{"required":["ligne","fonction","variables"]}},
+          {"if":{"properties":{"source":{"const":"harnais"}}},"then":{"required":["liens","ancien"]}},
+          {"if":{"properties":{"source":{"const":"sqlite-guide"}}},"then":{"required":["requete","colonnes","lignes"]}}
+        ]
+      }
+    }
+  }
+}

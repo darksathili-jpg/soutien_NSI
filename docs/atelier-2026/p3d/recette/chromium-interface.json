@@ -1,0 +1,162 @@
+{
+  "chromium": "156.0.8078.79",
+  "erreurs": [],
+  "externes": [],
+  "axe": [
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "clair",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "sombre",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "projecteur",
+      "horizontal": false,
+      "violations": [],
+      "incomplets": [
+        "color-contrast"
+      ]
+    }
+  ],
+  "mesures": [
+    {
+      "lab": "rle",
+      "diagnostic": "incorrect",
+      "ms": 2675
+    },
+    {
+      "lab": "rle",
+      "diagnostic": "conforme",
+      "ms": 2205
+    },
+    {
+      "lab": "rle",
+      "diagnostic": "conforme",
+      "ms": 2335
+    },
+    {
+      "lab": "references",
+      "diagnostic": "conforme",
+      "ms": 2266
+    },
+    {
+      "lab": "references",
+      "diagnostic": "conforme",
+      "ms": 2221
+    },
+    {
+      "lab": "references",
+      "diagnostic": "conforme",
+      "ms": 2149
+    },
+    {
+      "lab": "references",
+      "diagnostic": "conforme",
+      "ms": 2000
+    },
+    {
+      "lab": "sql",
+      "diagnostic": "conforme",
+      "ms": 2172
+    },
+    {
+      "lab": "sql",
+      "diagnostic": "conforme",
+      "ms": 2232
+    },
+    {
+      "lab": "sql",
+      "diagnostic": "invariant",
+      "ms": 2693
+    },
+    {
+      "lab": "sql",
+      "diagnostic": "conforme",
+      "ms": 2908
+    }
+  ],
+  "heapInitial": 2874340,
+  "traceRle": {
+    "etats": 67,
+    "octetsEtats": 8710,
+    "version": 1
+  },
+  "heapFinalApresGC": 8250944,
+  "workersRestants": 0
+}
