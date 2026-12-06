@@ -28,6 +28,12 @@ Les preuves d’interface proviennent de Chromium 156.0.8078.79 et de Pyodide 0.
 | G342 | PASS | Liens et boutons au clavier, réglage fléché, alternatives textuelles, [contrastes](recette/contrastes.json) et contrôles axe-core. |
 | G343 | PASS | [Corpus Chromium](recette/chromium-corpus.json) · [CPython](recette/cpython.json). Neuf références, 22 mutants détectés et un mutant équivalent. [Parcours](recette/interface.json) jusqu’au transfert et au carnet. |
 | G344 | PARTIEL | Mesures du tas de la page, latences et 60 changements de cas. Profil neuf, zéro requête externe et zéro Worker restant au point de repos. Comparaison ponctuelle avant/après, aucune qualification statistique de la mémoire WASM. [Mesures](MESURES.md) |
-| G345 | À VÉRIFIER | [Décision](DECISION.md). Vérification GitHub du paquet de revue en attente. |
+| G345 | PASS | [Décision](DECISION.md) et attestation de transfert ci-dessous. |
 
 G161 **BLOCKED**. R13 **PARTIEL**.
+
+## Attestation de transfert
+
+Le paquet ajoute 103 fichiers au seul dossier P3-F depuis le commit P3-E public audité. Les 494 blobs sur 627 objets de cet historique de base et les nouveaux fichiers ont été contrôlés contre les empreintes d’exclusion. Le SVG de base MicroAlbert a été contrôlé selon l’autorisation explicite et son empreinte Git. Les dérivés SVG ont été contrôlés pour les références locales et l’absence de script. Les 308 empreintes de 2025 correspondent.
+
+Les 103 fichiers de la livraison initiale ont été téléchargés anonymement et comparés octet par octet. La référence de `main` est restée à `5f058924130b44cb2d6a9a8576a0dd68e37ce3a0`. La source GitHub Pages reste `main`. GitHub Actions indique zéro exécution pour `revue-p3f`. [Livraison initiale vérifiée](https://github.com/darksathili-jpg/soutien_NSI/commit/78418ad5fd64c3e4533367f9df2af30dc45bece6)
