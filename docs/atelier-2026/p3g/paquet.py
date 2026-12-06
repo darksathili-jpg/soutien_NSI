@@ -12,17 +12,22 @@ FILES = [
     "site/assets/bricolage.woff2", "site/assets/inter.woff2", "site/assets/plex-mono.woff2",
     "session-2026", str(LAB),
 ]
-GUIDE = """# Atelier NSI 2026 · Prévisualisation P3-G
+GUIDE = r"""# Atelier NSI 2026 · Prévisualisation P3-G
 
-Extraire cette archive, ouvrir un terminal dans le dossier extrait et lancer :
+Extraire l’intégralité de l’archive. Sous Windows, lancer
+`session-2026/DEMARRER.cmd`. Depuis PowerShell, on peut aussi lancer :
 
-    python3 -m http.server 3938 --bind 127.0.0.1
+    py -3 .\session-2026\servir.py --ouvrir
 
-Ouvrir http://127.0.0.1:3938/session-2026/ dans Chromium. Les trois missions et le
-gestionnaire de projets s'ouvrent depuis ce portail. Le moteur, les polices et
-l'éditeur sont déjà fournis. Le navigateur doit autoriser le stockage local.
-L'origine dépend du port et de l'adresse. Exporter le profil avant de changer
-d'origine ou de navigateur. Les ressources d'apprentissage sont synthétiques.
+Sur les autres systèmes :
+
+    python3 session-2026/servir.py
+
+Ouvrir http://127.0.0.1:3938/session-2026/missions/ dans un navigateur récent.
+Les programmes, le moteur, les polices et l’éditeur sont dans le paquet.
+Le fichier index.html donne les instructions en cas d’ouverture directe.
+L’origine dépend du port et de l’adresse. Exporter le profil avant de changer
+d’origine ou de navigateur.
 """
 
 def tracked_files():
@@ -42,7 +47,10 @@ def package(output):
     entries["LISEZ-MOI.md"] = GUIDE.encode()
     entries["index.html"] = (
         '<!doctype html><meta charset="utf-8"><title>Atelier NSI 2026</title>'
-        '<main><a href="session-2026/">Ouvrir la session 2026</a></main>'
+        '<main><h1>Atelier NSI 2026</h1><p>Extrayez le ZIP. Sous Windows, lancez '
+        '<code>session-2026/DEMARRER.cmd</code>. Sinon, lancez '
+        '<code>python3 session-2026/servir.py</code>.</p>'
+        '<p><a href="http://127.0.0.1:3938/session-2026/missions/">Ouvrir le catalogue sur le serveur local</a></p></main>'
     ).encode()
     sums = "".join(f"{hashlib.sha256(data).hexdigest()}  {name}\n"
                    for name, data in sorted(entries.items()))

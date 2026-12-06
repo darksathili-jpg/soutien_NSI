@@ -1,0 +1,31 @@
+@import url('../portail.css');
+:root {--ink:#131f3b;--marine:#18376c;--paper:#fbf5e6;--yellow:#f6cb59;}
+body {margin:0;background:#f8f6ee;color:var(--ink);font-family:Inter,system-ui,sans-serif}
+.revue-wrap {width:min(72rem,100% - 2rem);margin-inline:auto}
+.revue-nav {padding-block:1rem;}
+.revue-nav a {color:var(--marine);font-weight:750}
+.comic-hero {background:var(--paper);border:2px solid var(--ink);display:grid;grid-template-columns:1fr minmax(100px,220px);align-items:center;padding:clamp(1rem,3vw,2.4rem);gap:1rem;box-shadow:6px 6px var(--ink);margin-bottom:2rem}
+.comic-hero h1 {font-family:Bricolage,system-ui,sans-serif;font-size:clamp(2rem,4.8vw,4.25rem);max-width:19ch;line-height:1.04;margin:.4rem 0 1rem}
+.comic-hero p {max-width:62ch}
+.comic-hero img {width:100%;height:auto;background:radial-gradient(circle,#172b493d 1px,transparent 1.5px) 0 0/.45rem .45rem,var(--yellow);border:2px solid var(--ink)}
+.comic-cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.2rem;margin-bottom:2rem}
+.comic-card {border:2px solid var(--ink);background:#fffaf0;color:var(--ink);padding:1rem;box-shadow:4px 4px var(--ink);display:grid;align-content:start}
+.comic-card:hover,.comic-card:focus-visible {outline:3px solid var(--marine);outline-offset:3px}
+.comic-card h2 {margin:.8rem 0 .45rem}
+.notation {background:var(--signature);color:#152136;border-block:2px solid #152136;padding:.65rem;font-family:monospace;font-size:1.1rem;font-weight:bold}
+.codage {--signature:#ffd774}.objets {--signature:#a9e3d6}.sql {--signature:#bad6fa}
+.mission-corps {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:1.5rem;margin-block:1.5rem}
+.mission-corps section {border-block-start:2px solid var(--ink);padding-block:.7rem;}
+.mission-corps li {margin-block:.45rem}
+.go {display:inline-block;background:var(--ink);color:#fff;padding:.7rem 1rem;text-decoration:none;font-weight:bold;margin:0 0 1.5rem}
+.go:focus-visible {outline:3px solid #995511;outline-offset:3px}
+@media (max-width:650px){.comic-hero{grid-template-columns:1fr 85px}.mission-corps{grid-template-columns:1fr}}
+.revue-nav label {display:inline-flex;gap:.45rem;align-items:center;margin-inline-start:1rem}
+.comic-card {text-decoration:none}
+.comic-card h2 {text-decoration:underline;text-underline-offset:.14em}
+.notation {overflow-wrap:anywhere}
+:root[data-theme=sombre] {--ink:#f2f7ff;--marine:#b9daff;--paper:#202d44;--yellow:#f6cb59}
+[data-theme=sombre] body {background:#151e30}
+[data-theme=sombre] .comic-card {background:#202d44}
+[data-theme=sombre] .go {color:#13213c}
+:root[data-theme=projecteur] {--paper:#fff8df;font-size:18px}

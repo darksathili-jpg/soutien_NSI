@@ -114,3 +114,13 @@ h2 { font-size:1.28rem; line-height:1.14; }
 .note-microalbert { position:relative; }
 .note-microalbert img { clip-path:inset(0 round 5px); }
 .note-microalbert img { object-view-box:inset(0 20% 51% 20%); }
+
+#boot-panel {margin-block:2rem;border-color:var(--accent)}
+.mission-exemple {padding:.6rem;border-inline-start:4px solid var(--comic);background:var(--surface)}
+#predire-question {font-weight:750}
+html[data-mission=rle] {--comic:#ffd774}
+html[data-mission=references] {--comic:#a9e3d6}
+html[data-mission=sql] {--comic:#bad6fa}
+html[data-parcours=guide][data-etape="0"] :is(#scientifique,#paco,#carnet,.split-control,.spaces) {display:none}
+html[data-parcours=guide][data-etape="0"] .workcolumn {grid-template-columns:1fr}
+html[data-parcours=guide][data-etape="0"] #studio .note-microalbert {display:none}

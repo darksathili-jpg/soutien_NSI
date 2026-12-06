@@ -7,17 +7,23 @@
   <title>Missions MicroAlbert · Atelier NSI 2026</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="planches.css">
-  <script type="module" src="atelier.mjs"></script>
+  <script defer src="demarrage.js"></script>
 </head>
 <body>
   <a class="skip" href="#workspace">Aller au poste de travail</a>
   <header class="masthead">
     <div class="shell mast-inner">
       <a href="../../../../session-2026/" class="brand"><span class="mark" aria-hidden="true"></span> Atelier <em>NSI</em></a>
-      <label class="theme-label">Affichage <select id="theme"><option value="clair">Clair</option><option value="sombre">Sombre</option><option value="projecteur">Vidéoprojecteur</option></select></label>
+      <label class="theme-label">Affichage <select id="theme" disabled><option value="clair">Clair</option><option value="sombre">Sombre</option><option value="projecteur">Vidéoprojecteur</option></select></label>
     </div>
   </header>
-  <main class="shell" id="workspace" tabindex="-1">
+  <section class="shell card" id="boot-panel" aria-labelledby="titre-demarrage">
+    <h1 id="titre-demarrage">Ouvrir la mission</h1>
+    <p id="boot-message" role="status">L’atelier ne peut démarrer que depuis un serveur HTTP local. Si ce message reste affiché, ouvrez le dossier extrait avec le lanceur.</p>
+    <p>Les données déjà enregistrées restent dans votre navigateur.</p>
+    <a href="../../../../session-2026/">Revenir au catalogue</a> · <a href="">Réessayer</a>
+  </section>
+  <main class="shell" id="workspace" tabindex="-1" hidden>
     <header class="intro">
       <div class="subject"><h1 id="mission-titre">Missions MicroAlbert</h1></div>
     </header>
@@ -31,10 +37,11 @@
       <select id="lab"><option value="references">Sommet partagé</option><option value="rle">Compression RLE</option><option value="sql">Requête relationnelle</option></select>
       <label>Mode <select id="mode"><option value="apprentissage">Apprentissage</option><option value="entrainement">Entraînement</option></select></label><p id="phase" role="status">Prédire · étape 1 sur 5</p>
     </div>
-    <div class="travail-local">
+    <p><span id="work-status" role="status">Ouverture du stockage local…</span></p>
+    <details class="outils-local"><summary>Profil, sauvegarde et transfert des données</summary><div class="travail-local">
       <label>Profil local <select id="work-profile"><option>A</option><option>B</option><option>C</option></select></label>
       <button id="work-save" type="button" class="outline">Enregistrer maintenant</button>
-      <span id="work-status" role="status">Ouverture du stockage local…</span>
+
       <details>
         <summary>Transférer ou effacer un profil</summary>
         <button id="work-export" type="button" class="outline">Exporter le profil</button>
@@ -42,21 +49,22 @@
         <button id="work-delete" type="button" class="outline">Effacer ce profil local</button>
       </details>
     </div>
+    </details>
     <ol class="steps" aria-label="Étapes PRIMM">
       <li>Prédire</li><li>Exécuter</li><li>Examiner</li><li>Modifier</li><li>Créer</li>
     </ol>
     <div class="mission-grid">
       <section class="task" aria-labelledby="titre-tache">
         <h2 id="titre-tache">Mission</h2>
-        <p id="brief"></p>
-        <details class="mission-protocole"><summary>Objectif, contrat et expériences</summary>
+        <p id="brief"></p><p id="mission-exemple" class="mission-exemple"></p>
+        <details class="mission-protocole" open><summary>Objectif, contrat et expériences</summary>
           <p id="mission-objective"></p><p id="mission-prerequisite"></p>
           <p id="mission-contract"></p><ol id="mission-tasks"></ol>
         </details>
         <div id="inputs"></div><label id="guide-label" hidden><input id="guide" type="checkbox" checked> Illustrer les étapes SQL guidées</label><button id="charger-rle" type="button" class="outline" hidden>Charger le fractionnement fondamental</button><p id="objectif" hidden></p><p id="guide-unavailable" hidden>Le guide du contrat initial est réservé à ce contrat. Exécutez votre requête libre pour le transfert.</p>
         <label id="strategy-label" hidden>Comment votre changement répond-il à l’objectif ? <textarea id="strategy" rows="2" maxlength="1000"></textarea></label>
-        <label id="hypothesis-label">Votre hypothèse <textarea id="hypothesis" maxlength="1000" rows="2" placeholder="Quelle observation attendez-vous ?"></textarea></label>
-        <button id="next-help" type="button" class="outline" hidden>Indice suivant · MicroAlbert</button><ol id="help-list"></ol><div id="transfer" hidden><h3>Nouvelle situation</h3><p id="transfer-task"></p></div><button id="solution-button" type="button" class="outline" hidden>Consulter la solution synthétique</button><section id="solution" hidden></section>
+        <p id="predire-question"></p><label id="hypothesis-label">Votre prévision et sa justification <textarea id="hypothesis" maxlength="1000" rows="2" placeholder="Quelle observation attendez-vous ?"></textarea></label>
+        <button id="predire-aide" type="button" class="outline">Aide pour commencer</button><p id="predire-indice" hidden></p><button id="next-help" type="button" class="outline" hidden>Indice suivant · MicroAlbert</button><ol id="help-list"></ol><div id="transfer" hidden><h3>Nouvelle situation</h3><p id="transfer-task"></p></div><button id="solution-button" type="button" class="outline" hidden>Consulter la solution synthétique</button><section id="solution" hidden></section>
       </section>
 
       <aside class="companion" id="compagnon" aria-label="MicroAlbert">

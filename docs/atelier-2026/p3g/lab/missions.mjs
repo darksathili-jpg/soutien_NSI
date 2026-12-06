@@ -1,6 +1,9 @@
 export const missions = {
   rle: {
     title:'Le mystère des pixels disparus',
+    exemple:'Exemple : [4, 4, 4, 1] s’écrit (3, 4), (1, 1).',
+    question:'Avec trois bits, combien de pixels peut désigner un seul couple ? Que risque-t-il d’arriver aux neuf 4 consécutifs ?',
+    indice:'Trois bits permettent d’écrire 111₂, soit 7. Compte ensuite les pixels qui restent.',
     brief:'Une balise solaire expédie des bandes de pixels vers un laboratoire. À l’arrivée, certaines zones ont rétréci. Détermine si la limite des compteurs explique ce que tu observes, puis rétablis la transmission sans perte.',
     prerequisite:'Listes, boucles, conditions et écriture binaire d’un entier.',
     objective:'Encoder et décoder des suites. Expliquer pourquoi le fractionnement garantit des compteurs bornés.',
@@ -12,6 +15,9 @@ export const missions = {
   },
   references: {
     title:'L’architecture des objets fantômes',
+    exemple:'Exemple : si a et b désignent la même liste, ajouter un élément par a change ce que b affiche.',
+    question:'Si tu remplaces la tuile 0 dans le registre, les assemblages pointent-ils encore vers l’ancienne tuile ?',
+    indice:'Suis une flèche depuis chaque assemblage. Seul l’emplacement visé par une affectation change de cible.',
     brief:'Deux maquettes de la galerie des structures utilisent une même tuile du registre. Après une réparation, une maquette affiche encore l’ancienne tuile. Enquête sur les liens entre les listes et les objets.',
     prerequisite:'Classes, attributs, listes, affectations et test d’identité.',
     objective:'Distinguer égalité et identité, mutation et remplacement, puis réattacher un seul lien.',
@@ -23,6 +29,9 @@ export const missions = {
   },
   sql: {
     title:'L’enquête dans les archives scientifiques',
+    exemple:'Exemple : deux lignes de codes différents peuvent désigner deux emprunts du même objet au même jour.',
+    question:'Le jour 6 doit-il apparaître ? Combien de lignes du jour 8 faut-il conserver ?',
+    indice:'Lis les codes d’emprunt et la section des objets. « Après 6 » exclut exactement la frontière.',
     brief:'La médiathèque du laboratoire doit retrouver les emprunts d’objets scientifiques. Certains prêts ont lieu le même jour. Le tableau doit conserver chaque emprunt et permettre de vérifier le tri.',
     prerequisite:'Tables, attributs, clés et lecture d’une requête SELECT.',
     objective:'Relier des tables, isoler un prédicat et justifier la projection, la multiplicité et l’ordre.',

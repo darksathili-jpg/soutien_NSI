@@ -6,6 +6,7 @@ function requestValue(request) {
   return new Promise((resolve,reject) => {
     request.onsuccess = () => resolve(request.result);
     request.onerror = () => reject(request.error);
+    if('onblocked' in request)request.onblocked=()=>reject(new Error('Stockage bloqué par un autre onglet. Fermez les anciens onglets puis rechargez.'));
   });
 }
 

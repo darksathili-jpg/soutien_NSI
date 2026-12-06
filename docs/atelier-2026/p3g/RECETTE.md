@@ -1,5 +1,7 @@
 # Recette P3-G · G346 à G370
 
+> Voir la [recette de la révision après retour utilisateur](ALERTE-RECETTE.md). La décision demeure NO GO.
+
 | Barrière | Statut | Preuve |
 |---|---|---|
 | G346 | PASS | 308 fichiers 2025 et [79 originaux](recette/resultats/integrite.json), bases P3 préservées. |
@@ -23,7 +25,7 @@
 | G364 | PASS | Empreintes des douze sprites inchangées et cadrage non destructif. La revue artistique indépendante reste partielle. [Centre](recette/resultats/pilotage.jpg) |
 | G365 | PASS | Quinze combinaisons de format/thème et zoom natif. [Chromium](recette/resultats/interface.json) · [Zoom](recette/resultats/zoom.json) |
 | G366 | PASS | Neuf références, 22 mutants détectés et un équivalent hérités. Sept cas de référence et deux mutants ajoutés. [Chromium](recette/resultats/chromium-corpus.json) · [CPython](recette/resultats/cpython.json) |
-| G367 | EN COURS | Les premiers essais échouent à 18 minutes et après 224 cycles réussis. Rejeux en cours. [Rapport](MESURES.md) |
+| G367 | PARTIEL | La version précédente a terminé 120 minutes et 300 cycles. La révision après alerte n’a pas hérité de ce résultat. [Rapport](MESURES.md) |
 | G368 | PARTIEL | Mesures du navigateur et délais documentés. G344 reste PARTIEL. [Rapport](MESURES.md) |
 | G369 | PASS | Paquet autonome rejoué depuis une extraction, profil neuf et requêtes limitées à l’origine locale. [Coupure et récupération](recette/resultats/connexion.json). [Paquet](Atelier-NSI-2026-P3-G.zip) |
 | G370 | PASS | Dossier et ZIP vérifiés sur GitHub. [Décision NO GO](DECISION.md). |

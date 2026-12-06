@@ -225,6 +225,9 @@ function setStep(value) {
   syncSolution();
   $('transfer-task').textContent = labs[lab].transfer;
   $('hypothesis-label').hidden = step !== 0;
+  $('predire-question').hidden=$('predire-aide').hidden=step!==0;
+  if(step!==0)$('predire-indice').hidden=true;
+  document.documentElement.dataset.etape=String(step);
   $('editor-shell').hidden = step === 0 && lab === 'rle';
   $('intro-code').hidden = step > 0 || lab !== 'rle';
   $('run').textContent = step === 0 ? 'Enregistrer et exécuter' : 'Exécuter le programme';
@@ -490,7 +493,12 @@ async function select(preserve=true) {
   $('run').disabled = true;
   const mission=labs[lab];
   $('mission-titre').textContent=mission.title;
+  document.documentElement.dataset.mission=lab;
   $('brief').textContent=mission.brief;
+  $('mission-exemple').textContent=mission.exemple;
+  $('predire-question').textContent=mission.question;
+  $('predire-indice').textContent=mission.indice;
+  $('predire-indice').hidden=true;
   $('mission-objective').textContent=mission.objective;
   $('mission-prerequisite').textContent='Prérequis · '+mission.prerequisite;
   $('mission-contract').textContent=mission.contract;
@@ -540,6 +548,7 @@ async function select(preserve=true) {
 }
 
 $('retry-mission').addEventListener('click',()=>void select(false));
+$('predire-aide').addEventListener('click',()=>{$('predire-indice').hidden=!$('predire-indice').hidden;});
 $('run').addEventListener('click',run);
 $('stop').addEventListener('click', () => {
   const interrupted=ticketView;
@@ -633,8 +642,9 @@ $('lab').addEventListener('change',()=>void select());
 $('theme').addEventListener('change', () => {document.documentElement.dataset.theme = $('theme').value;changed();});
 window.addEventListener('pagehide',()=>{stop();timeline.clear();if(exportURL)URL.revokeObjectURL(exportURL);});
 
-let storage, saveQueue, profile='A', profileEpoch=0, switchingProfile=false, saveTimer, unconfirmed=false, exportURL;
+let storage, storageError, saveQueue, profile='A', profileEpoch=0, switchingProfile=false, saveTimer, unconfirmed=false, exportURL;
 const entryMission=new URLSearchParams(location.search).get('mission');
+if(new URLSearchParams(location.search).get('parcours')==='guide')document.documentElement.dataset.parcours='guide';
 function report(state,message){
   if(state==='confirme'&&saveTimer)return;
   $('work-status').dataset.state=state;
@@ -705,12 +715,12 @@ async function loadProfile(target,requestedMission){
   if(storage){
     if(saved?.value) report('confirme','Profil '+profile+' rouvert depuis IndexedDB.');
     else report('pret','Profil '+profile+' prêt. Les modifications seront enregistrées localement.');
-  }else report('erreur','Stockage local indisponible. Exportez votre travail.');
+  }else report('erreur','Stockage local indisponible. '+(storageError??'')+' Exportez votre travail.');
 }
 async function initialize(){
   switchingProfile=true;
   locked(true);
-  try{storage=await openStorage();}catch(error){report('erreur',error.message);}
+  try{storage=await openStorage();}catch(error){storageError=error.message;}
   const requested=new URLSearchParams(location.search).get('profil');
   const target=profiles.includes(requested)?requested:'A';
   $('work-profile').value=target;
@@ -772,4 +782,4 @@ $('work-delete').addEventListener('click',async()=>{
   finally{switchingProfile=false;locked(false);}
 });
 
-initialize();
+export const demarrage=initialize();

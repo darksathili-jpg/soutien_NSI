@@ -12,3 +12,5 @@
 La recette institutionnelle emploie trois situations synthétiques. Le dossier soumet leur intégration à la revue. Il ne contient pas de conclusion sur les bénéfices pédagogiques.
 
 **Décision à ce point de revue · NO GO pour P3-H.** Le paquet, les parcours et la persistance peuvent être examinés. Les premiers essais d’endurance ont échoué avant les seuils de durée et de cycles. Les relances doivent être jugées sur leurs journaux complets, en conservant les échecs initiaux. G367 n’est pas validé et G368 demeure PARTIEL.
+
+Après l’alerte, **NO GO maintenu sur décision du propriétaire**. Les deux rejeux de la version précédente ont finalement atteint 120 minutes et 300 cycles. La reprise du démarrage, du catalogue et du parcours est soumise à une nouvelle validation humaine des trois missions. [Dossier de reprise](ALERTE-RECETTE.md)

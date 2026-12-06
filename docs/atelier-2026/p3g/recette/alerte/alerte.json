@@ -1,0 +1,49 @@
+{
+  "chromium": "156.0.8078.79",
+  "situations": [
+    {
+      "key": "rle",
+      "expected": "incorrect",
+      "resolution": true,
+      "requêtesExternes": []
+    },
+    {
+      "key": "references",
+      "expected": "conforme",
+      "resolution": true,
+      "requêtesExternes": []
+    },
+    {
+      "key": "sql",
+      "expected": "conforme",
+      "resolution": true,
+      "requêtesExternes": []
+    }
+  ],
+  "defauts": [
+    {
+      "name": "editor-absent",
+      "message": "Démarrage impossible. Vérifiez que le ZIP est entièrement extrait et servi par le lanceur. Détail : Failed to fetch dynamically imported module: http://127.0.0.1:3943/docs/atelier-2026/p3g/lab/atelier.mjs"
+    },
+    {
+      "name": "module-mime",
+      "message": "Démarrage impossible. Vérifiez que le ZIP est entièrement extrait et servi par le lanceur. Détail : Failed to fetch dynamically imported module: http://127.0.0.1:3943/docs/atelier-2026/p3g/lab/atelier.mjs"
+    },
+    {
+      "name": "indexeddb-blocked-injecte",
+      "message": "Stockage local indisponible. Stockage bloqué par un autre onglet. Fermez les anciens onglets puis rechargez. Exportez votre travail."
+    }
+  ],
+  "avantHTTP": {
+    "titre": "Le mystère des pixels disparus",
+    "mime": "text/javascript"
+  },
+  "avantMIME": {
+    "messages": [
+      "Failed to load resource: the server responded with a status of 404 (File not found)",
+      "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"application/octet-stream\". Strict MIME type checking is enforced for module scripts per HTML spec."
+    ],
+    "titre": "Missions MicroAlbert"
+  },
+  "file": "Error: page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR (navigation file://)"
+}

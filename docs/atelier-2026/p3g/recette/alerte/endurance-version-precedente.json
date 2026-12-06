@@ -1,0 +1,34 @@
+[
+  {
+    "campagne": "A",
+    "terminee": true,
+    "duree_observee_s": 7200.018,
+    "cycles_worker": 0,
+    "parcours_ui": 96,
+    "echantillons_repos": 289,
+    "workers_max_aux_echantillons": 0,
+    "tas_repos_max_octets": 13412240,
+    "rss_max_kio": 770252,
+    "rss_echantillons": 120,
+    "pss": null,
+    "variation_tas_5_points_octets": 1006472,
+    "theme_ms_p95": 105,
+    "execution_complete_ms_p95": 4688
+  },
+  {
+    "campagne": "B",
+    "terminee": true,
+    "duree_observee_s": 843.275,
+    "cycles_worker": 300,
+    "parcours_ui": 30,
+    "echantillons_repos": 61,
+    "workers_max_aux_echantillons": 0,
+    "tas_repos_max_octets": 10300336,
+    "rss_max_kio": 804964,
+    "rss_echantillons": 14,
+    "pss": null,
+    "variation_tas_5_points_octets": 1410704,
+    "theme_ms_p95": 70,
+    "execution_complete_ms_p95": 3835
+  }
+]

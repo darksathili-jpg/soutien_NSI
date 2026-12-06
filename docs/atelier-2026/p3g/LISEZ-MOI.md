@@ -4,14 +4,14 @@
 - [Recette G346 à G370](RECETTE.md) · [Mesures et endurance](MESURES.md) · [Décision et risques](DECISION.md)
 - [Paquet autonome](Atelier-NSI-2026-P3-G.zip) · [Sources](lab) · [Preuves](recette/resultats)
 
-Télécharger et extraire le paquet. Démarrer depuis le dossier extrait, puis ouvrir le portail de session dans Chromium.
+La [recette après l’alerte](ALERTE-RECETTE.md) est le point d’entrée pour la revue. Télécharger et extraire le paquet intégralement. Windows : lancer `session-2026/DEMARRER.cmd`. Sur les autres systèmes :
 
 ```sh
 sha256sum --quiet -c SHA256SUMS
-python3 -m http.server 3938 --bind 127.0.0.1
+python3 session-2026/servir.py
 ```
 
-Le portail est accessible sur `http://127.0.0.1:3938/session-2026/`. Le ZIP contient le moteur, l’éditeur compilé, les roues et les polices. La séance peut se dérouler hors ligne. Les archives de profils sont des exports locaux distincts du paquet de prévisualisation.
+Ouvrir `http://127.0.0.1:3938/session-2026/missions/`. Pour retrouver un profil existant, conserver l’adresse et le port utilisés précédemment. Le lanceur sert les modules avec les types MIME requis. Aucun téléchargement supplémentaire n’est nécessaire pendant l’activité.
 
 ## Reproduire les tests
 
