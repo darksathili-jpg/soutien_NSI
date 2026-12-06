@@ -1,0 +1,206 @@
+[
+  {
+    "theme": "clair",
+    "mesures": [
+      {
+        "a": "ink",
+        "b": "panel",
+        "fg": "#142936",
+        "bg": "#fffefa",
+        "ratio": 14.861681755694807
+      },
+      {
+        "a": "muted",
+        "b": "panel",
+        "fg": "#415761",
+        "bg": "#fffefa",
+        "ratio": 7.53775831884838
+      },
+      {
+        "a": "accent-ink",
+        "b": "accent",
+        "fg": "#fff",
+        "bg": "#005c56",
+        "ratio": 7.879228366180397
+      },
+      {
+        "a": "ink",
+        "b": "editor",
+        "fg": "#142936",
+        "bg": "#f7f9f4",
+        "ratio": 14.149123840686691
+      },
+      {
+        "a": "keyword",
+        "b": "editor",
+        "fg": "#6c238c",
+        "bg": "#f7f9f4",
+        "ratio": 8.778817169830647
+      },
+      {
+        "a": "literal",
+        "b": "editor",
+        "fg": "#935014",
+        "bg": "#f7f9f4",
+        "ratio": 5.830022823683111
+      },
+      {
+        "a": "comment",
+        "b": "editor",
+        "fg": "#39596a",
+        "bg": "#f7f9f4",
+        "ratio": 7.047713385077284
+      },
+      {
+        "a": "comic-ink",
+        "b": "comic",
+        "fg": "#282112",
+        "bg": "#f5c659",
+        "ratio": 9.953953096132654
+      },
+      {
+        "a": "focus",
+        "b": "panel",
+        "fg": "#844200",
+        "bg": "#fffefa",
+        "ratio": 7.538474859170032
+      }
+    ]
+  },
+  {
+    "theme": "sombre",
+    "mesures": [
+      {
+        "a": "ink",
+        "b": "panel",
+        "fg": "#f2f7f8",
+        "bg": "#182a36",
+        "ratio": 13.655114467287408
+      },
+      {
+        "a": "muted",
+        "b": "panel",
+        "fg": "#c5d6db",
+        "bg": "#182a36",
+        "ratio": 9.847300176291418
+      },
+      {
+        "a": "accent-ink",
+        "b": "accent",
+        "fg": "#182a36",
+        "bg": "#a9efda",
+        "ratio": 11.27385922627524
+      },
+      {
+        "a": "ink",
+        "b": "editor",
+        "fg": "#f2f7f8",
+        "bg": "#12222d",
+        "ratio": 15.037814917059684
+      },
+      {
+        "a": "keyword",
+        "b": "editor",
+        "fg": "#e4a8f9",
+        "bg": "#12222d",
+        "ratio": 8.718322044997842
+      },
+      {
+        "a": "literal",
+        "b": "editor",
+        "fg": "#ffc994",
+        "bg": "#12222d",
+        "ratio": 10.858892154071128
+      },
+      {
+        "a": "comment",
+        "b": "editor",
+        "fg": "#a9c5d5",
+        "bg": "#12222d",
+        "ratio": 9.001947465062642
+      },
+      {
+        "a": "comic-ink",
+        "b": "comic",
+        "fg": "#282112",
+        "bg": "#f0bb58",
+        "ratio": 9.080209357097937
+      },
+      {
+        "a": "focus",
+        "b": "panel",
+        "fg": "#ffd778",
+        "bg": "#182a36",
+        "ratio": 10.709950767601084
+      }
+    ]
+  },
+  {
+    "theme": "projecteur",
+    "mesures": [
+      {
+        "a": "ink",
+        "b": "panel",
+        "fg": "#101d25",
+        "bg": "#fffefa",
+        "ratio": 16.994107729362344
+      },
+      {
+        "a": "muted",
+        "b": "panel",
+        "fg": "#304958",
+        "bg": "#fffefa",
+        "ratio": 9.375141251156247
+      },
+      {
+        "a": "accent-ink",
+        "b": "accent",
+        "fg": "#fff",
+        "bg": "#005048",
+        "ratio": 9.370648392693523
+      },
+      {
+        "a": "ink",
+        "b": "editor",
+        "fg": "#101d25",
+        "bg": "#fffefa",
+        "ratio": 16.994107729362344
+      },
+      {
+        "a": "keyword",
+        "b": "editor",
+        "fg": "#6c238c",
+        "bg": "#fffefa",
+        "ratio": 9.220923389919282
+      },
+      {
+        "a": "literal",
+        "b": "editor",
+        "fg": "#935014",
+        "bg": "#fffefa",
+        "ratio": 6.123626085232607
+      },
+      {
+        "a": "comment",
+        "b": "editor",
+        "fg": "#39596a",
+        "bg": "#fffefa",
+        "ratio": 7.40264023509217
+      },
+      {
+        "a": "comic-ink",
+        "b": "comic",
+        "fg": "#231b10",
+        "bg": "#f6cb59",
+        "ratio": 11.009930545202161
+      },
+      {
+        "a": "focus",
+        "b": "panel",
+        "fg": "#763800",
+        "bg": "#fffefa",
+        "ratio": 8.90810385772389
+      }
+    ]
+  }
+]

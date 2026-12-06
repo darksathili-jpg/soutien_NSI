@@ -1,0 +1,16 @@
+{
+  "chromium": "156.0.8078.79",
+  "etapes": [
+    "Navigation portail et reprise non destructive d’une base IndexedDB P2-H réelle",
+    "Fermeture et réouverture durables, programme et thème, instantané historique isolé",
+    "Boucle infinie interrompue, changement de mission sans trace obsolète, limite de données",
+    "Deux onglets, rejet CAS, brouillon du second exportable, garde de fermeture",
+    "Export complet et reprise en profil neuf, modification de contexte importée rejetée",
+    "Suppression confirmée et isolation par profil local",
+    "Abort réel, QuotaExceededError injectée, garde de fermeture et reprise sans perte",
+    "Dépendance SQLite indisponible : diagnostic réel et aucune résolution externe",
+    "Changement de version IndexedDB ferme les connexions et préserve le brouillon exportable"
+  ],
+  "externes": [],
+  "erreurs": []
+}

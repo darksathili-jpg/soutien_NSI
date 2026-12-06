@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr" data-theme="clair">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>Missions MicroAlbert · Atelier NSI 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="planches.css">
+  <script type="module" src="atelier.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Aller au poste de travail</a>
+  <header class="masthead">
+    <div class="shell mast-inner">
+      <a href="../../../../session-2026/" class="brand"><span class="mark" aria-hidden="true"></span> Atelier <em>NSI</em></a>
+      <label class="theme-label">Affichage <select id="theme"><option value="clair">Clair</option><option value="sombre">Sombre</option><option value="projecteur">Vidéoprojecteur</option></select></label>
+    </div>
+  </header>
+  <main class="shell" id="workspace" tabindex="-1">
+    <header class="intro">
+      <div class="subject"><h1 id="mission-titre">Missions MicroAlbert</h1></div>
+    </header>
+    <nav class="spaces" aria-label="Espaces de l’atelier">
+      <a href="#pilotage">Centre de pilotage</a><a href="#studio">Studio Python</a><a href="#scientifique">Laboratoire scientifique</a>
+      <a href="#paco">Studio oral</a><a href="#carnet">Carnet scientifique</a>
+    </nav>
+    <section id="pilotage" aria-label="Centre de pilotage" tabindex="-1">
+    <div class="toolbar">
+      <label for="lab">Laboratoire</label>
+      <select id="lab"><option value="references">Sommet partagé</option><option value="rle">Compression RLE</option><option value="sql">Requête relationnelle</option></select>
+      <label>Mode <select id="mode"><option value="apprentissage">Apprentissage</option><option value="entrainement">Entraînement</option></select></label><p id="phase" role="status">Prédire · étape 1 sur 5</p>
+    </div>
+    <div class="travail-local">
+      <label>Profil local <select id="work-profile"><option>A</option><option>B</option><option>C</option></select></label>
+      <button id="work-save" type="button" class="outline">Enregistrer maintenant</button>
+      <span id="work-status" role="status">Ouverture du stockage local…</span>
+      <details>
+        <summary>Transférer ou effacer un profil</summary>
+        <button id="work-export" type="button" class="outline">Exporter le profil</button>
+        <label>Importer un profil JSON <input id="work-import" type="file" accept=".json,application/json"></label>
+        <button id="work-delete" type="button" class="outline">Effacer ce profil local</button>
+      </details>
+    </div>
+    <ol class="steps" aria-label="Étapes PRIMM">
+      <li>Prédire</li><li>Exécuter</li><li>Examiner</li><li>Modifier</li><li>Créer</li>
+    </ol>
+    <div class="mission-grid">
+      <section class="task" aria-labelledby="titre-tache">
+        <h2 id="titre-tache">Mission</h2>
+        <p id="brief"></p>
+        <details class="mission-protocole"><summary>Objectif, contrat et expériences</summary>
+          <p id="mission-objective"></p><p id="mission-prerequisite"></p>
+          <p id="mission-contract"></p><ol id="mission-tasks"></ol>
+        </details>
+        <div id="inputs"></div><label id="guide-label" hidden><input id="guide" type="checkbox" checked> Illustrer les étapes SQL guidées</label><button id="charger-rle" type="button" class="outline" hidden>Charger le fractionnement fondamental</button><p id="objectif" hidden></p><p id="guide-unavailable" hidden>Le guide du contrat initial est réservé à ce contrat. Exécutez votre requête libre pour le transfert.</p>
+        <label id="strategy-label" hidden>Comment votre changement répond-il à l’objectif ? <textarea id="strategy" rows="2" maxlength="1000"></textarea></label>
+        <label id="hypothesis-label">Votre hypothèse <textarea id="hypothesis" maxlength="1000" rows="2" placeholder="Quelle observation attendez-vous ?"></textarea></label>
+        <button id="next-help" type="button" class="outline" hidden>Indice suivant · MicroAlbert</button><ol id="help-list"></ol><div id="transfer" hidden><h3>Nouvelle situation</h3><p id="transfer-task"></p></div><button id="solution-button" type="button" class="outline" hidden>Consulter la solution synthétique</button><section id="solution" hidden></section>
+      </section>
+
+      <aside class="companion" id="compagnon" aria-label="MicroAlbert">
+        <div class="companion-portrait"><img src="microalbert/face-repos.png" alt="" width="128" height="128"></div>
+        <div class="companion-copy"><strong data-intervention>MicroAlbert</strong><p data-intervention></p></div>
+      </aside>
+    </div>
+    </section>
+    <div class="workbench">
+      <label class="split-control">Largeur du studio Python <input id="split-size" type="range" min="45" max="65" value="55" aria-valuetext="55 % pour le code"></label>
+      <div class="workcolumn">
+      <section id="studio" tabindex="-1" class="card coding" aria-labelledby="titre-python">
+        <div class="card-head"><h2 id="titre-python">Studio Python</h2><span class="file">Pyodide 0.27.7</span></div>
+        <div id="editor-shell" hidden><div id="editor"></div></div>
+        <p id="intro-code">Pour cette expérience, le programme devient visible après l’enregistrement de votre hypothèse.</p>
+        <div class="actions">
+          <button type="button" id="run" disabled>Enregistrer et exécuter</button>
+          <button type="button" id="stop" class="outline" hidden>Arrêter</button>
+          <button type="button" id="modify" class="outline" hidden>Modifier le programme</button>
+          <button type="button" id="make" class="outline" hidden>Ouvrir la situation de transfert</button>
+        </div>
+        <p id="status" role="status"></p>
+        <pre id="error" role="alert" hidden></pre>
+        <div class="oral-invite note-microalbert"><img src="microalbert/face-repos.png" alt="" width="44" height="44"><p><strong>MicroAlbert</strong> · Avant de modifier le code, choisis un cas qui pourrait contredire ta prévision.</p></div>
+
+      </section>
+      <section id="scientifique" tabindex="-1" class="card result" aria-labelledby="titre-resultat">
+        <div class="card-head"><h2 id="titre-resultat">Laboratoire scientifique</h2><span class="file" id="engine"></span></div>
+        <p id="original-hypothesis" hidden></p><label id="revise" hidden>Révision ou auto-explication <textarea id="explanation" maxlength="1000" rows="2"></textarea></label><label id="cases-label" hidden>Cas de test <select id="cases"></select></label><div id="feedback" aria-live="polite"></div>
+        <section id="timeline" class="timeline" aria-label="États enregistrés" hidden></section><div id="visual"><p>Les résultats de l’exécution apparaîtront ici.</p></div>
+        <pre id="console" hidden></pre>
+        <div class="oral-invite note-microalbert"><img src="microalbert/face-repos.png" alt="" width="44" height="44"><p><strong>MicroAlbert</strong> · Compare ce que tu avais prévu avec le cas affiché. Quel fait te permet de trancher ?</p></div>
+
+      </section>
+      </div>
+    </div>
+    <details class="card paco" id="paco">
+      <summary>Studio oral</summary>
+      <div class="oral-header">
+        <label>Question <select id="paco-question"></select></label>
+        <h2 id="paco-prompt"></h2>
+        <p id="paco-scope"></p>
+        <div class="oral-invite"><img src="microalbert/face-repos.png" alt="" width="60" height="60"><p><strong>MicroAlbert</strong> · Formule ta réponse à voix haute ou dans le mode de communication de ton choix. Aucun enregistrement.</p></div>
+      </div>
+      <details class="study-panel"><summary>Préparer sa réponse</summary>
+        <label>Vos notes (facultatif) <textarea id="preparation" maxlength="1000" rows="3"></textarea></label>
+      </details>
+      <div class="actions">
+        <button type="button" class="outline" id="paco-next">Relance suivante</button>
+        <button type="button" class="outline" id="paco-compare">Voir les éléments de comparaison</button>
+      </div>
+      <ol id="paco-followups"></ol><section id="paco-answers" hidden></section>
+      <details class="study-panel"><summary>Faire le bilan et transférer</summary>
+        <label>Auto-évaluation <textarea id="autoevaluation" maxlength="1000" rows="3" placeholder="Qu’ai-je justifié ? Sur quel exemple ? Que dois-je vérifier ?"></textarea></label>
+        <p id="paco-transfer"></p>
+        <label>Appréciation humaine déclarée (facultatif) <textarea id="appreciation" maxlength="1000" rows="2"></textarea></label>
+      </details>
+    </details>
+    <section id="carnet" tabindex="-1" class="card paco" aria-labelledby="titre-carnet">
+      <h2 id="titre-carnet">Carnet scientifique</h2>
+      <div class="oral-invite note-microalbert"><img src="microalbert/face-repos.png" alt="" width="44" height="44"><p><strong>MicroAlbert</strong> · Garde une observation qui t’a fait changer d’hypothèse, puis exporte ton carnet.</p></div><p id="conservation" class="conservation">Carnet en mémoire. Exportez-le pour le conserver.</p>
+      <ul id="paco-summary"></ul>
+      <div class="actions">
+        <button type="button" class="outline" id="paco-export">Exporter le carnet</button>
+        <label>Rouvrir un carnet JSON <input type="file" id="paco-import" accept="application/json,.json"></label>
+      </div>
+      <p id="paco-status" role="status"></p>
+      <details id="carnet-history"><summary>Historique du carnet</summary>
+        <label>Afficher <select id="paco-history-type"><option value="">Tous les types</option><option value="annotation">Annotations</option><option value="observation">Observations</option><option value="preparation">Préparations</option><option value="appreciation">Appréciations</option></select></label>
+        <p id="paco-history-count"></p><button id="paco-history-more" type="button" class="outline" hidden>Afficher 40 entrées de plus</button>
+        <h3>Essai actuel</h3><div id="carnet-current"></div>
+        <h3>Historique et préparations</h3><div id="paco-history"></div>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

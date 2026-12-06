@@ -1,0 +1,279 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "mission",
+    "theme",
+    "mode",
+    "guide",
+    "espace",
+    "largeur",
+    "carnet",
+    "brouillons"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "mission": {
+      "enum": [
+        "rle",
+        "references",
+        "sql"
+      ]
+    },
+    "theme": {
+      "enum": [
+        "clair",
+        "sombre",
+        "projecteur"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "apprentissage",
+        "entrainement"
+      ]
+    },
+    "guide": {
+      "type": "boolean"
+    },
+    "espace": {
+      "enum": [
+        "",
+        "#pilotage",
+        "#studio",
+        "#scientifique",
+        "#paco",
+        "#carnet"
+      ]
+    },
+    "largeur": {
+      "type": "integer",
+      "minimum": 45,
+      "maximum": 65
+    },
+    "carnet": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "entrees": {
+          "type": "array",
+          "maxItems": 500
+        }
+      },
+      "required": [
+        "version",
+        "entrees"
+      ],
+      "additionalProperties": false,
+      "description": "Le carnet applique le schéma et le validateur P3-F-R réutilisés."
+    },
+    "brouillons": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "rle": {
+          "type": "object",
+          "required": [
+            "code",
+            "baseline",
+            "prediction",
+            "explanation",
+            "strategy",
+            "step",
+            "values"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "maxLength": 98304
+            },
+            "baseline": {
+              "type": "string",
+              "maxLength": 98304
+            },
+            "prediction": {
+              "type": "string",
+              "maxLength": 4000
+            },
+            "explanation": {
+              "type": "string",
+              "maxLength": 4000
+            },
+            "strategy": {
+              "type": "string",
+              "maxLength": 4000
+            },
+            "step": {
+              "enum": [
+                0,
+                2,
+                3,
+                4
+              ]
+            },
+            "values": {
+              "type": "array",
+              "maxItems": 8,
+              "items": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "prefixItems": [
+                  {
+                    "enum": [
+                      "bits",
+                      "recipe",
+                      "operation"
+                    ]
+                  },
+                  {
+                    "type": "string",
+                    "maxLength": 4000
+                  }
+                ]
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "references": {
+          "type": "object",
+          "required": [
+            "code",
+            "baseline",
+            "prediction",
+            "explanation",
+            "strategy",
+            "step",
+            "values"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "maxLength": 98304
+            },
+            "baseline": {
+              "type": "string",
+              "maxLength": 98304
+            },
+            "prediction": {
+              "type": "string",
+              "maxLength": 4000
+            },
+            "explanation": {
+              "type": "string",
+              "maxLength": 4000
+            },
+            "strategy": {
+              "type": "string",
+              "maxLength": 4000
+            },
+            "step": {
+              "enum": [
+                0,
+                2,
+                3,
+                4
+              ]
+            },
+            "values": {
+              "type": "array",
+              "maxItems": 8,
+              "items": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "prefixItems": [
+                  {
+                    "enum": [
+                      "bits",
+                      "recipe",
+                      "operation"
+                    ]
+                  },
+                  {
+                    "type": "string",
+                    "maxLength": 4000
+                  }
+                ]
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "sql": {
+          "type": "object",
+          "required": [
+            "code",
+            "baseline",
+            "prediction",
+            "explanation",
+            "strategy",
+            "step",
+            "values"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "maxLength": 98304
+            },
+            "baseline": {
+              "type": "string",
+              "maxLength": 98304
+            },
+            "prediction": {
+              "type": "string",
+              "maxLength": 4000
+            },
+            "explanation": {
+              "type": "string",
+              "maxLength": 4000
+            },
+            "strategy": {
+              "type": "string",
+              "maxLength": 4000
+            },
+            "step": {
+              "enum": [
+                0,
+                2,
+                3,
+                4
+              ]
+            },
+            "values": {
+              "type": "array",
+              "maxItems": 8,
+              "items": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "prefixItems": [
+                  {
+                    "enum": [
+                      "bits",
+                      "recipe",
+                      "operation"
+                    ]
+                  },
+                  {
+                    "type": "string",
+                    "maxLength": 4000
+                  }
+                ]
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Les contraintes UTF-8, les contextes d’annotations et les champs éditables propres à chaque mission sont également validés à l’exécution."
+}

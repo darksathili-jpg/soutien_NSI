@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr" data-theme="clair">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src blob:; connect-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Projets Python · Atelier NSI 2026</title>
+  <link rel="icon" href="../../site/assets/favicon.png">
+  <link rel="stylesheet" href="../portail.css">
+  <link rel="stylesheet" href="./projets.css">
+  <script defer src="../theme.js"></script>
+  <script defer src="./vendor/zip-native-2.25.1.min.js"></script>
+  <script type="module" src="./interface.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="top">
+    <div class="wrap nav">
+      <span class="brand"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Atelier <b>NSI</b></span>
+      <label class="theme-label">Affichage
+        <select id="theme">
+          <option value="clair">Clair</option>
+          <option value="sombre">Sombre</option>
+          <option value="projecteur">Vidéoprojecteur</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main class="wrap" id="contenu" tabindex="-1">
+    <a class="back" href="../"><span aria-hidden="true">←</span> Catalogue 2026</a>
+    <div class="page-heading">
+      <p class="eyebrow">Session 2026</p>
+      <h1>Projets Python</h1>
+      <p>Éditez et exécutez un projet Python multifichier, puis exportez votre travail.</p>
+    </div>
+    <section class="project-controls surface" aria-label="Ouvrir un projet">
+      <div>
+        <label for="projects">Projets sur cet appareil</label>
+        <select id="projects" disabled><option value="">Aucun projet sélectionné</option></select>
+      </div>
+      <div>
+        <label for="archive">Importer un projet ZIP</label>
+        <input id="archive" type="file" accept=".zip,application/zip" aria-describedby="import-help" disabled>
+      </div>
+      <button id="demo" type="button" class="button" disabled>Charger le projet exemple</button>
+      <button id="data-demo" type="button" class="button" disabled>Charger l’exemple de données</button>
+      <button id="image-demo" type="button" class="button" disabled>Charger l’exemple d’images</button>
+      <button id="figure-demo" type="button" class="button" disabled>Charger l’exemple de figures</button>
+      <button id="calendar-demo" type="button" class="button" disabled>Charger l’exemple de calendrier</button>
+      <p id="import-help">Un sujet par ZIP. Les fichiers restent dans ce navigateur.</p>
+    </section>
+    <p id="status" role="status" aria-atomic="true">Ouverture du stockage local…</p>
+    <div class="workspace" id="workspace" hidden>
+      <aside class="surface explorer" aria-labelledby="project-title">
+        <h2 id="project-title"></h2>
+        <label for="entry">Point d’entrée</label>
+        <select id="entry" aria-describedby="entry-help"></select>
+        <label id="image-policy-label" class="image-policy"><input id="image-policy" type="checkbox"> Masquer la comparaison en simulation</label>
+        <p id="entry-help">Fichier lancé par le moteur, même si l’éditeur affiche un autre fichier.</p>
+        <h3 id="files-title">Fichiers</h3>
+        <ul id="files" aria-labelledby="files-title"></ul>
+      </aside>
+      <section class="surface work" aria-labelledby="file-title">
+        <div class="work-head">
+          <h2 id="file-title"></h2>
+          <span id="file-kind"></span>
+        </div>
+        <div id="editor-pane" hidden>
+          <textarea id="code" aria-labelledby="file-title" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+          <div class="editor-footer">
+            <button type="button" class="button primary" id="save">Enregistrer le fichier</button>
+            <span id="file-state"></span>
+          </div>
+        </div>
+        <div id="resource" hidden>
+          <p id="resource-info"></p>
+          <div class="vue-donnees" id="vue-ressource" hidden></div>
+          <details id="resource-raw" hidden>
+            <summary>Document brut</summary>
+            <pre id="resource-text" tabindex="0"></pre>
+          </details>
+          <img id="resource-image" alt="" hidden>
+          <div class="actions">
+            <a class="button" id="resource-download" download>Télécharger la ressource</a>
+            <a class="button" id="resource-pdf" target="_blank" rel="noopener noreferrer" hidden>Ouvrir le PDF</a>
+          </div>
+        </div>
+        <div class="actions project-actions">
+          <button type="button" class="button" id="export">Exporter le projet ZIP</button>
+          <button type="button" class="button" id="reset">Restaurer le projet</button>
+        </div>
+      </section>
+      <section id="python-console" class="surface python-console" aria-labelledby="python-title" data-state="NON_INITIALISE">
+        <div class="work-head">
+          <h2 id="python-title">Exécution Python</h2>
+          <span id="python-entry"></span>
+        </div>
+        <div class="actions">
+          <button type="button" class="button primary" id="python-run" disabled>Exécuter le point d’entrée</button>
+          <button type="button" class="button" id="python-stop" disabled>Arrêter</button>
+        </div>
+        <label class="sqlite-option"><input id="python-sqlite" type="checkbox"> Charger SQLite pour cette exécution</label>
+        <label class="sqlite-option"><input id="python-pillow" type="checkbox"> Charger Pillow pour cette exécution</label>
+        <label class="sqlite-option"><input id="python-matplotlib" type="checkbox"> Charger Matplotlib pour cette exécution</label>
+        <div id="external-profiles" class="external-profiles" role="group" aria-label="Bibliothèques externes"></div>
+        <p class="native-workflow"><strong>Navigateur</strong> · fonctions, tests et console.
+          <a id="python-native-guide" href="./python-local/">Python local et Thonny pour les fenêtres Tkinter</a>
+        </p>
+        <p id="external-incompatible" hidden>Ce projet importe Tkinter. Pour ouvrir sa fenêtre, utilisez CPython sur le poste.</p>
+        <p id="external-loaded" class="external-loaded" aria-live="polite"></p>
+        <p id="python-status" role="status">Moteur non initialisé.</p>
+        <details class="python-options">
+          <summary>Entrées pour input()</summary>
+          <label for="python-input">Une valeur par ligne, dans l’ordre des appels.</label>
+          <textarea id="python-input" rows="3" maxlength="16000" spellcheck="false"></textarea>
+        </details>
+        <div id="python-results" hidden>
+          <p id="python-notice" hidden></p>
+          <div class="python-streams">
+            <section aria-labelledby="stdout-title">
+              <h3 id="stdout-title">Sortie standard</h3>
+              <pre id="python-stdout" tabindex="0" aria-labelledby="stdout-title"></pre>
+            </section>
+            <section aria-labelledby="stderr-title">
+              <h3 id="stderr-title">Sortie d’erreur</h3>
+              <pre id="python-stderr" tabindex="0" aria-labelledby="stderr-title"></pre>
+            </section>
+          </div>
+          <section id="python-exception" aria-labelledby="exception-title" hidden>
+            <h3 id="exception-title">Exception Python</h3>
+            <p id="python-diagnostic" hidden></p>
+            <pre id="python-error" tabindex="0" aria-labelledby="exception-title"></pre>
+          </section>
+          <section id="python-figures" aria-labelledby="figure-title" hidden>
+            <h3 id="figure-title">Figures affichées</h3>
+            <p id="figure-execution" class="figure-execution"></p>
+            <div id="figure-thumbs" class="figure-thumbs" role="group" aria-label="Miniatures de l’exécution"></div>
+            <figure id="figure-stage">
+              <img id="figure-image" alt="">
+              <figcaption id="figure-info" aria-live="polite"></figcaption>
+            </figure>
+            <div class="actions">
+              <button type="button" id="figure-previous" class="button">Figure précédente</button>
+              <button type="button" id="figure-next" class="button">Figure suivante</button>
+              <button type="button" id="figure-enlarge" class="button" aria-expanded="false" aria-controls="figure-stage">Agrandir</button>
+              <button type="button" id="figure-download" class="button">Télécharger le PNG affiché</button>
+            </div>
+            <p>Pour manipuler une vue 3D, exportez le projet et ouvrez-le dans un Python local avec un backend interactif.</p>
+          </section>
+          <section id="python-artifacts" aria-labelledby="artifacts-title" hidden>
+            <h3 id="artifacts-title">Fichiers produits par cette exécution</h3>
+            <p>Consultez ou téléchargez les résultats, puis intégrez-les au projet si nécessaire. Les copies SQLite contiennent les transactions validées.</p>
+            <div class="vue-donnees" id="vue-resultat" hidden></div>
+            <ul id="python-files"></ul>
+          </section>
+        </div>
+        <details class="python-options">
+          <summary>Bibliothèques et limites</summary>
+          <p>CSV, JSON, SQLite et les PNG statiques utilisent les ressources locales. Pour voir une image produite par Pillow, enregistrez-la en PNG puis consultez le résultat. Image.show() ne lance pas de visionneuse dans ce navigateur. Matplotlib affiche les appels à pyplot.show() en PNG statiques avec Agg. Le profil ics utilise des roues locales vérifiées. Pour les exercices de cycle, 28 jours est une hypothèse pédagogique. Utilisez des dates fictives et ne saisissez aucune information de santé. Les fenêtres Tkinter utilisent Python local. Les entrées sont locales et le moteur limite une exécution à 6 secondes. Utilisez des projets de confiance.</p>
+        </details>
+      </section>
+    </div>
+    <noscript>Activez JavaScript pour ouvrir le gestionnaire.</noscript>
+  </main>
+  <dialog id="confirmation" aria-labelledby="confirm-title" aria-describedby="confirm-body">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-body"></p>
+      <div class="actions">
+        <button type="submit" class="button" value="cancel" autofocus>Annuler</button>
+        <button type="submit" class="button primary" id="confirm-ok" value="ok"></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

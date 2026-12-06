@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "laboratoire": "references",
+  "phase": "initial",
+  "titre": "Tuiles : transformations et liens",
+  "contrat": "Mettre à jour la coordonnée et préserver ou changer les liens décrits par l’opération.",
+  "prerequis": "Liste, attribut, appel de fonction et comparaison par is.",
+  "analyse": "L’identité désigne une instance. Deux instances distinctes peuvent avoir le même attribut. L’égalité de valeurs n’implique aucun partage.",
+  "raisonnement": "Une affectation d’un nom local ne change pas un emplacement de liste. La mutation d’un objet est visible par tous ses alias.",
+  "algorithme": "Conserver le sommet initial. Pour une mutation, changer son attribut. Pour un remplacement, écrire une nouvelle instance dans le registre.",
+  "trace": "Sur [4, 4, 0], les deux premiers sommets ont la même coordonnée. Après remplacement, seul le registre pointe vers la nouvelle instance, sauf lien réattaché explicitement.",
+  "tests": "Comparer les identités avant et après, tester mutation puis remplacement avec deux coordonnées égales.",
+  "erreurs": "Confondre valeur et identité, ou modifier le mauvais emplacement d’une face.",
+  "comparaison": "Affectation simple et remplacement par une tranche unitaire modifient le même emplacement. En transfert, un lien supplémentaire doit changer.",
+  "auto_explication": "Quelles références observent la mutation de l’attribut ?",
+  "oral": "Dessinez les liens avant et après et justifiez la comparaison par identité.",
+  "transfert": "Réattacher le second assemblage, conserver le premier.",
+  "variantes": [
+    {
+      "programme": "references-reaffectation.py",
+      "titre": "Affectation de l’emplacement"
+    },
+    {
+      "programme": "references-slice.py",
+      "titre": "Tranche unitaire"
+    }
+  ]
+}

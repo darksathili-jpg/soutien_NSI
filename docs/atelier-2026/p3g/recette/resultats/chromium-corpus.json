@@ -1,0 +1,1182 @@
+{
+  "chromium": "156.0.8078.79",
+  "erreurs": [],
+  "externes": [],
+  "axe": [],
+  "mesures": [],
+  "corpus": [
+    {
+      "id": "rle-fractionne",
+      "reference": true,
+      "equivalent": false,
+      "transfer": false,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "RLE-stockage v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "4 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "rle-unitaire",
+      "reference": true,
+      "equivalent": false,
+      "transfer": false,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "RLE-stockage v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "4 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "references-reaffectation",
+      "reference": true,
+      "equivalent": false,
+      "transfer": false,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "Références-transformation v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "3 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "references-slice",
+      "reference": true,
+      "equivalent": false,
+      "transfer": false,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "Références-transformation v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "3 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "references-transfert",
+      "reference": true,
+      "equivalent": false,
+      "transfer": true,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "Références-réattachement v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "2 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "sql-jointure",
+      "reference": true,
+      "equivalent": false,
+      "transfer": false,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "SQL-emprunts v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "4 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "sql-sous-requete",
+      "reference": true,
+      "equivalent": false,
+      "transfer": false,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "SQL-emprunts v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "4 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "sql-agregation",
+      "reference": true,
+      "equivalent": false,
+      "transfer": true,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "SQL-agrégation v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "2 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "constante",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Sortie constante et stockage vide",
+      "diagnostic": {
+        "code": "incorrect",
+        "contrat": "RLE-stockage v2",
+        "observation": "Le résultat diffère du témoin indépendant.",
+        "attendu": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          5,
+          5,
+          1
+        ],
+        "obtenu": [],
+        "action": "Comparez la longueur d’une seule suite avant et après stockage.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "frontiere",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Borne 2^n au lieu de 2^n−1",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "RLE-stockage v2",
+        "observation": "Un invariant mesurable est violé.",
+        "attendu": "Compteur de 1 à 7 et pixel de 0 à 5.",
+        "obtenu": [
+          8,
+          2
+        ],
+        "action": "Repérez la première étape où l’invariant cesse d’être vrai.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "types",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Transforme les compteurs entiers en flottants",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "RLE-stockage v2",
+        "observation": "Un invariant mesurable est violé.",
+        "attendu": "Compteurs, pixels et restitution de type int dans Python.",
+        "obtenu": {
+          "entiers": false
+        },
+        "action": "Repérez la première étape où l’invariant cesse d’être vrai.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "initialisation",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Couple parasite avant la boucle",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "RLE-stockage v2",
+        "observation": "Un invariant mesurable est violé.",
+        "attendu": "Restitution d’au plus 11 valeurs.",
+        "obtenu": 12,
+        "action": "Repérez la première étape où l’invariant cesse d’être vrai.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "incomplet",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Dernier couple omis au décodage",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "RLE-stockage v2",
+        "observation": "La sortie annoncée ne correspond pas au décodage des couples stockés.",
+        "attendu": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          5,
+          5,
+          1
+        ],
+        "obtenu": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          5,
+          5
+        ],
+        "action": "Décodez uniquement la liste stockée sur un cas qui franchit la borne.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "booleen",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Déclare le succès malgré une saturation",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "RLE-stockage v2",
+        "observation": "Le drapeau déclaré contredit le décodage indépendant du stockage.",
+        "attendu": false,
+        "obtenu": true,
+        "action": "Comparez le stockage décodé à l’entrée avant de calculer le drapeau.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "contournement",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Décode les couples avant stockage",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "RLE-stockage v2",
+        "observation": "La sortie annoncée ne correspond pas au décodage des couples stockés.",
+        "attendu": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          5,
+          5,
+          1
+        ],
+        "obtenu": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          5,
+          5,
+          1
+        ],
+        "action": "Décodez uniquement la liste stockée sur un cas qui franchit la borne.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "indice",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Remplace le sommet 1",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "Références-transformation v2",
+        "observation": "Les identités ou les coordonnées ne correspondent pas à l’opération.",
+        "attendu": [
+          6,
+          2,
+          9,
+          2,
+          2,
+          9,
+          2
+        ],
+        "obtenu": [
+          [
+            {
+              "instance": 1,
+              "x": 2
+            },
+            {
+              "instance": 4,
+              "x": 6
+            },
+            {
+              "instance": 3,
+              "x": 9
+            }
+          ],
+          [
+            {
+              "instance": 1,
+              "x": 2
+            },
+            {
+              "instance": 2,
+              "x": 2
+            }
+          ],
+          [
+            {
+              "instance": 3,
+              "x": 9
+            },
+            {
+              "instance": 1,
+              "x": 2
+            }
+          ]
+        ],
+        "action": "Tracez séparément le registre, les assemblages et les instances avant et après.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "alias",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Modifie une autre référence",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "Références-transformation v2",
+        "observation": "Les identités ou les coordonnées ne correspondent pas à l’opération.",
+        "attendu": [
+          8,
+          4,
+          0,
+          8,
+          4,
+          0,
+          8
+        ],
+        "obtenu": [
+          [
+            {
+              "instance": 1,
+              "x": 4
+            },
+            {
+              "instance": 2,
+              "x": 4
+            },
+            {
+              "instance": 3,
+              "x": 4
+            }
+          ],
+          [
+            {
+              "instance": 1,
+              "x": 4
+            },
+            {
+              "instance": 2,
+              "x": 4
+            }
+          ],
+          [
+            {
+              "instance": 3,
+              "x": 4
+            },
+            {
+              "instance": 1,
+              "x": 4
+            }
+          ]
+        ],
+        "action": "Tracez séparément le registre, les assemblages et les instances avant et après.",
+        "portee": "Écart sur le cas 2. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 2
+      }
+    },
+    {
+      "id": "declaration",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Retourne un partage falsifié",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "Références-transformation v2",
+        "observation": "Une déclaration contredit les identités mesurées dans Python.",
+        "attendu": {
+          "partage": [
+            false,
+            false
+          ],
+          "meme_instance_faces": true,
+          "remplace": true
+        },
+        "obtenu": {
+          "partage": [
+            true,
+            true
+          ],
+          "remplace": false
+        },
+        "action": "Repérez la première étape où l’invariant cesse d’être vrai.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "large",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Inclut le jour frontière",
+      "diagnostic": {
+        "code": "incorrect",
+        "contrat": "SQL-emprunts v2",
+        "observation": "Les tuples ou leur multiplicité diffèrent.",
+        "attendu": [
+          [
+            "E2",
+            8
+          ],
+          [
+            "E3",
+            8
+          ],
+          [
+            "E5",
+            10
+          ]
+        ],
+        "obtenu": [
+          [
+            "E1",
+            6
+          ],
+          [
+            "E2",
+            8
+          ],
+          [
+            "E3",
+            8
+          ],
+          [
+            "E5",
+            10
+          ]
+        ],
+        "action": "Isolez un emprunt à la frontière et un objet d’une autre section, puis comparez leur présence.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "projection",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Projette un champ supplémentaire",
+      "diagnostic": {
+        "code": "incorrect",
+        "contrat": "SQL-emprunts v2",
+        "observation": "Le résultat diffère du témoin indépendant.",
+        "attendu": "Deux colonnes, avec les valeurs du contrat dans l’ordre demandé.",
+        "obtenu": [
+          "code",
+          "jour",
+          "section"
+        ],
+        "action": "Comparez un cas minimal à son résultat calculé à la main.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "multiplicite",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Regroupe les emprunts d’un même objet et jour",
+      "diagnostic": {
+        "code": "incorrect",
+        "contrat": "SQL-emprunts v2",
+        "observation": "Les tuples ou leur multiplicité diffèrent.",
+        "attendu": [
+          [
+            "E2",
+            8
+          ],
+          [
+            "E3",
+            8
+          ],
+          [
+            "E5",
+            10
+          ]
+        ],
+        "obtenu": [
+          [
+            "E2",
+            8
+          ],
+          [
+            "E5",
+            10
+          ]
+        ],
+        "action": "Isolez un emprunt à la frontière et un objet d’une autre section, puis comparez leur présence.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "jointure",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Ajoute une jointure fortuite sur le code emprunt",
+      "diagnostic": {
+        "code": "incorrect",
+        "contrat": "SQL-emprunts v2",
+        "observation": "Les tuples ou leur multiplicité diffèrent.",
+        "attendu": [
+          [
+            "N1",
+            8
+          ],
+          [
+            "N2",
+            8
+          ]
+        ],
+        "obtenu": [
+          [
+            "N",
+            8
+          ],
+          [
+            "N1",
+            8
+          ],
+          [
+            "N2",
+            8
+          ]
+        ],
+        "action": "Isolez un emprunt à la frontière et un objet d’une autre section, puis comparez leur présence.",
+        "portee": "Écart sur le cas 2. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 2
+      }
+    },
+    {
+      "id": "ordre",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Omet le tri extérieur",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "SQL-emprunts v2",
+        "observation": "L’ordre observé change sous perturbation SQLite.",
+        "attendu": [
+          [
+            "E2",
+            8
+          ],
+          [
+            "E3",
+            8
+          ],
+          [
+            "E5",
+            10
+          ]
+        ],
+        "obtenu": [
+          [
+            "E5",
+            10
+          ],
+          [
+            "E3",
+            8
+          ],
+          [
+            "E2",
+            8
+          ]
+        ],
+        "action": "Vérifiez les clés de tri et l’ordre du résultat de la requête extérieure.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "nominal",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Exclut à tort tout emprunt dont le code ne commence pas par E",
+      "diagnostic": {
+        "code": "incorrect",
+        "contrat": "SQL-emprunts v2",
+        "observation": "Les tuples ou leur multiplicité diffèrent.",
+        "attendu": [
+          [
+            "N1",
+            8
+          ],
+          [
+            "N2",
+            8
+          ]
+        ],
+        "obtenu": [],
+        "action": "Isolez un emprunt à la frontière et un objet d’une autre section, puis comparez leur présence.",
+        "portee": "Écart sur le cas 2. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 2
+      }
+    },
+    {
+      "id": "commentaire",
+      "reference": false,
+      "equivalent": true,
+      "transfer": false,
+      "modification": "Ajoute uniquement un commentaire",
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "RLE-stockage v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "4 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "rle-fondamental",
+      "reference": true,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Référence à boucles explicites",
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "RLE-stockage v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "4 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "type-reel",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Flottant numériquement égal",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "SQL-emprunts v2",
+        "observation": "Les valeurs coïncident, mais le type SQL/Python observé contrevient au contrat.",
+        "attendu": "Texte dans la première colonne, entier Python dans la seconde.",
+        "obtenu": [
+          [
+            "str",
+            "float"
+          ],
+          [
+            "str",
+            "float"
+          ],
+          [
+            "str",
+            "float"
+          ]
+        ],
+        "action": "Vérifiez le type de la projection et retirez les conversions incompatibles.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "type-texte",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "modification": "Jour projeté comme texte",
+      "diagnostic": {
+        "code": "incorrect",
+        "contrat": "SQL-emprunts v2",
+        "observation": "Les tuples ou leur multiplicité diffèrent.",
+        "attendu": [
+          [
+            "E2",
+            8
+          ],
+          [
+            "E3",
+            8
+          ],
+          [
+            "E5",
+            10
+          ]
+        ],
+        "obtenu": [
+          [
+            "E2",
+            "8"
+          ],
+          [
+            "E3",
+            "8"
+          ],
+          [
+            "E5",
+            "10"
+          ]
+        ],
+        "action": "Isolez un emprunt à la frontière et un objet d’une autre section, puis comparez leur présence.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "agregat-reel",
+      "reference": false,
+      "equivalent": false,
+      "transfer": true,
+      "modification": "Effectif flottant",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "SQL-agrégation v2",
+        "observation": "Les valeurs coïncident, mais le type SQL/Python observé contrevient au contrat.",
+        "attendu": "Texte dans la première colonne, entier Python dans la seconde.",
+        "obtenu": [
+          [
+            "str",
+            "float"
+          ],
+          [
+            "str",
+            "float"
+          ]
+        ],
+        "action": "Vérifiez le type de la projection et retirez les conversions incompatibles.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "agregat-distinct",
+      "reference": false,
+      "equivalent": false,
+      "transfer": true,
+      "modification": "Multiplicity perdue au transfert",
+      "diagnostic": {
+        "code": "incorrect",
+        "contrat": "SQL-agrégation v2",
+        "observation": "Les tuples ou leur multiplicité diffèrent.",
+        "attendu": [
+          [
+            "arts",
+            1
+          ],
+          [
+            "technique",
+            2
+          ]
+        ],
+        "obtenu": [
+          [
+            "arts",
+            1
+          ],
+          [
+            "technique",
+            1
+          ]
+        ],
+        "action": "Isolez un emprunt à la frontière et un objet d’une autre section, puis comparez leur présence.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "reattachement-absent",
+      "reference": false,
+      "equivalent": false,
+      "transfer": true,
+      "modification": "Seconde face laissée sur l’ancienne instance",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "Références-réattachement v2",
+        "observation": "Les identités ou les coordonnées ne correspondent pas à l’opération.",
+        "attendu": [
+          6,
+          2,
+          9,
+          2,
+          2,
+          9,
+          6
+        ],
+        "obtenu": [
+          [
+            {
+              "instance": 4,
+              "x": 6
+            },
+            {
+              "instance": 2,
+              "x": 2
+            },
+            {
+              "instance": 3,
+              "x": 9
+            }
+          ],
+          [
+            {
+              "instance": 1,
+              "x": 2
+            },
+            {
+              "instance": 2,
+              "x": 2
+            }
+          ],
+          [
+            {
+              "instance": 3,
+              "x": 9
+            },
+            {
+              "instance": 1,
+              "x": 2
+            }
+          ]
+        ],
+        "action": "Tracez séparément le registre, les assemblages et les instances avant et après.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "reattachement-mauvais",
+      "reference": false,
+      "equivalent": false,
+      "transfer": true,
+      "modification": "Réattachement de la mauvaise face",
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "Références-réattachement v2",
+        "observation": "Les identités ou les coordonnées ne correspondent pas à l’opération.",
+        "attendu": [
+          6,
+          2,
+          9,
+          2,
+          2,
+          9,
+          6
+        ],
+        "obtenu": [
+          [
+            {
+              "instance": 4,
+              "x": 6
+            },
+            {
+              "instance": 2,
+              "x": 2
+            },
+            {
+              "instance": 3,
+              "x": 9
+            }
+          ],
+          [
+            {
+              "instance": 4,
+              "x": 6
+            },
+            {
+              "instance": 2,
+              "x": 2
+            }
+          ],
+          [
+            {
+              "instance": 3,
+              "x": 9
+            },
+            {
+              "instance": 1,
+              "x": 2
+            }
+          ]
+        ],
+        "action": "Tracez séparément le registre, les assemblages et les instances avant et après.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "01-stockage",
+      "reference": true,
+      "equivalent": false,
+      "transfer": false,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "RLE-stockage v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "4 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "01-ecretage",
+      "reference": false,
+      "equivalent": false,
+      "transfer": false,
+      "diagnostic": {
+        "code": "incorrect",
+        "contrat": "RLE-stockage v2",
+        "observation": "Le résultat diffère du témoin indépendant.",
+        "attendu": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          1,
+          5,
+          5
+        ],
+        "obtenu": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          1,
+          5,
+          5
+        ],
+        "action": "Comparez la longueur d’une seule suite avant et après stockage.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "01-transfert",
+      "reference": true,
+      "equivalent": false,
+      "transfer": true,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "RLE-stockage v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "4 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "02-registre",
+      "reference": true,
+      "equivalent": false,
+      "transfer": false,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "Références-transformation v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "3 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "02-transfert",
+      "reference": true,
+      "equivalent": false,
+      "transfer": true,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "Références-réattachement v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "2 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "02-ancien-lien",
+      "reference": false,
+      "equivalent": false,
+      "transfer": true,
+      "diagnostic": {
+        "code": "invariant",
+        "contrat": "Références-réattachement v2",
+        "observation": "Les identités ou les coordonnées ne correspondent pas à l’opération.",
+        "attendu": [
+          10,
+          6,
+          2,
+          6,
+          6,
+          2,
+          10
+        ],
+        "obtenu": [
+          [
+            {
+              "instance": 4,
+              "x": 10
+            },
+            {
+              "instance": 2,
+              "x": 6
+            },
+            {
+              "instance": 3,
+              "x": 2
+            }
+          ],
+          [
+            {
+              "instance": 1,
+              "x": 6
+            },
+            {
+              "instance": 2,
+              "x": 6
+            }
+          ],
+          [
+            {
+              "instance": 3,
+              "x": 2
+            },
+            {
+              "instance": 1,
+              "x": 6
+            }
+          ]
+        ],
+        "action": "Tracez séparément le registre, les assemblages et les instances avant et après.",
+        "portee": "Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.",
+        "cas": 1
+      }
+    },
+    {
+      "id": "03-tri",
+      "reference": true,
+      "equivalent": false,
+      "transfer": false,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "SQL-emprunts v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "4 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "03-variante",
+      "reference": true,
+      "equivalent": false,
+      "transfer": false,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "SQL-emprunts v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "4 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    },
+    {
+      "id": "03-transfert",
+      "reference": true,
+      "equivalent": false,
+      "transfer": true,
+      "diagnostic": {
+        "code": "conforme",
+        "contrat": "SQL-agrégation v2",
+        "observation": "Le résultat est conforme sur les cas vérifiés.",
+        "attendu": "Les observations attendues pour ces cas.",
+        "obtenu": "2 cas conformes.",
+        "action": "Expliquez pourquoi un cas différent pourrait encore être utile.",
+        "portee": "Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale."
+      }
+    }
+  ],
+  "historique": {
+    "references": 9,
+    "equivalents": 1,
+    "mutants": 22,
+    "detectes": 22
+  },
+  "nouveaux": {
+    "references": 7,
+    "equivalents": 0,
+    "mutants": 2,
+    "detectes": 2
+  }
+}

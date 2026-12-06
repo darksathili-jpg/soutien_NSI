@@ -1,0 +1,415 @@
+{
+  "chromium": "156.0.8078.79",
+  "viewportInitial": [
+    1280,
+    720
+  ],
+  "etapes": [
+    "SQL conforme, identifiant du cas, oral sans écrit, relance au clavier, règle de mode, largeur réglable",
+    "Graphe des identités égales en valeur, continuité du cas, arrêt et reprise sur erreur",
+    "PRIMM jusqu’au transfert et variante RLE avancée exécutée",
+    "RLE 259 pixels et fenêtre terminale, export compact, réouverture et instantané historique, import invalide",
+    "Quinze combinaisons de format/thème et zoom CSS 200 %"
+  ],
+  "runs": [
+    {
+      "lab": "sql",
+      "expected": "conforme",
+      "ms": 6998,
+      "workers": 0
+    },
+    {
+      "lab": "sql",
+      "expected": "invariant",
+      "ms": 5561,
+      "workers": 0
+    },
+    {
+      "lab": "references",
+      "expected": "conforme",
+      "ms": 5380,
+      "workers": 0
+    },
+    {
+      "lab": "references",
+      "expected": "syntaxe",
+      "ms": 4209,
+      "workers": 0
+    },
+    {
+      "lab": "rle",
+      "expected": "incorrect",
+      "ms": 5924,
+      "workers": 0
+    },
+    {
+      "lab": "rle",
+      "expected": "conforme",
+      "ms": 5892,
+      "workers": 0
+    },
+    {
+      "lab": "rle",
+      "expected": "conforme",
+      "ms": 6756,
+      "workers": 0
+    },
+    {
+      "lab": "rle",
+      "expected": "conforme",
+      "ms": 4192,
+      "workers": 0
+    }
+  ],
+  "erreurs": [],
+  "externes": [],
+  "axe": [
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#mission-titre"
+            ]
+          ]
+        }
+      ],
+      "horizontal": false,
+      "overlap": false
+    }
+  ],
+  "heapInitial": 2558480,
+  "rect1280": {
+    "x": 29,
+    "y": 48.75,
+    "width": 660.390625,
+    "height": 338
+  },
+  "changementsDeCas": {
+    "cycles": 60,
+    "ms": 183,
+    "graphesActifs": 1
+  },
+  "sprites": [
+    {
+      "name": "face-pas-a",
+      "width": 362,
+      "height": 362
+    },
+    {
+      "name": "face-repos",
+      "width": 362,
+      "height": 362
+    },
+    {
+      "name": "face-pas-b",
+      "width": 362,
+      "height": 362
+    },
+    {
+      "name": "gauche-pas-a",
+      "width": 362,
+      "height": 362
+    },
+    {
+      "name": "gauche-repos",
+      "width": 362,
+      "height": 362
+    },
+    {
+      "name": "gauche-pas-b",
+      "width": 362,
+      "height": 362
+    },
+    {
+      "name": "droite-pas-a",
+      "width": 362,
+      "height": 362
+    },
+    {
+      "name": "droite-repos",
+      "width": 362,
+      "height": 362
+    },
+    {
+      "name": "droite-pas-b",
+      "width": 362,
+      "height": 362
+    },
+    {
+      "name": "dos-pas-a",
+      "width": 362,
+      "height": 362
+    },
+    {
+      "name": "dos-repos",
+      "width": 362,
+      "height": 362
+    },
+    {
+      "name": "dos-pas-b",
+      "width": 362,
+      "height": 362
+    }
+  ],
+  "zoom": "Zoom CSS 200 % et reflow vérifiés",
+  "heapFinalApresGC": 9171216,
+  "workersRestants": 0
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr" data-theme="clair">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <title>Python local et Thonny · Atelier NSI 2026</title>
+  <link rel="icon" href="../../../site/assets/favicon.png">
+  <link rel="stylesheet" href="../../portail.css">
+  <link rel="stylesheet" href="../projets.css">
+  <script defer src="../../theme.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="top">
+    <div class="wrap nav">
+      <span class="brand"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Atelier <b>NSI</b></span>
+      <label class="theme-label">Affichage
+        <select id="theme">
+          <option value="clair">Clair</option>
+          <option value="sombre">Sombre</option>
+          <option value="projecteur">Vidéoprojecteur</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main class="wrap" id="contenu" tabindex="-1">
+    <a class="back" href="../"><span aria-hidden="true">←</span> Projets Python</a>
+    <div class="page-heading">
+      <p class="eyebrow">Session 2026</p>
+      <h1>Exécuter une IHM Tkinter</h1>
+      <p>Entraînez-vous dans le navigateur, puis ouvrez la fenêtre officielle dans Python sur le poste.</p>
+    </div>
+    <section class="surface local-guide" aria-labelledby="parcours">
+      <h2 id="parcours">Du navigateur à Thonny</h2>
+      <ol>
+        <li>Pour tester les fonctions, sélectionnez <code>simulation_evacuation.py</code> comme point d’entrée. Utilisez la console Python du navigateur.</li>
+        <li>Cliquez sur <strong>Exporter le projet ZIP</strong>, puis extrayez tous les fichiers dans un même dossier.</li>
+        <li>Vérifiez Tkinter en exécutant <code>python -m tkinter</code> depuis le terminal. Sous Windows, essayez <code>py -3 -m tkinter</code> si le lanceur Python existe. Vous pouvez aussi tester depuis le shell Thonny avec <code>import tkinter; tkinter._test()</code>.</li>
+        <li>Dans Thonny, ouvrez ce dossier et <code>IHM_evacuation.py</code>. Sélectionnez le Python local dans les options de l’interpréteur, puis cliquez sur <strong>Exécuter le script courant</strong>.</li>
+        <li>Modifiez et enregistrez <code>simulation_evacuation.py</code>. Gardez <code>IHM_evacuation.py</code> tel qu’il est fourni. Relancez l’IHM pour tester vos modifications.</li>
+        <li>Pour reprendre dans l’atelier, créez un ZIP avec tous les fichiers du projet, puis importez-le depuis <strong>Projets Python</strong>.</li>
+      </ol>
+      <figure class="local-tk">
+        <img id="capture-tk" src="./tkinter-test.png" alt="Fenêtre du test standard Tkinter avec sa version Tcl/Tk et un bouton de fermeture">
+        <figcaption>Test standard de Tkinter dans CPython, capturé sous Linux.</figcaption>
+      </figure>
+    </section>
+    <section class="surface local-guide" aria-labelledby="windows">
+      <h2 id="windows">Lanceur facultatif sous Windows</h2>
+      <p>Placez le fichier dans le dossier extrait, à côté de <code>IHM_evacuation.py</code>. Lancez-le vous-même depuis l’Explorateur. Ce lanceur est livré pour essai. La recette Windows reste à effectuer sur un compte standard.</p>
+      <a id="lanceur-windows" class="button" href="./lancer-ihm.cmd" download>Télécharger le lanceur Windows</a>
+    </section>
+    <section class="surface local-guide" aria-labelledby="aide">
+      <h2 id="aide">Si la fenêtre ne s’ouvre pas</h2>
+      <p>Si le terminal ne trouve pas Python, vérifiez l’interpréteur de Thonny. Si Tkinter manque ou si l’affichage est indisponible, faites vérifier la configuration du poste. L’entraînement algorithmique reste disponible dans le navigateur, y compris sur les appareils où CPython avec Tk ne peut pas être utilisé.</p>
+      <p>Exécutez localement les fichiers scolaires dont vous connaissez la provenance. La grille d’évacuation est une simulation scolaire simplifiée. Elle ne sert pas à valider la sécurité d’un bâtiment.</p>
+    </section>
+  </main>
+</body>
+</html>
