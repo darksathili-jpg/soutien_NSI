@@ -28,6 +28,12 @@ Les résultats utilisent Chromium 156.0.8078.79, profil neuf, Pyodide 0.27.7 et 
 | G317 | PASS | Neuf références conformes, 22 mutants détectés et un mutant équivalent identifié. [Chromium](recette/chromium-corpus.json) · [CPython](recette/cpython.json). |
 | G318 | PASS | Neuf combinaisons format/thème, clavier et focus. Axe-core signale un contrôle de contraste incomplet sur le symbole décoratif de la marque. Les ratios complémentaires de la marque sont de 7,39, 10,80 et 8,73. [Audit](recette/interface.json) · [Sondes](recette/contraste.json). |
 | G319 | PASS | [Guide et protocole](ENSEIGNANT.md), sans expérimentation élève revendiquée. |
-| G320 | À VÉRIFIER | [Décision](DECISION.md). Vérification GitHub en attente. |
+| G320 | PASS | [Décision](DECISION.md) et attestation de transfert ci-dessous. |
 
 G161 demeure **BLOCKED**. R13 demeure **PARTIEL**.
+
+## Attestation de transfert
+
+Le paquet de revue ajoute 66 fichiers au seul dossier P3-E, depuis le commit public audité de P3-D. Les 462 blobs parmi les 583 objets de l’historique de base et les 66 fichiers ajoutés ont été vérifiés contre l’inventaire d’exclusion. Les 308 empreintes protégées de 2025 correspondent. Le corpus original et les corrections privées restent dans l’espace de travail privé.
+
+Les 66 fichiers du premier commit de la branche ont été téléchargés anonymement et comparés octet par octet. La référence de `main` est restée à `5f058924130b44cb2d6a9a8576a0dd68e37ce3a0`. GitHub Pages reste en mode historique sur `main`. GitHub Actions indique zéro exécution pour `revue-p3e`. [Premier commit de revue](https://github.com/darksathili-jpg/soutien_NSI/commit/612824f71f1e4289c66b8c5cd197048d7c9399d6)
