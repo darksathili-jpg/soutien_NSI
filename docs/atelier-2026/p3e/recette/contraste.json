@@ -1,0 +1,24 @@
+{
+  "version": "156.0.8078.79",
+  "marque": [
+    {
+      "theme": "clair",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(0, 98, 73)",
+      "ratio": 7.38583385988107
+    },
+    {
+      "theme": "sombre",
+      "foreground": "rgb(20, 38, 50)",
+      "background": "rgb(144, 232, 205)",
+      "ratio": 10.797889592895233
+    },
+    {
+      "theme": "projecteur",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(0, 86, 64)",
+      "ratio": 8.731269598778818
+    }
+  ],
+  "focusZoneCode": true
+}

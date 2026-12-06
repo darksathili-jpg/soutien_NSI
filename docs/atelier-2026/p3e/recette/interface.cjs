@@ -1,0 +1,204 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs/promises');
+const path=require('node:path');
+const {chromium}=require('playwright');
+
+(async()=>{
+ const [url,out]=process.argv.slice(2);
+ const browser=await chromium.launch({executablePath:'/usr/bin/chromium'});
+ const audit={chromium:browser.version(),etapes:[],erreurs:[],externes:[],axe:[]};
+ const context=await browser.newContext({serviceWorkers:'block',viewport:{width:1440,height:1000}});
+ const axeUrl=new URL('/p3e-axe.js',url).href;
+ try{
+  await context.route('**/*',route=>{
+   if(new URL(route.request().url()).origin===new URL(url).origin)return route.continue();
+   audit.externes.push(route.request().url());
+   return route.abort();
+  });
+  await context.route(axeUrl,route=>route.fulfill({path:require.resolve('axe-core/axe.min.js'),contentType:'text/javascript'}));
+  await context.route('**/solutions/rle-fondamental.py',async route=>{
+   audit.chargementsRle=(audit.chargementsRle??0)+1;
+   await new Promise(resolve=>setTimeout(resolve,700));
+   await route.continue();
+  });
+  await context.route('**/solutions/rle.json',async route=>{
+   audit.chargementsCorrige=(audit.chargementsCorrige??0)+1;
+   await new Promise(resolve=>setTimeout(resolve,700));
+   await route.continue();
+  });
+  const page=await context.newPage();
+  page.on('pageerror',error=>audit.erreurs.push(String(error)));
+  await page.goto(url);
+  const $=selector=>page.locator(selector);
+  const waitReady=()=>page.waitForFunction(()=>!document.querySelector('#run').disabled);
+  const source=name=>fs.readFile(path.join(__dirname,'../lab',name),'utf8');
+  const code=()=>$('#editor .cm-content').innerText();
+  const edit=async text=>{
+   await $('#editor .cm-content').focus();
+   await page.keyboard.press('Control+a');
+   await page.keyboard.insertText(text);
+  };
+  const run=async expected=>{
+   await page.click('#run');
+   await page.waitForFunction(expected=>document.querySelector('#feedback').dataset.category===expected,expected,{timeout:45000});
+  };
+  const start=async (lab,expected)=>{
+   if(await $('#lab').inputValue()!==lab)await $('#lab').selectOption(lab);
+   await waitReady();
+   await $('#hypothesis').fill('Je prédis un écart sur la frontière.');
+   await run(expected);
+  };
+  await page.keyboard.press('Tab');
+  assert.equal(await $(':focus-visible').getAttribute('href'),'#workspace');
+  await page.keyboard.press('Enter');
+  assert.equal(await $(':focus').getAttribute('id'),'workspace');
+  await start('rle','incorrect');
+  const note=$('#timeline input');
+  const initialCase=await $('#cases').inputValue();
+  const otherCase=initialCase==='1'?'2':'1';
+  await note.fill('Je compare les deux longueurs.');
+  await $('#cases').selectOption(otherCase);
+  assert.equal(await note.inputValue(),'');
+  await $('#cases').selectOption(initialCase);
+  assert.equal(await note.inputValue(),'Je compare les deux longueurs.');
+  await $('#paco > summary').click();
+  assert.match(await $('#paco-scope').innerText(),/Observation du moteur.*essai.*cas/);
+  assert.equal(await $('#preparation').inputValue(),'');
+  await $('#paco-next').focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await $('#paco-followups li').count(),1);
+  await $('#paco-next').click();
+  assert.equal(await $('#paco-followups li').count(),2);
+  assert.equal(await $('#paco-next').isDisabled(),true);
+  assert.equal(await $('#paco-answers').isVisible(),false);
+  await $('#paco-compare').click();
+  assert.match(await $('#paco-answers').innerText(),/Éléments de comparaison/);
+  const alternative='Je recompte les occurrences en développant les blocs.';
+  await $('#preparation').fill(alternative);
+  await $('#autoevaluation').fill('Je dois aussi vérifier l’ordre.');
+  await $('#appreciation').fill('Comparer un exemple de longueur identique.');
+  await run('incorrect');
+  assert.equal(await note.inputValue(),'');
+  assert.match(await $('#paco-history').textContent(),/Annotation.*historique/);
+  assert.equal(await $('#preparation').inputValue(),'');
+  audit.etapes.push('Annotations conservées par cas et essai, préparation alternative libre, relances explicites');
+  await $('#mode').selectOption('entrainement');
+  assert.equal(await $('#charger-rle').isVisible(),false);
+  assert.equal(await $('#paco-compare').isVisible(),false);
+  assert.equal(await $('#solution-button').isVisible(),false);
+  await $('#solution-button').evaluate(b=>b.click());
+  assert.equal(audit.chargementsCorrige,undefined);
+  await $('#paco-compare').evaluate(b=>b.click());
+  assert.equal(await $('#paco-answers').isVisible(),false);
+  assert.equal(await $('#paco-followups li').count(),0);
+  await $('#charger-rle').evaluate(b=>b.click());
+  assert.equal(audit.chargementsRle,undefined);
+  await $('#mode').selectOption('apprentissage');
+  const before=await code();
+  const request=page.waitForRequest(r=>r.url().endsWith('/solutions/rle-fondamental.py'));
+  const response=page.waitForResponse(r=>r.url().endsWith('/solutions/rle-fondamental.py'));
+  await $('#charger-rle').click();
+  await request;
+  await $('#mode').selectOption('entrainement');
+  await (await response).finished();
+  assert.equal(await code(),before);
+  await $('#mode').selectOption('apprentissage');
+  const correctionRequest=page.waitForRequest(r=>r.url().endsWith('/solutions/rle.json'));
+  const correctionResponse=page.waitForResponse(r=>r.url().endsWith('/solutions/rle.json'));
+  await $('#solution-button').click();
+  await correctionRequest;
+  await $('#mode').selectOption('entrainement');
+  await (await correctionResponse).finished();
+  assert.equal(await $('#solution').isVisible(),false);
+  assert.equal(audit.chargementsRle,1);
+  await $('#mode').selectOption('apprentissage');
+  await $('#paco > summary').click();
+  audit.etapes.push('Contrôle de visibilité et gestionnaire forcé en entraînement, course asynchrone bloquée');
+  await start('references','conforme');
+  assert.match(await $('#paco-scope').textContent(),/moteur · references.*essai.*cas/);
+  await $('#modify').click();
+  const refs=await source('references.py');
+  await $('#strategy').fill('Je compare les références du registre par tranche.');
+  for(const suffix of ['\n# commentaire seul','\npass']){
+   await edit(refs+suffix);
+   await run('conforme');
+   assert.equal(await $('#make').isVisible(),false);
+   assert.match(await $('#status').innerText(),/Aucune différence structurelle/);
+  }
+  await edit(await source('solutions/references-slice.py'));
+  await run('conforme');
+  assert.equal(await $('#make').isVisible(),true);
+  await edit('while True: pass');
+  await $('#run').click();
+  await $('#status').filter({hasText:'Programme en cours'}).waitFor();
+  await $('#stop').click();
+  assert.equal(await $('#feedback').getAttribute('data-category'),'arret');
+  assert.match(await $('#paco-scope').textContent(),/Question générique/);
+  await start('sql','conforme');
+  assert.match(await $('#paco-scope').textContent(),/moteur · sql.*essai.*cas/);
+  await $('#modify').click();
+  await $('#strategy').fill('Je filtre les codes objets scientifiques avec IN.');
+  await edit((await source('sql.py'))+'\npass');
+  await run('conforme');
+  assert.equal(await $('#make').isVisible(),false);
+  await edit(await source('solutions/sql-sous-requete.py'));
+  await run('conforme');
+  await $('#make').click();
+  assert.equal(await $('#guide').isDisabled(),true);
+  assert.match(await $('#guide-unavailable').innerText(),/contrat initial/);
+  assert.match(await $('#paco-scope').textContent(),/contrat transfert/);
+  await edit(await source('solutions/sql-agregation.py'));
+  await run('conforme');
+  assert.equal(await $('#timeline').isVisible(),false);
+  assert.match(await $('#visual').innerText(),/histoire\s*2/);
+  assert.match(await $('#paco-scope').textContent(),/moteur · sql · transfert.*essai.*cas/);
+  audit.etapes.push('AST commentaire/pass écarté, alternatives conformes, arrêt, transfert SQLite sans guide');
+  await $('#paco > summary').click();
+  const exportPromise=page.waitForEvent('download');
+  await $('#paco-export').click();
+  const exported=await fs.readFile(await (await exportPromise).path());
+  const book=JSON.parse(exported);
+  const annotation=book.entrees.find(e=>e.type==='annotation');
+  assert.equal(annotation.contexte.laboratoire,'rle');
+  assert.equal(annotation.contexte.contrat,'initial');
+  assert.equal(annotation.contexte.cas,Number(initialCase));
+  assert.equal(annotation.contexte.etat,0);
+  assert(book.entrees.some(e=>e.type==='preparation'&&e.texte===alternative));
+  assert(book.entrees.some(e=>e.type==='appreciation'&&e.auteur==='enseignant'));
+  assert(book.entrees.some(e=>e.type==='observation'&&e.texte.includes('arrêt demandé')));
+  await fs.writeFile(path.join(out,'carnet-synthetique.json'),exported);
+  const reopened=await context.newPage();
+  await reopened.goto(url);
+  await reopened.locator('#paco > summary').click();
+  await reopened.locator('#paco-import').setInputFiles({name:'carnet.json',mimeType:'application/json',buffer:exported});
+  await reopened.locator('#paco-status').filter({hasText:'Carnet rouvert'}).waitFor();
+  await reopened.getByText('Historique du carnet',{exact:true}).click();
+  await reopened.selectOption('#paco-history-type','annotation');
+  assert.match(await reopened.locator('#paco-history').textContent(),/Annotation.*historique/);
+  await reopened.close();
+  audit.etapes.push('Export JSON puis réouverture dans une page neuve');
+  await page.addScriptTag({url:axeUrl});
+  for(const [width,height] of [[390,844],[1440,1000],[1920,1080]]){
+   await page.setViewportSize({width,height});
+   for(const theme of ['clair','sombre','projecteur']){
+    await $('#theme').selectOption(theme);
+    const results=await page.evaluate(async()=>{
+     const report=await window.axe.run();
+     return {violations:report.violations.map(v=>v.id),incomplete:report.incomplete.map(v=>v.id),
+       horizontal:document.documentElement.scrollWidth>innerWidth};
+    });
+    audit.axe.push({width,height,theme,...results});
+    if(width===1440)await $('#paco').screenshot({path:path.join(out,theme+'.png')});
+    assert.deepEqual(results.violations,[]);
+    assert.equal(results.horizontal,false);
+   }
+  }
+  assert.deepEqual(audit.erreurs,[]);
+  assert.deepEqual(audit.externes,[]);
+  audit.etapes.push('Neuf combinaisons de format/thème avec atelier et oral ouverts');
+ }finally{
+  await fs.writeFile(path.join(out,'interface.json'),JSON.stringify(audit,null,2));
+  await browser.close();
+ }
+ console.log('PASS Parcours PACO et scénarios adversariaux');
+})().catch(error=>{console.error(error);process.exitCode=1;});

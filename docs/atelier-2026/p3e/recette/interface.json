@@ -1,0 +1,106 @@
+{
+  "chromium": "156.0.8078.79",
+  "etapes": [
+    "Annotations conservées par cas et essai, préparation alternative libre, relances explicites",
+    "Contrôle de visibilité et gestionnaire forcé en entraînement, course asynchrone bloquée",
+    "AST commentaire/pass écarté, alternatives conformes, arrêt, transfert SQLite sans guide",
+    "Export JSON puis réouverture dans une page neuve",
+    "Neuf combinaisons de format/thème avec atelier et oral ouverts"
+  ],
+  "erreurs": [],
+  "externes": [],
+  "axe": [
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "horizontal": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "horizontal": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "horizontal": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "horizontal": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "horizontal": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "horizontal": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "horizontal": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "horizontal": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "horizontal": false
+    }
+  ],
+  "chargementsRle": 1,
+  "chargementsCorrige": 1
+}

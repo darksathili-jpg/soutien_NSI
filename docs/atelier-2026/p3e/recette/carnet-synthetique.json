@@ -1,0 +1,928 @@
+{
+  "version": 1,
+  "entrees": [
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": null,
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-1",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"programme\": \"def encoder(pixels):\\n    couples = []\\n    for pixel in pixels:\\n        if couples and couples[-1][1] == pixel:\\n            couples[-1][0] += 1\\n        else:\\n            couples.append([1, pixel])\\n    return couples\\n\\n\\ndef stocker(couples, bits):\\n    maximum = (1 << bits) - 1\\n    return [[min(compteur, maximum), valeur] for compteur, valeur in couples]\\n\\n\\ndef decoder(couples):\\n    pixels = []\\n    for compteur, valeur in couples:\\n        pixels.extend([valeur] * compteur)\\n    return pixels\\n\\n\\nentree = donnees[\\\"pixels\\\"]\\ncouples = encoder(entree)\\nstockes = stocker(couples, donnees[\\\"bits\\\"])\\nsortie = decoder(stockes)\\nresultat = {\\n    \\\"original\\\": entree,\\n    \\\"couples\\\": couples,\\n    \\\"stockes\\\": stockes,\\n    \\\"sortie\\\": sortie,\\n    \\\"identique\\\": sortie == entree,\\n}\\n\",\n  \"donnees\": [\n    {\n      \"bits\": 3,\n      \"pixels\": [\n        2,\n        2,\n        2,\n        2,\n        2,\n        2,\n        2,\n        2,\n        5,\n        5,\n        1\n      ]\n    },\n    {\n      \"bits\": 2,\n      \"pixels\": [\n        2,\n        2,\n        2,\n        3,\n        3,\n        3,\n        3,\n        1\n      ]\n    },\n    {\n      \"bits\": 1,\n      \"pixels\": []\n    },\n    {\n      \"bits\": 8,\n      \"pixels\": [\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        1,\n        1,\n        1\n      ]\n    }\n  ],\n  \"etat\": \"essai lancé\"\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-1",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-1",
+        "cas": 1,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"bits\": 3,\n    \"pixels\": [\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      5,\n      5,\n      1\n    ]\n  },\n  \"attendu\": [\n    2,\n    2,\n    2,\n    2,\n    2,\n    2,\n    2,\n    2,\n    5,\n    5,\n    1\n  ],\n  \"diagnostic\": {\n    \"code\": \"incorrect\",\n    \"contrat\": \"RLE-stockage v2\",\n    \"observation\": \"Le résultat diffère du témoin indépendant.\",\n    \"attendu\": [\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      5,\n      5,\n      1\n    ],\n    \"obtenu\": [\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      5,\n      5,\n      1\n    ],\n    \"action\": \"Comparez la longueur d’une seule suite avant et après stockage.\",\n    \"portee\": \"Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\",\n    \"cas\": 1\n  },\n  \"obtenu\": [\n    2,\n    2,\n    2,\n    2,\n    2,\n    2,\n    2,\n    5,\n    5,\n    1\n  ],\n  \"invariants\": [\n    \"Compteurs entiers bornés\",\n    \"Valeurs du domaine\",\n    \"Décodage indépendant du stockage\",\n    \"Égalité avec l’entrée\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-1",
+        "cas": 2,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"bits\": 2,\n    \"pixels\": [\n      2,\n      2,\n      2,\n      3,\n      3,\n      3,\n      3,\n      1\n    ]\n  },\n  \"attendu\": [\n    2,\n    2,\n    2,\n    3,\n    3,\n    3,\n    3,\n    1\n  ],\n  \"diagnostic\": {\n    \"code\": \"incorrect\",\n    \"contrat\": \"RLE-stockage v2\",\n    \"observation\": \"Le résultat diffère du témoin indépendant.\",\n    \"attendu\": [\n      2,\n      2,\n      2,\n      3,\n      3,\n      3,\n      3,\n      1\n    ],\n    \"obtenu\": [\n      2,\n      2,\n      2,\n      3,\n      3,\n      3,\n      1\n    ],\n    \"action\": \"Comparez la longueur d’une seule suite avant et après stockage.\",\n    \"portee\": \"Écart sur le cas 2. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\",\n    \"cas\": 2\n  },\n  \"obtenu\": [\n    2,\n    2,\n    2,\n    3,\n    3,\n    3,\n    1\n  ],\n  \"invariants\": [\n    \"Compteurs entiers bornés\",\n    \"Valeurs du domaine\",\n    \"Décodage indépendant du stockage\",\n    \"Égalité avec l’entrée\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-1",
+        "cas": 3,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"bits\": 1,\n    \"pixels\": []\n  },\n  \"attendu\": [],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"RLE-stockage v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 3 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 3\n  },\n  \"obtenu\": [],\n  \"invariants\": [\n    \"Compteurs entiers bornés\",\n    \"Valeurs du domaine\",\n    \"Décodage indépendant du stockage\",\n    \"Égalité avec l’entrée\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-1",
+        "cas": 4,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"bits\": 8,\n    \"pixels\": [\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      1,\n      1,\n      1\n    ]\n  },\n  \"attendu\": [\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    1,\n    1,\n    1\n  ],\n  \"diagnostic\": {\n    \"code\": \"incorrect\",\n    \"contrat\": \"RLE-stockage v2\",\n    \"observation\": \"Le résultat diffère du témoin indépendant.\",\n    \"attendu\": [\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      1,\n      1,\n      1\n    ],\n    \"obtenu\": [\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      1,\n      1,\n      1\n    ],\n    \"action\": \"Comparez la longueur d’une seule suite avant et après stockage.\",\n    \"portee\": \"Écart sur le cas 4. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\",\n    \"cas\": 4\n  },\n  \"obtenu\": [\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    1,\n    1,\n    1\n  ],\n  \"invariants\": [\n    \"Compteurs entiers bornés\",\n    \"Valeurs du domaine\",\n    \"Décodage indépendant du stockage\",\n    \"Égalité avec l’entrée\"\n  ]\n}"
+    },
+    {
+      "type": "annotation",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-1",
+        "cas": 1,
+        "etat": 0,
+        "question": null
+      },
+      "texte": "Je compare les deux longueurs."
+    },
+    {
+      "type": "preparation",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-1",
+        "cas": 1,
+        "etat": null,
+        "question": "rle-observation"
+      },
+      "texte": "Je recompte les occurrences en développant les blocs."
+    },
+    {
+      "type": "autoevaluation",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-1",
+        "cas": 1,
+        "etat": null,
+        "question": "rle-observation"
+      },
+      "texte": "Je dois aussi vérifier l’ordre."
+    },
+    {
+      "type": "appreciation",
+      "auteur": "enseignant",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-1",
+        "cas": 1,
+        "etat": null,
+        "question": "rle-observation"
+      },
+      "texte": "Comparer un exemple de longueur identique."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-2",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"programme\": \"def encoder(pixels):\\n    couples = []\\n    for pixel in pixels:\\n        if couples and couples[-1][1] == pixel:\\n            couples[-1][0] += 1\\n        else:\\n            couples.append([1, pixel])\\n    return couples\\n\\n\\ndef stocker(couples, bits):\\n    maximum = (1 << bits) - 1\\n    return [[min(compteur, maximum), valeur] for compteur, valeur in couples]\\n\\n\\ndef decoder(couples):\\n    pixels = []\\n    for compteur, valeur in couples:\\n        pixels.extend([valeur] * compteur)\\n    return pixels\\n\\n\\nentree = donnees[\\\"pixels\\\"]\\ncouples = encoder(entree)\\nstockes = stocker(couples, donnees[\\\"bits\\\"])\\nsortie = decoder(stockes)\\nresultat = {\\n    \\\"original\\\": entree,\\n    \\\"couples\\\": couples,\\n    \\\"stockes\\\": stockes,\\n    \\\"sortie\\\": sortie,\\n    \\\"identique\\\": sortie == entree,\\n}\\n\",\n  \"donnees\": [\n    {\n      \"bits\": 3,\n      \"pixels\": [\n        2,\n        2,\n        2,\n        2,\n        2,\n        2,\n        2,\n        2,\n        5,\n        5,\n        1\n      ]\n    },\n    {\n      \"bits\": 2,\n      \"pixels\": [\n        2,\n        2,\n        2,\n        3,\n        3,\n        3,\n        3,\n        1\n      ]\n    },\n    {\n      \"bits\": 1,\n      \"pixels\": []\n    },\n    {\n      \"bits\": 8,\n      \"pixels\": [\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        5,\n        1,\n        1,\n        1\n      ]\n    }\n  ],\n  \"etat\": \"essai lancé\"\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-2",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-2",
+        "cas": 1,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"bits\": 3,\n    \"pixels\": [\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      5,\n      5,\n      1\n    ]\n  },\n  \"attendu\": [\n    2,\n    2,\n    2,\n    2,\n    2,\n    2,\n    2,\n    2,\n    5,\n    5,\n    1\n  ],\n  \"diagnostic\": {\n    \"code\": \"incorrect\",\n    \"contrat\": \"RLE-stockage v2\",\n    \"observation\": \"Le résultat diffère du témoin indépendant.\",\n    \"attendu\": [\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      5,\n      5,\n      1\n    ],\n    \"obtenu\": [\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      2,\n      5,\n      5,\n      1\n    ],\n    \"action\": \"Comparez la longueur d’une seule suite avant et après stockage.\",\n    \"portee\": \"Écart sur le cas 1. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\",\n    \"cas\": 1\n  },\n  \"obtenu\": [\n    2,\n    2,\n    2,\n    2,\n    2,\n    2,\n    2,\n    5,\n    5,\n    1\n  ],\n  \"invariants\": [\n    \"Compteurs entiers bornés\",\n    \"Valeurs du domaine\",\n    \"Décodage indépendant du stockage\",\n    \"Égalité avec l’entrée\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-2",
+        "cas": 2,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"bits\": 2,\n    \"pixels\": [\n      2,\n      2,\n      2,\n      3,\n      3,\n      3,\n      3,\n      1\n    ]\n  },\n  \"attendu\": [\n    2,\n    2,\n    2,\n    3,\n    3,\n    3,\n    3,\n    1\n  ],\n  \"diagnostic\": {\n    \"code\": \"incorrect\",\n    \"contrat\": \"RLE-stockage v2\",\n    \"observation\": \"Le résultat diffère du témoin indépendant.\",\n    \"attendu\": [\n      2,\n      2,\n      2,\n      3,\n      3,\n      3,\n      3,\n      1\n    ],\n    \"obtenu\": [\n      2,\n      2,\n      2,\n      3,\n      3,\n      3,\n      1\n    ],\n    \"action\": \"Comparez la longueur d’une seule suite avant et après stockage.\",\n    \"portee\": \"Écart sur le cas 2. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\",\n    \"cas\": 2\n  },\n  \"obtenu\": [\n    2,\n    2,\n    2,\n    3,\n    3,\n    3,\n    1\n  ],\n  \"invariants\": [\n    \"Compteurs entiers bornés\",\n    \"Valeurs du domaine\",\n    \"Décodage indépendant du stockage\",\n    \"Égalité avec l’entrée\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-2",
+        "cas": 3,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"bits\": 1,\n    \"pixels\": []\n  },\n  \"attendu\": [],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"RLE-stockage v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 3 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 3\n  },\n  \"obtenu\": [],\n  \"invariants\": [\n    \"Compteurs entiers bornés\",\n    \"Valeurs du domaine\",\n    \"Décodage indépendant du stockage\",\n    \"Égalité avec l’entrée\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "rle",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-2",
+        "cas": 4,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"bits\": 8,\n    \"pixels\": [\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      1,\n      1,\n      1\n    ]\n  },\n  \"attendu\": [\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    1,\n    1,\n    1\n  ],\n  \"diagnostic\": {\n    \"code\": \"incorrect\",\n    \"contrat\": \"RLE-stockage v2\",\n    \"observation\": \"Le résultat diffère du témoin indépendant.\",\n    \"attendu\": [\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      1,\n      1,\n      1\n    ],\n    \"obtenu\": [\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      5,\n      1,\n      1,\n      1\n    ],\n    \"action\": \"Comparez la longueur d’une seule suite avant et après stockage.\",\n    \"portee\": \"Écart sur le cas 4. Ce constat porte sur cet essai. Il ne prouve ni la cause du résultat ni la correction générale.\",\n    \"cas\": 4\n  },\n  \"obtenu\": [\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    1,\n    1,\n    1\n  ],\n  \"invariants\": [\n    \"Compteurs entiers bornés\",\n    \"Valeurs du domaine\",\n    \"Décodage indépendant du stockage\",\n    \"Égalité avec l’entrée\"\n  ]\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": null,
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-3",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"programme\": \"def transformer(operation, sommets, faces):\\n    \\\"\\\"\\\"Modifier le registre ou le sommet partagé, selon l'opération.\\\"\\\"\\\"\\n    origine = sommets[0]\\n    if operation == \\\"remplacer\\\":\\n        sommets[0] = type(origine)(origine.x + 4)\\n    elif operation == \\\"modifier\\\":\\n        origine.x += 4\\n\",\n  \"donnees\": [\n    {\n      \"operation\": \"remplacer\",\n      \"positions\": [\n        2,\n        7,\n        9\n      ]\n    },\n    {\n      \"operation\": \"modifier\",\n      \"positions\": [\n        4,\n        4,\n        0\n      ]\n    },\n    {\n      \"operation\": \"remplacer\",\n      \"positions\": [\n        1,\n        1,\n        2\n      ]\n    }\n  ],\n  \"etat\": \"essai lancé\"\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-3",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-3",
+        "cas": 1,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"remplacer\",\n    \"positions\": [\n      2,\n      7,\n      9\n    ]\n  },\n  \"attendu\": {\n    \"x\": 6,\n    \"partage\": [\n      false,\n      false\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": true\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 1 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 1\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 4,\n        \"x\": 6\n      },\n      {\n        \"instance\": 2,\n        \"x\": 7\n      },\n      {\n        \"instance\": 3,\n        \"x\": 9\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 2\n      },\n      {\n        \"instance\": 2,\n        \"x\": 7\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 9\n      },\n      {\n        \"instance\": 1,\n        \"x\": 2\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-3",
+        "cas": 2,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"modifier\",\n    \"positions\": [\n      4,\n      4,\n      0\n    ]\n  },\n  \"attendu\": {\n    \"x\": 8,\n    \"partage\": [\n      true,\n      true\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": false\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 2 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 2\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 1,\n        \"x\": 8\n      },\n      {\n        \"instance\": 2,\n        \"x\": 4\n      },\n      {\n        \"instance\": 3,\n        \"x\": 0\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 8\n      },\n      {\n        \"instance\": 2,\n        \"x\": 4\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 0\n      },\n      {\n        \"instance\": 1,\n        \"x\": 8\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-3",
+        "cas": 3,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"remplacer\",\n    \"positions\": [\n      1,\n      1,\n      2\n    ]\n  },\n  \"attendu\": {\n    \"x\": 5,\n    \"partage\": [\n      false,\n      false\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": true\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 3 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 3\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 4,\n        \"x\": 5\n      },\n      {\n        \"instance\": 2,\n        \"x\": 1\n      },\n      {\n        \"instance\": 3,\n        \"x\": 2\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 1\n      },\n      {\n        \"instance\": 2,\n        \"x\": 1\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 2\n      },\n      {\n        \"instance\": 1,\n        \"x\": 1\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "strategie",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": null,
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je compare les références du registre par tranche."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-4",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"programme\": \"def transformer(operation, sommets, faces):\\n    \\\"\\\"\\\"Modifier le registre ou le sommet partagé, selon l'opération.\\\"\\\"\\\"\\n    origine = sommets[0]\\n    if operation == \\\"remplacer\\\":\\n        sommets[0] = type(origine)(origine.x + 4)\\n    elif operation == \\\"modifier\\\":\\n        origine.x += 4\\n\\n# commentaire seul\",\n  \"donnees\": [\n    {\n      \"operation\": \"remplacer\",\n      \"positions\": [\n        2,\n        7,\n        9\n      ]\n    },\n    {\n      \"operation\": \"modifier\",\n      \"positions\": [\n        4,\n        4,\n        0\n      ]\n    },\n    {\n      \"operation\": \"remplacer\",\n      \"positions\": [\n        1,\n        1,\n        2\n      ]\n    }\n  ],\n  \"etat\": \"essai lancé\"\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-4",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "strategie",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-4",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je compare les références du registre par tranche."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-4",
+        "cas": 1,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"remplacer\",\n    \"positions\": [\n      2,\n      7,\n      9\n    ]\n  },\n  \"attendu\": {\n    \"x\": 6,\n    \"partage\": [\n      false,\n      false\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": true\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 1 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 1\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 4,\n        \"x\": 6\n      },\n      {\n        \"instance\": 2,\n        \"x\": 7\n      },\n      {\n        \"instance\": 3,\n        \"x\": 9\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 2\n      },\n      {\n        \"instance\": 2,\n        \"x\": 7\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 9\n      },\n      {\n        \"instance\": 1,\n        \"x\": 2\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-4",
+        "cas": 2,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"modifier\",\n    \"positions\": [\n      4,\n      4,\n      0\n    ]\n  },\n  \"attendu\": {\n    \"x\": 8,\n    \"partage\": [\n      true,\n      true\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": false\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 2 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 2\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 1,\n        \"x\": 8\n      },\n      {\n        \"instance\": 2,\n        \"x\": 4\n      },\n      {\n        \"instance\": 3,\n        \"x\": 0\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 8\n      },\n      {\n        \"instance\": 2,\n        \"x\": 4\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 0\n      },\n      {\n        \"instance\": 1,\n        \"x\": 8\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-4",
+        "cas": 3,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"remplacer\",\n    \"positions\": [\n      1,\n      1,\n      2\n    ]\n  },\n  \"attendu\": {\n    \"x\": 5,\n    \"partage\": [\n      false,\n      false\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": true\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 3 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 3\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 4,\n        \"x\": 5\n      },\n      {\n        \"instance\": 2,\n        \"x\": 1\n      },\n      {\n        \"instance\": 3,\n        \"x\": 2\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 1\n      },\n      {\n        \"instance\": 2,\n        \"x\": 1\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 2\n      },\n      {\n        \"instance\": 1,\n        \"x\": 1\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-5",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"programme\": \"def transformer(operation, sommets, faces):\\n    \\\"\\\"\\\"Modifier le registre ou le sommet partagé, selon l'opération.\\\"\\\"\\\"\\n    origine = sommets[0]\\n    if operation == \\\"remplacer\\\":\\n        sommets[0] = type(origine)(origine.x + 4)\\n    elif operation == \\\"modifier\\\":\\n        origine.x += 4\\n\\npass\",\n  \"donnees\": [\n    {\n      \"operation\": \"remplacer\",\n      \"positions\": [\n        2,\n        7,\n        9\n      ]\n    },\n    {\n      \"operation\": \"modifier\",\n      \"positions\": [\n        4,\n        4,\n        0\n      ]\n    },\n    {\n      \"operation\": \"remplacer\",\n      \"positions\": [\n        1,\n        1,\n        2\n      ]\n    }\n  ],\n  \"etat\": \"essai lancé\"\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-5",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "strategie",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-5",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je compare les références du registre par tranche."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-5",
+        "cas": 1,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"remplacer\",\n    \"positions\": [\n      2,\n      7,\n      9\n    ]\n  },\n  \"attendu\": {\n    \"x\": 6,\n    \"partage\": [\n      false,\n      false\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": true\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 1 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 1\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 4,\n        \"x\": 6\n      },\n      {\n        \"instance\": 2,\n        \"x\": 7\n      },\n      {\n        \"instance\": 3,\n        \"x\": 9\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 2\n      },\n      {\n        \"instance\": 2,\n        \"x\": 7\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 9\n      },\n      {\n        \"instance\": 1,\n        \"x\": 2\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-5",
+        "cas": 2,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"modifier\",\n    \"positions\": [\n      4,\n      4,\n      0\n    ]\n  },\n  \"attendu\": {\n    \"x\": 8,\n    \"partage\": [\n      true,\n      true\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": false\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 2 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 2\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 1,\n        \"x\": 8\n      },\n      {\n        \"instance\": 2,\n        \"x\": 4\n      },\n      {\n        \"instance\": 3,\n        \"x\": 0\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 8\n      },\n      {\n        \"instance\": 2,\n        \"x\": 4\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 0\n      },\n      {\n        \"instance\": 1,\n        \"x\": 8\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-5",
+        "cas": 3,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"remplacer\",\n    \"positions\": [\n      1,\n      1,\n      2\n    ]\n  },\n  \"attendu\": {\n    \"x\": 5,\n    \"partage\": [\n      false,\n      false\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": true\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 3 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 3\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 4,\n        \"x\": 5\n      },\n      {\n        \"instance\": 2,\n        \"x\": 1\n      },\n      {\n        \"instance\": 3,\n        \"x\": 2\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 1\n      },\n      {\n        \"instance\": 2,\n        \"x\": 1\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 2\n      },\n      {\n        \"instance\": 1,\n        \"x\": 1\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-6",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"programme\": \"def transformer(operation, sommets, faces):\\n    premier = sommets[0]\\n    if operation == \\\"modifier\\\":\\n        premier.x = premier.x + 4\\n    else:\\n        # Modifier l'emplacement sans reconstruire la liste ni les faces.\\n        sommets[:1] = [type(premier)(premier.x + 4)]\\n\",\n  \"donnees\": [\n    {\n      \"operation\": \"remplacer\",\n      \"positions\": [\n        2,\n        7,\n        9\n      ]\n    },\n    {\n      \"operation\": \"modifier\",\n      \"positions\": [\n        4,\n        4,\n        0\n      ]\n    },\n    {\n      \"operation\": \"remplacer\",\n      \"positions\": [\n        1,\n        1,\n        2\n      ]\n    }\n  ],\n  \"etat\": \"essai lancé\"\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-6",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "strategie",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-6",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je compare les références du registre par tranche."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-6",
+        "cas": 1,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"remplacer\",\n    \"positions\": [\n      2,\n      7,\n      9\n    ]\n  },\n  \"attendu\": {\n    \"x\": 6,\n    \"partage\": [\n      false,\n      false\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": true\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 1 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 1\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 4,\n        \"x\": 6\n      },\n      {\n        \"instance\": 2,\n        \"x\": 7\n      },\n      {\n        \"instance\": 3,\n        \"x\": 9\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 2\n      },\n      {\n        \"instance\": 2,\n        \"x\": 7\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 9\n      },\n      {\n        \"instance\": 1,\n        \"x\": 2\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-6",
+        "cas": 2,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"modifier\",\n    \"positions\": [\n      4,\n      4,\n      0\n    ]\n  },\n  \"attendu\": {\n    \"x\": 8,\n    \"partage\": [\n      true,\n      true\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": false\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 2 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 2\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 1,\n        \"x\": 8\n      },\n      {\n        \"instance\": 2,\n        \"x\": 4\n      },\n      {\n        \"instance\": 3,\n        \"x\": 0\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 8\n      },\n      {\n        \"instance\": 2,\n        \"x\": 4\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 0\n      },\n      {\n        \"instance\": 1,\n        \"x\": 8\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-6",
+        "cas": 3,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"operation\": \"remplacer\",\n    \"positions\": [\n      1,\n      1,\n      2\n    ]\n  },\n  \"attendu\": {\n    \"x\": 5,\n    \"partage\": [\n      false,\n      false\n    ],\n    \"meme_instance_faces\": true,\n    \"remplace\": true\n  },\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"Références-transformation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 3 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 3\n  },\n  \"obtenu\": [\n    [\n      {\n        \"instance\": 4,\n        \"x\": 5\n      },\n      {\n        \"instance\": 2,\n        \"x\": 1\n      },\n      {\n        \"instance\": 3,\n        \"x\": 2\n      }\n    ],\n    [\n      {\n        \"instance\": 1,\n        \"x\": 1\n      },\n      {\n        \"instance\": 2,\n        \"x\": 1\n      }\n    ],\n    [\n      {\n        \"instance\": 3,\n        \"x\": 2\n      },\n      {\n        \"instance\": 1,\n        \"x\": 1\n      }\n    ]\n  ],\n  \"invariants\": [\n    \"Identités Python observées\",\n    \"Coordonnées initiales et finales\",\n    \"Références partagées\"\n  ]\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-7",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "strategie",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-7",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je compare les références du registre par tranche."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "references",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-7",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"programme\": \"while True: pass\",\n  \"donnees\": [\n    {\n      \"operation\": \"remplacer\",\n      \"positions\": [\n        2,\n        7,\n        9\n      ]\n    },\n    {\n      \"operation\": \"modifier\",\n      \"positions\": [\n        4,\n        4,\n        0\n      ]\n    },\n    {\n      \"operation\": \"remplacer\",\n      \"positions\": [\n        1,\n        1,\n        2\n      ]\n    }\n  ],\n  \"etat\": \"arrêt demandé\"\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": null,
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-8",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"programme\": \"# Modifiez la requête exécutée ci-dessous.\\nrequete = \\\"\\\"\\\"\\nSELECT e.code, e.jour\\nFROM emprunts AS e\\nJOIN objets AS o ON e.objet = o.code\\nWHERE o.section = 'science' AND e.jour > 6\\nORDER BY e.jour, e.code\\n\\\"\\\"\\\"\\nresultat = interroger(requete)\\n\",\n  \"donnees\": [\n    {\n      \"objets\": [\n        [\n          \"A\",\n          \"science\"\n        ],\n        [\n          \"B\",\n          \"arts\"\n        ],\n        [\n          \"C\",\n          \"science\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"E1\",\n          \"A\",\n          6\n        ],\n        [\n          \"E2\",\n          \"A\",\n          8\n        ],\n        [\n          \"E3\",\n          \"A\",\n          8\n        ],\n        [\n          \"E4\",\n          \"B\",\n          9\n        ],\n        [\n          \"E5\",\n          \"C\",\n          10\n        ]\n      ]\n    },\n    {\n      \"objets\": [\n        [\n          \"N\",\n          \"science\"\n        ],\n        [\n          \"X\",\n          \"arts\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"N\",\n          \"X\",\n          8\n        ],\n        [\n          \"N0\",\n          \"N\",\n          6\n        ],\n        [\n          \"N1\",\n          \"N\",\n          8\n        ],\n        [\n          \"N2\",\n          \"N\",\n          8\n        ]\n      ]\n    },\n    {\n      \"objets\": [\n        [\n          \"Z\",\n          \"arts\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"N\",\n          \"Z\",\n          8\n        ]\n      ]\n    },\n    {\n      \"objets\": [\n        [\n          \"Z\",\n          \"science\"\n        ],\n        [\n          \"A\",\n          \"science\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"W\",\n          \"Z\",\n          15\n        ],\n        [\n          \"B\",\n          \"A\",\n          8\n        ],\n        [\n          \"A\",\n          \"Z\",\n          8\n        ],\n        [\n          \"F\",\n          \"A\",\n          7\n        ]\n      ]\n    }\n  ],\n  \"etat\": \"essai lancé\"\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-8",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-8",
+        "cas": 1,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"A\",\n        \"science\"\n      ],\n      [\n        \"B\",\n        \"arts\"\n      ],\n      [\n        \"C\",\n        \"science\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"E1\",\n        \"A\",\n        6\n      ],\n      [\n        \"E2\",\n        \"A\",\n        8\n      ],\n      [\n        \"E3\",\n        \"A\",\n        8\n      ],\n      [\n        \"E4\",\n        \"B\",\n        9\n      ],\n      [\n        \"E5\",\n        \"C\",\n        10\n      ]\n    ]\n  },\n  \"attendu\": [\n    [\n      \"E2\",\n      8\n    ],\n    [\n      \"E3\",\n      8\n    ],\n    [\n      \"E5\",\n      10\n    ]\n  ],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 1 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 1\n  },\n  \"obtenu\": [\n    [\n      \"E2\",\n      8\n    ],\n    [\n      \"E3\",\n      8\n    ],\n    [\n      \"E5\",\n      10\n    ]\n  ],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-8",
+        "cas": 2,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"N\",\n        \"science\"\n      ],\n      [\n        \"X\",\n        \"arts\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"N\",\n        \"X\",\n        8\n      ],\n      [\n        \"N0\",\n        \"N\",\n        6\n      ],\n      [\n        \"N1\",\n        \"N\",\n        8\n      ],\n      [\n        \"N2\",\n        \"N\",\n        8\n      ]\n    ]\n  },\n  \"attendu\": [\n    [\n      \"N1\",\n      8\n    ],\n    [\n      \"N2\",\n      8\n    ]\n  ],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 2 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 2\n  },\n  \"obtenu\": [\n    [\n      \"N1\",\n      8\n    ],\n    [\n      \"N2\",\n      8\n    ]\n  ],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-8",
+        "cas": 3,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"Z\",\n        \"arts\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"N\",\n        \"Z\",\n        8\n      ]\n    ]\n  },\n  \"attendu\": [],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 3 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 3\n  },\n  \"obtenu\": [],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-8",
+        "cas": 4,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"Z\",\n        \"science\"\n      ],\n      [\n        \"A\",\n        \"science\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"W\",\n        \"Z\",\n        15\n      ],\n      [\n        \"B\",\n        \"A\",\n        8\n      ],\n      [\n        \"A\",\n        \"Z\",\n        8\n      ],\n      [\n        \"F\",\n        \"A\",\n        7\n      ]\n    ]\n  },\n  \"attendu\": [\n    [\n      \"F\",\n      7\n    ],\n    [\n      \"A\",\n      8\n    ],\n    [\n      \"B\",\n      8\n    ],\n    [\n      \"W\",\n      15\n    ]\n  ],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 4 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 4\n  },\n  \"obtenu\": [\n    [\n      \"F\",\n      7\n    ],\n    [\n      \"A\",\n      8\n    ],\n    [\n      \"B\",\n      8\n    ],\n    [\n      \"W\",\n      15\n    ]\n  ],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "strategie",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": null,
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je filtre les codes objets scientifiques avec IN."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-9",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"programme\": \"# Modifiez la requête exécutée ci-dessous.\\nrequete = \\\"\\\"\\\"\\nSELECT e.code, e.jour\\nFROM emprunts AS e\\nJOIN objets AS o ON e.objet = o.code\\nWHERE o.section = 'science' AND e.jour > 6\\nORDER BY e.jour, e.code\\n\\\"\\\"\\\"\\nresultat = interroger(requete)\\n\\npass\",\n  \"donnees\": [\n    {\n      \"objets\": [\n        [\n          \"A\",\n          \"science\"\n        ],\n        [\n          \"B\",\n          \"arts\"\n        ],\n        [\n          \"C\",\n          \"science\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"E1\",\n          \"A\",\n          6\n        ],\n        [\n          \"E2\",\n          \"A\",\n          8\n        ],\n        [\n          \"E3\",\n          \"A\",\n          8\n        ],\n        [\n          \"E4\",\n          \"B\",\n          9\n        ],\n        [\n          \"E5\",\n          \"C\",\n          10\n        ]\n      ]\n    },\n    {\n      \"objets\": [\n        [\n          \"N\",\n          \"science\"\n        ],\n        [\n          \"X\",\n          \"arts\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"N\",\n          \"X\",\n          8\n        ],\n        [\n          \"N0\",\n          \"N\",\n          6\n        ],\n        [\n          \"N1\",\n          \"N\",\n          8\n        ],\n        [\n          \"N2\",\n          \"N\",\n          8\n        ]\n      ]\n    },\n    {\n      \"objets\": [\n        [\n          \"Z\",\n          \"arts\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"N\",\n          \"Z\",\n          8\n        ]\n      ]\n    },\n    {\n      \"objets\": [\n        [\n          \"Z\",\n          \"science\"\n        ],\n        [\n          \"A\",\n          \"science\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"W\",\n          \"Z\",\n          15\n        ],\n        [\n          \"B\",\n          \"A\",\n          8\n        ],\n        [\n          \"A\",\n          \"Z\",\n          8\n        ],\n        [\n          \"F\",\n          \"A\",\n          7\n        ]\n      ]\n    }\n  ],\n  \"etat\": \"essai lancé\"\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-9",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "strategie",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-9",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je filtre les codes objets scientifiques avec IN."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-9",
+        "cas": 1,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"A\",\n        \"science\"\n      ],\n      [\n        \"B\",\n        \"arts\"\n      ],\n      [\n        \"C\",\n        \"science\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"E1\",\n        \"A\",\n        6\n      ],\n      [\n        \"E2\",\n        \"A\",\n        8\n      ],\n      [\n        \"E3\",\n        \"A\",\n        8\n      ],\n      [\n        \"E4\",\n        \"B\",\n        9\n      ],\n      [\n        \"E5\",\n        \"C\",\n        10\n      ]\n    ]\n  },\n  \"attendu\": [\n    [\n      \"E2\",\n      8\n    ],\n    [\n      \"E3\",\n      8\n    ],\n    [\n      \"E5\",\n      10\n    ]\n  ],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 1 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 1\n  },\n  \"obtenu\": [\n    [\n      \"E2\",\n      8\n    ],\n    [\n      \"E3\",\n      8\n    ],\n    [\n      \"E5\",\n      10\n    ]\n  ],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-9",
+        "cas": 2,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"N\",\n        \"science\"\n      ],\n      [\n        \"X\",\n        \"arts\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"N\",\n        \"X\",\n        8\n      ],\n      [\n        \"N0\",\n        \"N\",\n        6\n      ],\n      [\n        \"N1\",\n        \"N\",\n        8\n      ],\n      [\n        \"N2\",\n        \"N\",\n        8\n      ]\n    ]\n  },\n  \"attendu\": [\n    [\n      \"N1\",\n      8\n    ],\n    [\n      \"N2\",\n      8\n    ]\n  ],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 2 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 2\n  },\n  \"obtenu\": [\n    [\n      \"N1\",\n      8\n    ],\n    [\n      \"N2\",\n      8\n    ]\n  ],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-9",
+        "cas": 3,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"Z\",\n        \"arts\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"N\",\n        \"Z\",\n        8\n      ]\n    ]\n  },\n  \"attendu\": [],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 3 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 3\n  },\n  \"obtenu\": [],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-9",
+        "cas": 4,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"Z\",\n        \"science\"\n      ],\n      [\n        \"A\",\n        \"science\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"W\",\n        \"Z\",\n        15\n      ],\n      [\n        \"B\",\n        \"A\",\n        8\n      ],\n      [\n        \"A\",\n        \"Z\",\n        8\n      ],\n      [\n        \"F\",\n        \"A\",\n        7\n      ]\n    ]\n  },\n  \"attendu\": [\n    [\n      \"F\",\n      7\n    ],\n    [\n      \"A\",\n      8\n    ],\n    [\n      \"B\",\n      8\n    ],\n    [\n      \"W\",\n      15\n    ]\n  ],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 4 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 4\n  },\n  \"obtenu\": [\n    [\n      \"F\",\n      7\n    ],\n    [\n      \"A\",\n      8\n    ],\n    [\n      \"B\",\n      8\n    ],\n    [\n      \"W\",\n      15\n    ]\n  ],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-10",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"programme\": \"# Les clés des objets forment l'ensemble des références admises.\\nresultat = interroger(\\\"\\\"\\\"\\n    SELECT e.code, e.jour\\n    FROM emprunts AS e\\n    WHERE e.objet IN (\\n        SELECT code FROM objets WHERE section = 'science'\\n    ) AND e.jour > 6\\n    ORDER BY e.jour, e.code\\n\\\"\\\"\\\")\\n\",\n  \"donnees\": [\n    {\n      \"objets\": [\n        [\n          \"A\",\n          \"science\"\n        ],\n        [\n          \"B\",\n          \"arts\"\n        ],\n        [\n          \"C\",\n          \"science\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"E1\",\n          \"A\",\n          6\n        ],\n        [\n          \"E2\",\n          \"A\",\n          8\n        ],\n        [\n          \"E3\",\n          \"A\",\n          8\n        ],\n        [\n          \"E4\",\n          \"B\",\n          9\n        ],\n        [\n          \"E5\",\n          \"C\",\n          10\n        ]\n      ]\n    },\n    {\n      \"objets\": [\n        [\n          \"N\",\n          \"science\"\n        ],\n        [\n          \"X\",\n          \"arts\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"N\",\n          \"X\",\n          8\n        ],\n        [\n          \"N0\",\n          \"N\",\n          6\n        ],\n        [\n          \"N1\",\n          \"N\",\n          8\n        ],\n        [\n          \"N2\",\n          \"N\",\n          8\n        ]\n      ]\n    },\n    {\n      \"objets\": [\n        [\n          \"Z\",\n          \"arts\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"N\",\n          \"Z\",\n          8\n        ]\n      ]\n    },\n    {\n      \"objets\": [\n        [\n          \"Z\",\n          \"science\"\n        ],\n        [\n          \"A\",\n          \"science\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"W\",\n          \"Z\",\n          15\n        ],\n        [\n          \"B\",\n          \"A\",\n          8\n        ],\n        [\n          \"A\",\n          \"Z\",\n          8\n        ],\n        [\n          \"F\",\n          \"A\",\n          7\n        ]\n      ]\n    }\n  ],\n  \"etat\": \"essai lancé\"\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-10",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "strategie",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-10",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je filtre les codes objets scientifiques avec IN."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-10",
+        "cas": 1,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"A\",\n        \"science\"\n      ],\n      [\n        \"B\",\n        \"arts\"\n      ],\n      [\n        \"C\",\n        \"science\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"E1\",\n        \"A\",\n        6\n      ],\n      [\n        \"E2\",\n        \"A\",\n        8\n      ],\n      [\n        \"E3\",\n        \"A\",\n        8\n      ],\n      [\n        \"E4\",\n        \"B\",\n        9\n      ],\n      [\n        \"E5\",\n        \"C\",\n        10\n      ]\n    ]\n  },\n  \"attendu\": [\n    [\n      \"E2\",\n      8\n    ],\n    [\n      \"E3\",\n      8\n    ],\n    [\n      \"E5\",\n      10\n    ]\n  ],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 1 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 1\n  },\n  \"obtenu\": [\n    [\n      \"E2\",\n      8\n    ],\n    [\n      \"E3\",\n      8\n    ],\n    [\n      \"E5\",\n      10\n    ]\n  ],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-10",
+        "cas": 2,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"N\",\n        \"science\"\n      ],\n      [\n        \"X\",\n        \"arts\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"N\",\n        \"X\",\n        8\n      ],\n      [\n        \"N0\",\n        \"N\",\n        6\n      ],\n      [\n        \"N1\",\n        \"N\",\n        8\n      ],\n      [\n        \"N2\",\n        \"N\",\n        8\n      ]\n    ]\n  },\n  \"attendu\": [\n    [\n      \"N1\",\n      8\n    ],\n    [\n      \"N2\",\n      8\n    ]\n  ],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 2 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 2\n  },\n  \"obtenu\": [\n    [\n      \"N1\",\n      8\n    ],\n    [\n      \"N2\",\n      8\n    ]\n  ],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-10",
+        "cas": 3,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"Z\",\n        \"arts\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"N\",\n        \"Z\",\n        8\n      ]\n    ]\n  },\n  \"attendu\": [],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 3 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 3\n  },\n  \"obtenu\": [],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "initial",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-10",
+        "cas": 4,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"Z\",\n        \"science\"\n      ],\n      [\n        \"A\",\n        \"science\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"W\",\n        \"Z\",\n        15\n      ],\n      [\n        \"B\",\n        \"A\",\n        8\n      ],\n      [\n        \"A\",\n        \"Z\",\n        8\n      ],\n      [\n        \"F\",\n        \"A\",\n        7\n      ]\n    ]\n  },\n  \"attendu\": [\n    [\n      \"F\",\n      7\n    ],\n    [\n      \"A\",\n      8\n    ],\n    [\n      \"B\",\n      8\n    ],\n    [\n      \"W\",\n      15\n    ]\n  ],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-emprunts v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 4 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 4\n  },\n  \"obtenu\": [\n    [\n      \"F\",\n      7\n    ],\n    [\n      \"A\",\n      8\n    ],\n    [\n      \"B\",\n      8\n    ],\n    [\n      \"W\",\n      15\n    ]\n  ],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "transfert",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-11",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"programme\": \"# Comptage de toutes les lignes admises, y compris les emprunts d'un même objet.\\nresultat = interroger(\\\"\\\"\\\"\\n    SELECT o.section, COUNT(*) AS n\\n    FROM emprunts AS e\\n    JOIN objets AS o ON e.objet = o.code\\n    WHERE e.jour >= 12\\n    GROUP BY o.section\\n    ORDER BY o.section\\n\\\"\\\"\\\")\\n\",\n  \"donnees\": [\n    {\n      \"objets\": [\n        [\n          \"X\",\n          \"histoire\"\n        ],\n        [\n          \"Y\",\n          \"musique\"\n        ],\n        [\n          \"Z\",\n          \"histoire\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"T1\",\n          \"X\",\n          11\n        ],\n        [\n          \"T2\",\n          \"X\",\n          12\n        ],\n        [\n          \"T3\",\n          \"Y\",\n          12\n        ],\n        [\n          \"T4\",\n          \"Z\",\n          14\n        ]\n      ]\n    },\n    {\n      \"objets\": [\n        [\n          \"N\",\n          \"zoologie\"\n        ],\n        [\n          \"Z\",\n          \"astronomie\"\n        ]\n      ],\n      \"emprunts\": [\n        [\n          \"N1\",\n          \"N\",\n          14\n        ],\n        [\n          \"N2\",\n          \"Z\",\n          12\n        ],\n        [\n          \"N3\",\n          \"N\",\n          12\n        ]\n      ]\n    }\n  ],\n  \"etat\": \"essai lancé\"\n}"
+    },
+    {
+      "type": "hypothese",
+      "auteur": "eleve",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "transfert",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-11",
+        "cas": null,
+        "etat": null,
+        "question": null
+      },
+      "texte": "Je prédis un écart sur la frontière."
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "transfert",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-11",
+        "cas": 1,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"X\",\n        \"histoire\"\n      ],\n      [\n        \"Y\",\n        \"musique\"\n      ],\n      [\n        \"Z\",\n        \"histoire\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"T1\",\n        \"X\",\n        11\n      ],\n      [\n        \"T2\",\n        \"X\",\n        12\n      ],\n      [\n        \"T3\",\n        \"Y\",\n        12\n      ],\n      [\n        \"T4\",\n        \"Z\",\n        14\n      ]\n    ]\n  },\n  \"attendu\": [\n    [\n      \"histoire\",\n      2\n    ],\n    [\n      \"musique\",\n      1\n    ]\n  ],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-agrégation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 1 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 1\n  },\n  \"obtenu\": [\n    [\n      \"histoire\",\n      2\n    ],\n    [\n      \"musique\",\n      1\n    ]\n  ],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    },
+    {
+      "type": "observation",
+      "auteur": "moteur",
+      "contexte": {
+        "laboratoire": "sql",
+        "contrat": "transfert",
+        "essai": "563e77c5-1b4d-410b-a16f-72bf5d6e0471-11",
+        "cas": 2,
+        "etat": null,
+        "question": null
+      },
+      "texte": "{\n  \"entree\": {\n    \"objets\": [\n      [\n        \"N\",\n        \"zoologie\"\n      ],\n      [\n        \"Z\",\n        \"astronomie\"\n      ]\n    ],\n    \"emprunts\": [\n      [\n        \"N1\",\n        \"N\",\n        14\n      ],\n      [\n        \"N2\",\n        \"Z\",\n        12\n      ],\n      [\n        \"N3\",\n        \"N\",\n        12\n      ]\n    ]\n  },\n  \"attendu\": [\n    [\n      \"astronomie\",\n      1\n    ],\n    [\n      \"zoologie\",\n      2\n    ]\n  ],\n  \"diagnostic\": {\n    \"code\": \"conforme\",\n    \"contrat\": \"SQL-agrégation v2\",\n    \"observation\": \"Le résultat est conforme sur les cas vérifiés.\",\n    \"attendu\": \"Les observations attendues pour ces cas.\",\n    \"obtenu\": \"Conforme\",\n    \"action\": \"Expliquez pourquoi un cas différent pourrait encore être utile.\",\n    \"portee\": \"Cas 2 uniquement. Les autres entrées demeurent à vérifier.\",\n    \"cas\": 2\n  },\n  \"obtenu\": [\n    [\n      \"astronomie\",\n      1\n    ],\n    [\n      \"zoologie\",\n      2\n    ]\n  ],\n  \"invariants\": [\n    \"Projection\",\n    \"Multiplicité\",\n    \"Tri par les clés du contrat\",\n    \"Tri sous perturbation SQLite\"\n  ]\n}"
+    }
+  ]
+}

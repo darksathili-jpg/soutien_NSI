@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "laboratoire": "sql",
+  "phase": "transfert",
+  "titre": "Centre de prêt : rapport par section",
+  "contrat": "Compter les emprunts de jour supérieur ou égal à 12, par section croissante.",
+  "prerequis": "Jointure, filtre inclusif et regroupement par section.",
+  "analyse": "Un groupe représente une section. Chaque emprunt admissible contribue à son groupe, même si plusieurs emprunts concernent le même objet.",
+  "raisonnement": "Le seuil s’applique au jour de chaque ligne, avant regroupement. COUNT(*) compte les lignes du groupe sans éliminer leur multiplicité.",
+  "algorithme": "Joindre, filtrer, regrouper par section, compter les lignes et trier les sections.",
+  "trace": "Pour une section avec deux emprunts et une avec un emprunt, obtenir deux groupes avec effectifs 2 et 1.",
+  "tests": "Ajouter une ligne exactement au jour 12, inverser l’ordre d’insertion, tester une section sans emprunt admissible.",
+  "erreurs": "Exclure le jour 12 avec une frontière stricte, compter les objets distincts ou omettre le tri des sections.",
+  "comparaison": "La jointure de sélection produit des événements. Le rapport agrégé produit une ligne par section admissible.",
+  "auto_explication": "Quel groupe change quand on ajoute un autre emprunt du même objet au jour 12?",
+  "oral": "Justifiez le filtre inclusif, COUNT(*) et la portée du tri extérieur.",
+  "transfert": "Adapter le rapport à deux jours frontières et expliquer le traitement des sections vides.",
+  "variantes": [
+    {
+      "programme": "sql-agregation.py",
+      "titre": "Rapport agrégé"
+    }
+  ]
+}

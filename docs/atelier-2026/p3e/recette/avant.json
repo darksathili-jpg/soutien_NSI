@@ -1,0 +1,513 @@
+{
+  "moteur": [
+    {
+      "observations": [
+        {
+          "result": {
+            "colonnes": [
+              "section",
+              "n"
+            ],
+            "lignes": [
+              [
+                "histoire",
+                2
+              ],
+              [
+                "musique",
+                1
+              ]
+            ],
+            "tronque": false,
+            "types": [
+              [
+                "str",
+                "int"
+              ],
+              [
+                "str",
+                "int"
+              ]
+            ],
+            "sqlite": "3.39.0",
+            "requete": "SELECT o.section, COUNT(*) AS n\n    FROM emprunts AS e\n    JOIN objets AS o ON e.objet = o.code\n    WHERE e.jour >= 12\n    GROUP BY o.section\n    ORDER BY o.section",
+            "plan": [
+              "SCAN e",
+              "SEARCH o USING INDEX sqlite_autoindex_objets_1 (code=?)",
+              "USE TEMP B-TREE FOR GROUP BY"
+            ]
+          },
+          "execution": {
+            "colonnes": [
+              "section",
+              "n"
+            ],
+            "lignes": [
+              [
+                "histoire",
+                2
+              ],
+              [
+                "musique",
+                1
+              ]
+            ],
+            "tronque": false,
+            "types": [
+              [
+                "str",
+                "int"
+              ],
+              [
+                "str",
+                "int"
+              ]
+            ],
+            "sqlite": "3.39.0",
+            "requete": "SELECT o.section, COUNT(*) AS n\n    FROM emprunts AS e\n    JOIN objets AS o ON e.objet = o.code\n    WHERE e.jour >= 12\n    GROUP BY o.section\n    ORDER BY o.section",
+            "plan": [
+              "SCAN e",
+              "SEARCH o USING INDEX sqlite_autoindex_objets_1 (code=?)",
+              "USE TEMP B-TREE FOR GROUP BY"
+            ],
+            "inverse": [
+              [
+                "histoire",
+                2
+              ],
+              [
+                "musique",
+                1
+              ]
+            ],
+            "typesInverse": [
+              [
+                "str",
+                "int"
+              ],
+              [
+                "str",
+                "int"
+              ]
+            ]
+          },
+          "trace": {
+            "version": 1,
+            "etats": [
+              {
+                "source": "sqlite-guide",
+                "phase": "Relation objets · code PK",
+                "requete": "SELECT code, section FROM objets ORDER BY code",
+                "colonnes": [
+                  "code",
+                  "section"
+                ],
+                "lignes": [
+                  [
+                    "X",
+                    "histoire"
+                  ],
+                  [
+                    "Y",
+                    "musique"
+                  ],
+                  [
+                    "Z",
+                    "histoire"
+                  ]
+                ]
+              },
+              {
+                "source": "sqlite-guide",
+                "phase": "Relation emprunts · code PK, objet FK",
+                "requete": "SELECT code, objet, jour FROM emprunts ORDER BY code",
+                "colonnes": [
+                  "code",
+                  "objet",
+                  "jour"
+                ],
+                "lignes": [
+                  [
+                    "T1",
+                    "X",
+                    11
+                  ],
+                  [
+                    "T2",
+                    "X",
+                    12
+                  ],
+                  [
+                    "T3",
+                    "Y",
+                    12
+                  ],
+                  [
+                    "T4",
+                    "Z",
+                    14
+                  ]
+                ]
+              },
+              {
+                "source": "sqlite-guide",
+                "phase": "Jointure",
+                "requete": "SELECT e.code, e.jour, o.section FROM emprunts AS e JOIN objets AS o ON e.objet = o.code ORDER BY e.code",
+                "colonnes": [
+                  "code",
+                  "jour",
+                  "section"
+                ],
+                "lignes": [
+                  [
+                    "T1",
+                    11,
+                    "histoire"
+                  ],
+                  [
+                    "T2",
+                    12,
+                    "histoire"
+                  ],
+                  [
+                    "T3",
+                    12,
+                    "musique"
+                  ],
+                  [
+                    "T4",
+                    14,
+                    "histoire"
+                  ]
+                ]
+              },
+              {
+                "source": "sqlite-guide",
+                "phase": "Sélection",
+                "requete": "SELECT e.code, e.jour, o.section FROM emprunts AS e JOIN objets AS o ON e.objet = o.code WHERE o.section = 'science' AND e.jour > 6 ORDER BY e.code",
+                "colonnes": [
+                  "code",
+                  "jour",
+                  "section"
+                ],
+                "lignes": []
+              },
+              {
+                "source": "sqlite-guide",
+                "phase": "Projection avec multiplicité",
+                "requete": "SELECT e.jour FROM emprunts AS e JOIN objets AS o ON e.objet = o.code WHERE o.section = 'science' AND e.jour > 6 ORDER BY e.jour",
+                "colonnes": [
+                  "jour"
+                ],
+                "lignes": []
+              },
+              {
+                "source": "sqlite-guide",
+                "phase": "Projection DISTINCT",
+                "requete": "SELECT DISTINCT e.jour FROM emprunts AS e JOIN objets AS o ON e.objet = o.code WHERE o.section = 'science' AND e.jour > 6 ORDER BY e.jour",
+                "colonnes": [
+                  "jour"
+                ],
+                "lignes": []
+              },
+              {
+                "source": "sqlite-guide",
+                "phase": "Tri sur deux clés",
+                "requete": "SELECT e.code, e.jour FROM emprunts AS e JOIN objets AS o ON e.objet = o.code WHERE o.section = 'science' AND e.jour > 6 ORDER BY e.jour, e.code",
+                "colonnes": [
+                  "code",
+                  "jour"
+                ],
+                "lignes": []
+              },
+              {
+                "source": "sqlite-guide",
+                "phase": "Approfondissement · agrégation",
+                "requete": "SELECT o.section, COUNT(*) FROM emprunts AS e JOIN objets AS o ON e.objet = o.code GROUP BY o.section ORDER BY o.section",
+                "colonnes": [
+                  "section",
+                  "COUNT(*)"
+                ],
+                "lignes": [
+                  [
+                    "histoire",
+                    3
+                  ],
+                  [
+                    "musique",
+                    1
+                  ]
+                ]
+              }
+            ],
+            "tronquee": false
+          }
+        }
+      ],
+      "modification": true,
+      "python": "3.12.7",
+      "consoleLines": [],
+      "pyodide": "0.27.7",
+      "id": 1
+    },
+    {
+      "observations": [
+        {
+          "result": {
+            "colonnes": [
+              "code",
+              "jour"
+            ],
+            "lignes": [
+              [
+                "E1",
+                12
+              ]
+            ],
+            "tronque": false,
+            "types": [
+              [
+                "str",
+                "int"
+              ]
+            ],
+            "sqlite": "3.39.0",
+            "requete": "SELECT e.code, e.jour\nFROM emprunts AS e\nJOIN objets AS o ON e.objet = o.code\nWHERE o.section = 'science' AND e.jour > 6\nORDER BY e.jour, e.code",
+            "plan": [
+              "SCAN e",
+              "SEARCH o USING INDEX sqlite_autoindex_objets_1 (code=?)",
+              "USE TEMP B-TREE FOR ORDER BY"
+            ]
+          },
+          "execution": {
+            "colonnes": [
+              "code",
+              "jour"
+            ],
+            "lignes": [
+              [
+                "E1",
+                12
+              ]
+            ],
+            "tronque": false,
+            "types": [
+              [
+                "str",
+                "int"
+              ]
+            ],
+            "sqlite": "3.39.0",
+            "requete": "SELECT e.code, e.jour\nFROM emprunts AS e\nJOIN objets AS o ON e.objet = o.code\nWHERE o.section = 'science' AND e.jour > 6\nORDER BY e.jour, e.code",
+            "plan": [
+              "SCAN e",
+              "SEARCH o USING INDEX sqlite_autoindex_objets_1 (code=?)",
+              "USE TEMP B-TREE FOR ORDER BY"
+            ],
+            "inverse": [
+              [
+                "E1",
+                12
+              ]
+            ],
+            "typesInverse": [
+              [
+                "str",
+                "int"
+              ]
+            ]
+          },
+          "trace": null
+        }
+      ],
+      "modification": true,
+      "python": "3.12.7",
+      "consoleLines": [],
+      "pyodide": "0.27.7",
+      "id": 1
+    },
+    {
+      "observations": [
+        {
+          "result": {
+            "avant": [
+              [
+                {
+                  "instance": 1,
+                  "x": 2
+                },
+                {
+                  "instance": 2,
+                  "x": 7
+                },
+                {
+                  "instance": 3,
+                  "x": 9
+                }
+              ],
+              [
+                {
+                  "instance": 1,
+                  "x": 2
+                },
+                {
+                  "instance": 2,
+                  "x": 7
+                }
+              ],
+              [
+                {
+                  "instance": 3,
+                  "x": 9
+                },
+                {
+                  "instance": 1,
+                  "x": 2
+                }
+              ]
+            ],
+            "apres": [
+              [
+                {
+                  "instance": 4,
+                  "x": 6
+                },
+                {
+                  "instance": 2,
+                  "x": 7
+                },
+                {
+                  "instance": 3,
+                  "x": 9
+                }
+              ],
+              [
+                {
+                  "instance": 1,
+                  "x": 2
+                },
+                {
+                  "instance": 2,
+                  "x": 7
+                }
+              ],
+              [
+                {
+                  "instance": 3,
+                  "x": 9
+                },
+                {
+                  "instance": 1,
+                  "x": 2
+                }
+              ]
+            ],
+            "partage": [
+              false,
+              false
+            ],
+            "meme_instance_faces": true,
+            "remplace": true,
+            "declarations": null
+          },
+          "execution": null,
+          "trace": {
+            "version": 1,
+            "tronquee": false,
+            "etats": [
+              {
+                "source": "harnais",
+                "phase": "Avant",
+                "liens": [
+                  [
+                    {
+                      "instance": 1,
+                      "x": 2
+                    },
+                    {
+                      "instance": 2,
+                      "x": 7
+                    },
+                    {
+                      "instance": 3,
+                      "x": 9
+                    }
+                  ],
+                  [
+                    {
+                      "instance": 1,
+                      "x": 2
+                    },
+                    {
+                      "instance": 2,
+                      "x": 7
+                    }
+                  ],
+                  [
+                    {
+                      "instance": 3,
+                      "x": 9
+                    },
+                    {
+                      "instance": 1,
+                      "x": 2
+                    }
+                  ]
+                ],
+                "ancien": 1
+              },
+              {
+                "source": "harnais",
+                "phase": "Après",
+                "liens": [
+                  [
+                    {
+                      "instance": 4,
+                      "x": 6
+                    },
+                    {
+                      "instance": 2,
+                      "x": 7
+                    },
+                    {
+                      "instance": 3,
+                      "x": 9
+                    }
+                  ],
+                  [
+                    {
+                      "instance": 1,
+                      "x": 2
+                    },
+                    {
+                      "instance": 2,
+                      "x": 7
+                    }
+                  ],
+                  [
+                    {
+                      "instance": 3,
+                      "x": 9
+                    },
+                    {
+                      "instance": 1,
+                      "x": 2
+                    }
+                  ]
+                ],
+                "ancien": 1
+              }
+            ]
+          }
+        }
+      ],
+      "modification": true,
+      "python": "3.12.7",
+      "consoleLines": [],
+      "pyodide": "0.27.7",
+      "id": 1
+    }
+  ],
+  "solutionEnEntrainement": 200,
+  "annotationPerdue": true
+}
