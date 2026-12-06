@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "originaux": {
+    "8494.png": {
+      "sha256": "3df202bf440b66933c6ff6319131534edf29304aa2de96e1bc73fce7da8c736a",
+      "dimensions": [
+        1086,
+        1448
+      ]
+    },
+    "8493.webp": {
+      "sha256": "5617596a68658c0c098a685d9395fa9e525bc0c0c9e7ea65dfaa3902736600fc",
+      "dimensions": [
+        1152,
+        1536
+      ],
+      "nom_transmis": "microalbert-comics-reference.png",
+      "format": "WEBP"
+    }
+  },
+  "sprites": [
+    {
+      "fichier": "face-pas-a.png",
+      "direction": "face",
+      "pose": "pas-a",
+      "rectangle_source": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "boite_alpha_locale_seuil_8": [
+        101,
+        12,
+        299,
+        347
+      ],
+      "boite_alpha_locale_non_nulle": [
+        0,
+        10,
+        361,
+        362
+      ],
+      "ancrage": {
+        "x": 199.5,
+        "y": 346,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "7025b174ceea37f852e774ed10bb4e2c08eb4f35f5f75f8f617526d6b5a22a4d"
+    },
+    {
+      "fichier": "face-repos.png",
+      "direction": "face",
+      "pose": "repos",
+      "rectangle_source": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "boite_alpha_locale_seuil_8": [
+        85,
+        12,
+        280,
+        347
+      ],
+      "boite_alpha_locale_non_nulle": [
+        0,
+        7,
+        361,
+        362
+      ],
+      "ancrage": {
+        "x": 182.0,
+        "y": 346,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "4c2082256c1d0a07e9f79308a9576a2be2ca34fa18e0c6150d7754e23c468187"
+    },
+    {
+      "fichier": "face-pas-b.png",
+      "direction": "face",
+      "pose": "pas-b",
+      "rectangle_source": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "boite_alpha_locale_seuil_8": [
+        70,
+        12,
+        265,
+        346
+      ],
+      "boite_alpha_locale_non_nulle": [
+        2,
+        10,
+        346,
+        362
+      ],
+      "ancrage": {
+        "x": 167.0,
+        "y": 345,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "93d4b4abbf3f5e7b6f0931b8c0b6eaf22c503d4eff8e1c7e28a70d5708dd079f"
+    },
+    {
+      "fichier": "gauche-pas-a.png",
+      "direction": "gauche",
+      "pose": "pas-a",
+      "rectangle_source": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "boite_alpha_locale_seuil_8": [
+        82,
+        6,
+        291,
+        339
+      ],
+      "boite_alpha_locale_non_nulle": [
+        29,
+        0,
+        361,
+        362
+      ],
+      "ancrage": {
+        "x": 186.0,
+        "y": 338,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "a2ca1d543d1e9f09e9e4d3f975a06382c72308d37dade26a73b1eb8e2d82f602"
+    },
+    {
+      "fichier": "gauche-repos.png",
+      "direction": "gauche",
+      "pose": "repos",
+      "rectangle_source": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "boite_alpha_locale_seuil_8": [
+        103,
+        7,
+        270,
+        340
+      ],
+      "boite_alpha_locale_non_nulle": [
+        4,
+        0,
+        362,
+        362
+      ],
+      "ancrage": {
+        "x": 186.0,
+        "y": 339,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "2956c4b3f521b9aabb8baae36e05c8e239a70db7bbb3c66d4caa49a2c548931b"
+    },
+    {
+      "fichier": "gauche-pas-b.png",
+      "direction": "gauche",
+      "pose": "pas-b",
+      "rectangle_source": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "boite_alpha_locale_seuil_8": [
+        64,
+        8,
+        270,
+        338
+      ],
+      "boite_alpha_locale_non_nulle": [
+        0,
+        0,
+        340,
+        362
+      ],
+      "ancrage": {
+        "x": 166.5,
+        "y": 337,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "d65038e530348b9ac4c1d1431218c054fa6b62e837d2e0604e181f50690c2a99"
+    },
+    {
+      "fichier": "droite-pas-a.png",
+      "direction": "droite",
+      "pose": "pas-a",
+      "rectangle_source": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "boite_alpha_locale_seuil_8": [
+        90,
+        6,
+        303,
+        339
+      ],
+      "boite_alpha_locale_non_nulle": [
+        43,
+        0,
+        361,
+        362
+      ],
+      "ancrage": {
+        "x": 196.0,
+        "y": 338,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "ae62d13f997a894d172e053e459d3ad6ba2b889ca034380282805b187aa93f91"
+    },
+    {
+      "fichier": "droite-repos.png",
+      "direction": "droite",
+      "pose": "repos",
+      "rectangle_source": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "boite_alpha_locale_seuil_8": [
+        93,
+        5,
+        259,
+        339
+      ],
+      "boite_alpha_locale_non_nulle": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "ancrage": {
+        "x": 175.5,
+        "y": 338,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "38fb99cfc3edbe4dafa203f112237778ebd670041d0c566278064b8af5a9fb32"
+    },
+    {
+      "fichier": "droite-pas-b.png",
+      "direction": "droite",
+      "pose": "pas-b",
+      "rectangle_source": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "boite_alpha_locale_seuil_8": [
+        70,
+        6,
+        272,
+        338
+      ],
+      "boite_alpha_locale_non_nulle": [
+        0,
+        0,
+        344,
+        362
+      ],
+      "ancrage": {
+        "x": 170.5,
+        "y": 337,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "0025abb19b3705cc577cff314fe2e52cff4e829a6a118f7f41e5650bb0472b89"
+    },
+    {
+      "fichier": "dos-pas-a.png",
+      "direction": "dos",
+      "pose": "pas-a",
+      "rectangle_source": [
+        0,
+        1086,
+        362,
+        1448
+      ],
+      "boite_alpha_locale_seuil_8": [
+        106,
+        8,
+        290,
+        345
+      ],
+      "boite_alpha_locale_non_nulle": [
+        0,
+        0,
+        361,
+        347
+      ],
+      "ancrage": {
+        "x": 197.5,
+        "y": 344,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "f52184c3c23d982f785aa0dfabad2c56c6fcad6d2e8ba594fecf1c021aedff99"
+    },
+    {
+      "fichier": "dos-repos.png",
+      "direction": "dos",
+      "pose": "repos",
+      "rectangle_source": [
+        362,
+        1086,
+        724,
+        1448
+      ],
+      "boite_alpha_locale_seuil_8": [
+        90,
+        7,
+        274,
+        344
+      ],
+      "boite_alpha_locale_non_nulle": [
+        0,
+        0,
+        361,
+        348
+      ],
+      "ancrage": {
+        "x": 181.5,
+        "y": 343,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "3bc961b9602f3b6c1b738c8c05fe5d98844b7ce79148f27ee7d8068f0737fca1"
+    },
+    {
+      "fichier": "dos-pas-b.png",
+      "direction": "dos",
+      "pose": "pas-b",
+      "rectangle_source": [
+        724,
+        1086,
+        1086,
+        1448
+      ],
+      "boite_alpha_locale_seuil_8": [
+        71,
+        7,
+        260,
+        345
+      ],
+      "boite_alpha_locale_non_nulle": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "ancrage": {
+        "x": 165.0,
+        "y": 344,
+        "methode": "centre de la boîte alpha ≥ 8, dernière ligne opaque"
+      },
+      "sha256": "ed49d896e5f79ba734ad3eb2a24f5675bf06ef2e8422ebf0bfa3d8a3a19ff74a"
+    }
+  ]
+}

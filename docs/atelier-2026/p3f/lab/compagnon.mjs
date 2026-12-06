@@ -10,13 +10,9 @@ const interventions={
 
 export function configureCompanion(panel){
   const [title,body]=panel.querySelectorAll('[data-intervention]');
-  const picture=panel.querySelector('img');
-  const variants=new Set(['reflechir','verifier','questionner','experimenter','expliquer']);
   return state=>{
     const [label,prompt]=interventions[state];
     panel.dataset.attitude=state;
-    const source=variants.has(state)?'microalbert-'+state+'.svg':'microalbert.svg';
-    if(picture.getAttribute('src')!==source)picture.src=source;
     title.textContent='MicroAlbert · '+label;
     body.textContent=prompt;
   };

@@ -45,7 +45,7 @@
       </section>
 
       <aside class="companion" id="compagnon" aria-label="MicroAlbert">
-        <div class="companion-portrait"><img src="microalbert.svg" alt="" width="128" height="128"></div>
+        <div class="companion-portrait"><img src="microalbert/face-repos.png" alt="" width="128" height="128"></div>
         <div class="companion-copy"><strong data-intervention>MicroAlbert</strong><p data-intervention></p></div>
       </aside>
     </div>
@@ -65,12 +65,16 @@
         </div>
         <p id="status" role="status"></p>
         <pre id="error" role="alert" hidden></pre>
+        <div class="oral-invite note-microalbert"><img src="microalbert/face-repos.png" alt="" width="44" height="44"><p><strong>MicroAlbert</strong> · Avant de modifier le code, choisis un cas qui pourrait contredire ta prévision.</p></div>
+
       </section>
       <section id="scientifique" tabindex="-1" class="card result" aria-labelledby="titre-resultat">
         <div class="card-head"><h2 id="titre-resultat">Laboratoire scientifique</h2><span class="file" id="engine"></span></div>
         <p id="original-hypothesis" hidden></p><label id="revise" hidden>Révision ou auto-explication <textarea id="explanation" rows="2"></textarea></label><label id="cases-label" hidden>Cas de test <select id="cases"></select></label><div id="feedback" aria-live="polite"></div>
         <section id="timeline" class="timeline" aria-label="États enregistrés" hidden></section><div id="visual"><p>Les résultats de l’exécution apparaîtront ici.</p></div>
         <pre id="console" hidden></pre>
+        <div class="oral-invite note-microalbert"><img src="microalbert/face-repos.png" alt="" width="44" height="44"><p><strong>MicroAlbert</strong> · Compare ce que tu avais prévu avec le cas affiché. Quel fait te permet de trancher ?</p></div>
+
       </section>
       </div>
     </div>
@@ -80,7 +84,7 @@
         <label>Question <select id="paco-question"></select></label>
         <h2 id="paco-prompt"></h2>
         <p id="paco-scope"></p>
-        <div class="oral-invite"><img src="microalbert-expliquer.svg" alt="" width="60" height="60"><p><strong>MicroAlbert</strong> · Formule ta réponse à voix haute ou dans le mode de communication de ton choix. Aucun enregistrement.</p></div>
+        <div class="oral-invite"><img src="microalbert/face-repos.png" alt="" width="60" height="60"><p><strong>MicroAlbert</strong> · Formule ta réponse à voix haute ou dans le mode de communication de ton choix. Aucun enregistrement.</p></div>
       </div>
       <details class="study-panel"><summary>Préparer sa réponse</summary>
         <label>Vos notes (facultatif) <textarea id="preparation" maxlength="4000" rows="3"></textarea></label>
@@ -98,7 +102,7 @@
     </details>
     <section id="carnet" tabindex="-1" class="card paco" aria-labelledby="titre-carnet">
       <h2 id="titre-carnet">Carnet scientifique</h2>
-      <p id="conservation" class="conservation">Carnet en mémoire. Exportez-le pour le conserver.</p>
+      <div class="oral-invite note-microalbert"><img src="microalbert/face-repos.png" alt="" width="44" height="44"><p><strong>MicroAlbert</strong> · Garde une observation qui t’a fait changer d’hypothèse, puis exporte ton carnet.</p></div><p id="conservation" class="conservation">Carnet en mémoire. Exportez-le pour le conserver.</p>
       <ul id="paco-summary"></ul>
       <div class="actions">
         <button type="button" class="outline" id="paco-export">Exporter le carnet</button>

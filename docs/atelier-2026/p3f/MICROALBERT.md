@@ -1,9 +1,22 @@
-# Qualification de MicroAlbert
+# MicroAlbert · référentiel P3-F-R
 
-Dans l’addendum P3-F, le propriétaire a autorisé expressément la réutilisation, l’adaptation graphique et la diffusion de MicroAlbert dans Atelier NSI 2026. L’autorisation s’applique à ce projet. [Source candidate](https://github.com/darksathili-jpg/MicroAlbert-Studio/blob/main/assets/avatar/microalbert.svg)
+Le propriétaire a autorisé l’utilisation et l’adaptation des deux planches dans Atelier NSI 2026. La planche transparente transmise est la source du personnage. La seconde fournit la référence de style. Le SVG de MicroAlbert-Studio a été retiré du code actif, avec ses variantes et son générateur. L’historique audité conserve la livraison antérieure.
 
-Le blob distant et le fichier de base livré ont la même empreinte Git, `abc2119800a55ad7e5bc6d21dc2b2819e1c2c516`. Le SVG de base est distribué à l’octet près. Le [générateur d’attitudes](lab/decliner_compagnon.py) part de cette empreinte et ajuste cinq expressions par déplacement des pupilles et sourcils et ouverture de la bouche. Il conserve les contours, la chevelure, la moustache, le costume, les couleurs du portrait et la transparence. Le ton de bande dessinée provient surtout des cadrages et filets safran, du contraste des encres et de l’orientation du regard. Les expressions sont fixes.
+| Nom transmis | Format détecté et taille | SHA-256 |
+|---|---|---|
+| microalbert-sprites-original.png | PNG RGBA, 1086 × 1448 | `3df202bf440b66933c6ff6319131534edf29304aa2de96e1bc73fce7da8c736a` |
+| microalbert-comics-reference.png | WebP RGB, 1152 × 1536 | `5617596a68658c0c098a685d9395fa9e525bc0c0c9e7ea65dfaa3902736600fc` |
 
-Le composant intervient à la préparation de la mission, à la prédiction, au retour conforme ou au contre-exemple, au transfert et aux aides demandées. Le Studio oral fournit la consigne de préparation avec un portrait local. L’illustration est décorative pour les technologies d’assistance car le texte transmet l’intervention. [Composant](lab/compagnon.mjs) · [Recette](recette/interface.json)
+Les octets des deux fichiers correspondent au manifeste fourni. L’extension de la copie privée `8493.webp` reflète le format réel. Les deux planches sont conservées à l’octet près hors Git. La branche de revue contient les vignettes autorisées et le manifeste, sans publier les planches intégrales.
 
-**G337** porte sur l’autorisation, la provenance et l’intégration vérifiée. **R13 reste PARTIEL** en attente de validation artistique indépendante de la fidélité et de la qualité des déclinaisons en contexte réel. Aucun bénéfice pédagogique n’est déduit de l’intégration du personnage.
+## Découpe et contrôle
+
+La grille est composée de cellules de 362 px, rangées dans l’ordre face, gauche, droite et dos. Les colonnes correspondent aux deux pas et à la pose de repos au centre. Les vignettes conservent le rectangle complet, transparence résiduelle comprise. Le manifeste relève les boîtes alpha brutes et au seuil de 8 sur 255. Ce seuil est utilisé pour mesurer les silhouettes et signaler une coupe, sans filtrer les images exportées. Des pixels très transparents atteignent des bords de certaines cellules. La chevelure et les chaussures visibles restent à l’intérieur des rectangles.
+
+L’ancrage mesuré correspond au centre horizontal de la boîte de silhouette et à sa dernière ligne. Dans une même orientation, les appuis verticaux varient d’au plus un pixel au seuil retenu. Les décalages horizontaux d’origine sont conservés. Une animation future devra utiliser les ancres et faire l’objet d’une recette distincte. La pose frontale de repos est statique dans les cinq espaces et les interventions changent de texte selon le contexte. [Manifeste](lab/microalbert/manifeste.json) · [Comparaison agrandie](recette/p3fr/comparaison.png)
+
+## Direction artistique
+
+La planche Comics associe dessin encré, papier clair et éclats safran et bleu. La refonte reprend les filets francs et la trame périphérique, avec le turquoise de la palette scientifique. Les trames restent sur les bords des bandeaux et dans les cadres du compagnon. Les illustrations scientifiques existantes décrivent les données réelles : bande de valeurs, graphe d’identités et arcs de relations. Le code et les résultats gardent leurs aplats. La lecture en projection conserve un fond clair. [Jetons et composition](lab/planches.css)
+
+La vérification Chromium compare le rectangle source au sprite dans les douze cas et mesure l’absence de recouvrement par les portraits. L’inspection visuelle des captures a vérifié la pose, les proportions et la séparation des illustrations et des commandes. Le dossier permet la revue artistique indépendante de ChatGPT et du propriétaire. **R13 reste PARTIEL en attendant cette revue.**

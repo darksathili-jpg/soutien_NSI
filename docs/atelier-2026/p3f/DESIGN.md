@@ -13,3 +13,7 @@
 Le [prototype](lab/index.html) est la maquette exécutable. Les [captures avant/après](recette) montrent des fenêtres Chromium complètes. Les mesures de disponibilité du studio portent sur le même moteur et le même cas SQL. Les panneaux partagent le contexte d’essai, et l’observation expire après changement d’entrée ou de code.
 
 Les conventions transversales sont centralisées dans [planches.css](lab/planches.css). Licences des trois polices dans [le dépôt](../../../site/assets/licences). Le graphe réutilisable reçoit des nœuds, des liens et une fonction de libellé. Le harnais d’identité et les oracles restent indépendants de cette représentation.
+
+## Révision P3-F-R
+
+La trame safran vient des marges de la planche Comics et reste cantonnée au portrait. Les filets d’encre et les bleus scientifiques structurent les titres et les encadrés. La pose frontale de repos issue de la planche officielle accompagne désormais les cinq espaces. Les textes évoquent une action propre à l’espace, et les interventions dynamiques du centre suivent l’état pédagogique. Les panneaux ajustables et les rendus scientifiques conservent leur structure. [Dossier artistique](MICROALBERT.md)

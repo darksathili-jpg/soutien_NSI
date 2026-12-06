@@ -37,11 +37,6 @@ h2 { font-size:1.28rem; line-height:1.14; }
 .companion { display:grid; grid-template-columns:clamp(4rem,9vw,8rem) 1fr; align-items:center; align-self:center; min-width:0; margin:.55rem 0; border-block:1px solid var(--line); }
 .companion-portrait { display:grid; place-items:center; min-width:0; align-self:stretch; min-block-size:6rem; overflow:hidden; background:var(--comic); }
 .companion-portrait img { display:block; object-fit:contain; inline-size:100%; block-size:auto; }
-[data-attitude=reflechir] .companion-portrait img { transform:scale(1.15) rotate(-4deg); transform-origin:50% 35%; }
-[data-attitude=verifier] .companion-portrait img { transform:translateY(.2rem) rotate(4deg); }
-[data-attitude=questionner] .companion-portrait img { transform:scale(1.16) translateX(.2rem); transform-origin:50% 34%; }
-[data-attitude=experimenter] .companion-portrait img { transform:rotate(-6deg); }
-[data-attitude=expliquer] .companion-portrait img { transform:scale(1.1); }
 .companion-copy { padding:var(--space-3); border-left:3px solid var(--ink); }
 .companion-copy p { margin:.4rem 0 0; }
 .workbench { margin-top:var(--space-2); }
@@ -95,3 +90,17 @@ h2 { font-size:1.28rem; line-height:1.14; }
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior:auto !important; animation:none !important; transition:none !important; }
 }
+
+/* Motifs périphériques de la planche Comics ; zones de lecture sur aplats. */
+.masthead { border-block-start:.3rem solid var(--comic); }
+.intro {
+  border-inline-start:.35rem solid var(--accent);
+  padding-inline:var(--space-3);
+  background:radial-gradient(circle,var(--line) 1px,transparent 1.4px) top right / .55rem .55rem repeat-y;
+}
+.companion-portrait {
+  background:radial-gradient(circle,#51381144 1px,transparent 1.5px) 0 0 / .5rem .5rem,var(--comic);
+}
+.note-microalbert { margin-block:.45rem; padding:.2rem .5rem; }
+.note-microalbert img { width:2.55rem; height:2.55rem; flex:none; }
+.note-microalbert p { margin:.25rem 0; }

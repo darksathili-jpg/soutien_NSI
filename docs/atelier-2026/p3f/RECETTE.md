@@ -1,5 +1,7 @@
 # Recette P3-F · G321 à G345
 
+
+> La qualification artistique initiale est révisée dans le [dossier P3-F-R](REVUE-P3FR.md).
 Les preuves d’interface proviennent de Chromium 156.0.8078.79 et de Pyodide 0.27.7. Les contrôles de référence utilisent SQLite 3.39.0 dans Chromium et 3.53.1 dans CPython. [Protocole reproductible](LISEZ-MOI.md)
 
 | Barrière | Statut | Preuve |

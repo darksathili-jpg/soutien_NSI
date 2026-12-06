@@ -52,6 +52,7 @@ const {chromium}=require('playwright');
   await relation.click();
   assert.equal(await $('#visual .ref-edge').count(),5);
   await relation.click();
+  await screenshot('sql');
   await gotoSpace('Studio Python');
   audit.rect1280=await $('#editor-shell').boundingBox();
   assert(audit.rect1280.height>233.9);
@@ -149,6 +150,7 @@ const {chromium}=require('playwright');
   assert.match(await $('#paco-scope').textContent(),/transfert/);
   audit.etapes.push('PRIMM jusqu’au transfert et variante RLE avancée exécutée');
   await gotoSpace('Carnet scientifique');
+  await screenshot('carnet');
   const pending=page.waitForEvent('download');
   await $('#paco-export').click();
   const exported=await fs.readFile(await (await pending).path());
@@ -177,15 +179,20 @@ const {chromium}=require('playwright');
   await reopened.close();
   audit.etapes.push('RLE 259 pixels et fenêtre terminale, export compact, réouverture et instantané historique, import invalide');
 
-  const attitudes=await page.evaluate(async()=>{
-    const names=['microalbert',...['reflechir','verifier','questionner','experimenter','expliquer'].map(s=>'microalbert-'+s)];
+  const sprites=await page.evaluate(async()=>{
+    const names=['face','gauche','droite','dos'].flatMap(d=>['pas-a','repos','pas-b'].map(p=>d+'-'+p));
     return Promise.all(names.map(async name=>{
-      const image=new Image();image.src=new URL(name+'.svg',location.href);
-      await image.decode();return {name,width:image.naturalWidth};
+      const image=new Image();image.src=new URL('microalbert/'+name+'.png',location.href);
+      await image.decode();return {name,width:image.naturalWidth,height:image.naturalHeight};
     }));
   });
-  assert(attitudes.every(image=>image.width===2048));
-  audit.attitudes=attitudes;
+  assert(sprites.every(image=>image.width===362&&image.height===362));
+  audit.sprites=sprites;
+  for(const id of ['pilotage','studio','scientifique','paco','carnet']){
+    const image=page.locator('#'+id+' img[src="microalbert/face-repos.png"]');
+    assert(await image.evaluate(img=>img.complete&&img.naturalWidth===362));
+    assert.equal(await image.getAttribute('alt'),'');
+  }
   await page.addScriptTag({url:axeUrl});
   for(const [width,height] of [[390,844],[1280,720],[1366,768],[1440,1000],[1920,1080]]){
    await page.setViewportSize({width,height});
@@ -200,7 +207,7 @@ const {chromium}=require('playwright');
        horizontal:document.documentElement.scrollWidth>innerWidth,overlap};
     });
     audit.axe.push({width,height,theme,...results});
-    assert(await $('#compagnon img').evaluate(img=>img.complete&&img.naturalWidth===2048));
+    assert(await $('#compagnon img').evaluate(img=>img.complete&&img.naturalWidth===362));
     await $('#studio').evaluate(node=>node.scrollIntoView({block:'start'}));
     await screenshot(width+'-'+theme);
     assert.deepEqual(results.violations,[]);

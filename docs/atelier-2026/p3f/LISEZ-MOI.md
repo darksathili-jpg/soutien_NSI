@@ -38,3 +38,11 @@ node "$d/corpus.mjs" --jobs | python3 "$d/cpython.py" > preuves/cpython-brut.jso
 node "$d/corpus.mjs" preuves/cpython-brut.json > preuves/cpython.json
 node "$d/navigateur.cjs" "$url/p3f/lab/" preuves
 ```
+
+## Révision P3-F-R
+
+[Barrières RF01 à RF15](REVUE-P3FR.md) · [Dossier artistique MicroAlbert](MICROALBERT.md) · [Captures et preuves P3-F-R](recette/p3fr). Les deux planches officielles sont disponibles auprès du propriétaire. Pour rejouer la comparaison, placer la planche RGBA originale sous `sprites/originaux/8494.png`, dans le dossier du laboratoire. Le serveur local distribue les douze sprites versionnés pendant une séance, sans charger les planches intégrales.
+
+```sh
+node "$d/fidelite.cjs" "$url/p3f/lab/" preuves
+```

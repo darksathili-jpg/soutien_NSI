@@ -1,0 +1,29 @@
+{
+  "themes": [
+    {
+      "theme": "clair",
+      "portraits": 5,
+      "exact": true,
+      "masque": false,
+      "immobile": true,
+      "reduction": true
+    },
+    {
+      "theme": "sombre",
+      "portraits": 5,
+      "exact": true,
+      "masque": false,
+      "immobile": true,
+      "reduction": true
+    },
+    {
+      "theme": "projecteur",
+      "portraits": 5,
+      "exact": true,
+      "masque": false,
+      "immobile": true,
+      "reduction": true
+    }
+  ],
+  "sprites": 12
+}
