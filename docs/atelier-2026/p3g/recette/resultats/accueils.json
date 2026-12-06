@@ -1,0 +1,20 @@
+[
+  {
+    "mission": "rle",
+    "theme": "clair",
+    "title": "Le mystère des pixels disparus",
+    "asset": "microalbert/face-repos.png"
+  },
+  {
+    "mission": "references",
+    "theme": "sombre",
+    "title": "L’architecture des objets fantômes",
+    "asset": "microalbert/face-repos.png"
+  },
+  {
+    "mission": "sql",
+    "theme": "projecteur",
+    "title": "L’enquête dans les archives scientifiques",
+    "asset": "microalbert/face-repos.png"
+  }
+]

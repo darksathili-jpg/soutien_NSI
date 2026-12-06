@@ -484,6 +484,7 @@ async function select(preserve=true) {
   if(preserve)saveDraft();
   invalidate('');
   const ticket = ++revision;
+  $('retry-mission').hidden=true;
   lab = $('lab').value;
   loading = true;
   $('run').disabled = true;
@@ -531,10 +532,14 @@ async function select(preserve=true) {
     $('run').disabled = false;
     if(preserve)changed();
   } catch (error) {
-    if (ticket === revision) showError(error.message);
+    if (ticket === revision) {
+      showError('La mission n’a pas pu être ouverte. Vérifiez le serveur local puis réessayez.');
+      $('retry-mission').hidden=false;
+    }
   }
 }
 
+$('retry-mission').addEventListener('click',()=>void select(false));
 $('run').addEventListener('click',run);
 $('stop').addEventListener('click', () => {
   const interrupted=ticketView;

@@ -29,6 +29,8 @@ node "$d/interface.cjs" "$url" preuves
 node "$d/zoom.cjs" "$url" preuves
 node "$d/contrastes.cjs" "$url" preuves
 node "$d/volume.cjs" "$url" preuves
+node "$d/connexion.cjs" "$url" preuves
+node "$d/accueils.cjs" "$url" preuves
 node "$d/contrats.mjs" --jobs | python3 "$d/cpython.py" > preuves/cpython-brut.json
 node "$d/contrats.mjs" preuves/cpython-brut.json > preuves/cpython.json
 node "$d/navigateur.cjs" "$url" preuves

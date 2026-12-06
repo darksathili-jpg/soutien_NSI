@@ -10,3 +10,5 @@
 | Simulation et Windows | Le mode simulation avec séparation physique des corrections relève de P5. G161 reste BLOCKED. |
 
 La recette institutionnelle emploie trois situations synthétiques. Le dossier soumet leur intégration à la revue. Il ne contient pas de conclusion sur les bénéfices pédagogiques.
+
+**Décision à ce point de revue · NO GO pour P3-H.** Le paquet, les parcours et la persistance peuvent être examinés. Les premiers essais d’endurance ont échoué avant les seuils de durée et de cycles. Les relances doivent être jugées sur leurs journaux complets, en conservant les échecs initiaux. G367 n’est pas validé et G368 demeure PARTIEL.
