@@ -1,0 +1,244 @@
+{
+  "chromium": "156.0.8078.79",
+  "viewportInitial": [
+    1280,
+    720
+  ],
+  "etapes": [
+    "SQL conforme, identifiant du cas, oral sans écrit, relance au clavier, règle de mode, largeur réglable",
+    "Graphe des identités égales en valeur, continuité du cas, arrêt et reprise sur erreur",
+    "PRIMM jusqu’au transfert et variante RLE avancée exécutée",
+    "RLE 259 pixels et fenêtre terminale, export compact, réouverture et instantané historique, import invalide",
+    "Quinze combinaisons de format/thème et zoom CSS 200 %"
+  ],
+  "runs": [
+    {
+      "lab": "sql",
+      "expected": "conforme",
+      "ms": 2376,
+      "workers": 0
+    },
+    {
+      "lab": "sql",
+      "expected": "invariant",
+      "ms": 2508,
+      "workers": 0
+    },
+    {
+      "lab": "references",
+      "expected": "conforme",
+      "ms": 2092,
+      "workers": 0
+    },
+    {
+      "lab": "references",
+      "expected": "syntaxe",
+      "ms": 1863,
+      "workers": 1
+    },
+    {
+      "lab": "rle",
+      "expected": "incorrect",
+      "ms": 2005,
+      "workers": 0
+    },
+    {
+      "lab": "rle",
+      "expected": "conforme",
+      "ms": 2320,
+      "workers": 0
+    },
+    {
+      "lab": "rle",
+      "expected": "conforme",
+      "ms": 2171,
+      "workers": 0
+    },
+    {
+      "lab": "rle",
+      "expected": "conforme",
+      "ms": 2221,
+      "workers": 0
+    }
+  ],
+  "erreurs": [],
+  "externes": [],
+  "axe": [
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "clair",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "sombre",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "projecteur",
+      "violations": [],
+      "incomplete": [],
+      "horizontal": false,
+      "overlap": false
+    }
+  ],
+  "heapInitial": 3122656,
+  "rect1280": {
+    "x": 29,
+    "y": 48.53125,
+    "width": 660.390625,
+    "height": 338
+  },
+  "changementsDeCas": {
+    "cycles": 60,
+    "ms": 80,
+    "graphesActifs": 1
+  },
+  "attitudes": [
+    {
+      "name": "microalbert",
+      "width": 2048
+    },
+    {
+      "name": "microalbert-reflechir",
+      "width": 2048
+    },
+    {
+      "name": "microalbert-verifier",
+      "width": 2048
+    },
+    {
+      "name": "microalbert-questionner",
+      "width": 2048
+    },
+    {
+      "name": "microalbert-experimenter",
+      "width": 2048
+    },
+    {
+      "name": "microalbert-expliquer",
+      "width": 2048
+    }
+  ],
+  "zoom": "Zoom CSS 200 % et reflow vérifiés",
+  "heapFinalApresGC": 8860876,
+  "workersRestants": 0
+}

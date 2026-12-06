@@ -1,0 +1,17 @@
+{
+  "bytes": {
+    "compact": 2097052,
+    "indente": 2099353,
+    "entrees": 21,
+    "limite": 2097152
+  },
+  "question": "Sur le cas affiché, comment localiser un écart de lignes sans supposer sa cause ?",
+  "diagnostic": "conforme",
+  "executionMs": 2761,
+  "rect": {
+    "x": 300.1875,
+    "y": -571.421875,
+    "width": 456.0625,
+    "height": 233.90625
+  }
+}

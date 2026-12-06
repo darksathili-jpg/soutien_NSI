@@ -1,0 +1,1042 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "rle-compteur",
+      "laboratoire": "rle",
+      "competence": "C",
+      "objectif": "compteur",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quel est le plus grand compteur sur trois bits ?",
+      "relances": [
+        "Écris le plus grand mot binaire de longueur trois.",
+        "Compare les poids des trois positions."
+      ],
+      "elements": [
+        "111₂ vaut 7, soit 2³−1."
+      ],
+      "appreciation": [
+        "Justifie la borne et le rôle de zéro."
+      ],
+      "transfert": "Et sur quatre bits ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "rle-fraction",
+      "laboratoire": "rle",
+      "competence": "P",
+      "objectif": "fraction",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Comment stocker neuf pixels de valeur 2 avec une capacité de sept ?",
+      "relances": [
+        "Combien en reste-t-il après un premier couple plein ?",
+        "Vérifie par décodage."
+      ],
+      "elements": [
+        "(7,2) puis (2,2) convient, ainsi que tout partage positif de somme 9 respectant la borne."
+      ],
+      "appreciation": [
+        "La restitution et les bornes sont justifiées."
+      ],
+      "transfert": "Traite une suite de quatorze.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "rle-frontiere",
+      "laboratoire": "rle",
+      "competence": "A",
+      "objectif": "frontiere",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quels essais départagent un encodeur qui fractionne et un encodeur qui écrête ?",
+      "relances": [
+        "Choisis une seule valeur de pixel.",
+        "Teste juste à la frontière puis au-delà."
+      ],
+      "elements": [
+        "Pour une capacité de 7, les suites de 7 et de 8 isolent le problème."
+      ],
+      "appreciation": [
+        "Explique pourquoi un cas sous la borne est peu discriminant."
+      ],
+      "transfert": "Choisis deux entrées pour une capacité de 15.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "rle-decode",
+      "laboratoire": "rle",
+      "competence": "C",
+      "objectif": "décodage",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Que restitue [(2,3),(1,0),(2,3)] ?",
+      "relances": [
+        "Lis chaque couple dans son ordre.",
+        "Compare les deux blocs de valeur 3."
+      ],
+      "elements": [
+        "La suite est 3, 3, 0, 3, 3. On conserve l’ordre et la séparation des blocs."
+      ],
+      "appreciation": [
+        "Décris l’expansion couple par couple."
+      ],
+      "transfert": "Que restitue une liste vide ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "rle-vide",
+      "laboratoire": "rle",
+      "competence": "P",
+      "objectif": "vide",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Que doit produire ton encodeur sur la bande vide ?",
+      "relances": [
+        "Repère la première lecture éventuelle d’un pixel.",
+        "Propose une branche ou une boucle qui traite ce cas."
+      ],
+      "elements": [
+        "Aucun couple et une restitution vide. L’accès au premier élément doit être évité sur une liste vide."
+      ],
+      "appreciation": [
+        "Identifie la précondition de l’accès par indice."
+      ],
+      "transfert": "Vérifie aussi une bande d’un pixel.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "rle-invariant",
+      "laboratoire": "rle",
+      "competence": "O",
+      "objectif": "invariant",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Explique à voix haute ce que représentent les couples stockés et la suite en cours au milieu d’une boucle.",
+      "relances": [
+        "Distingue ce qui est déjà émis de ce qui reste en mémoire.",
+        "Relie cet état au préfixe parcouru."
+      ],
+      "elements": [
+        "Pour un encodeur à compteur courant, les couples émis et la suite en cours représentent le préfixe traité."
+      ],
+      "appreciation": [
+        "Relie une variable ou un état réel au préfixe."
+      ],
+      "transfert": "Comment terminer après le dernier pixel ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "rle-taille",
+      "laboratoire": "rle",
+      "competence": "C",
+      "objectif": "taille",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Deux fois moins de couples signifie-t-il deux fois moins d’octets ?",
+      "relances": [
+        "Précise la représentation du couple.",
+        "Compare une liste Python et un flux écrit sur disque."
+      ],
+      "elements": [
+        "Le nombre de couples ne suffit pas. Il faut connaître le format, la largeur des champs et les métadonnées."
+      ],
+      "appreciation": [
+        "Distingue coût logique et taille physique."
+      ],
+      "transfert": "Imagine un format à champs de largeur fixe.",
+      "niveau": "approfondissement"
+    },
+    {
+      "id": "rle-alternance",
+      "laboratoire": "rle",
+      "competence": "P",
+      "objectif": "alternance",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quelle bande teste que deux blocs non adjacents ne sont pas fusionnés ?",
+      "relances": [
+        "Place une autre valeur entre deux valeurs égales.",
+        "Décodage et fréquence donnent-ils le même type d’information ?"
+      ],
+      "elements": [
+        "[1,2,1] distingue l’ordre et les fréquences. Une fusion globale ne restaure pas cette bande."
+      ],
+      "appreciation": [
+        "Prédit des couples ou une restitution explicite."
+      ],
+      "transfert": "Ajoute une suite à la frontière de capacité.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "rle-comparaison",
+      "laboratoire": "rle",
+      "competence": "O",
+      "objectif": "comparaison",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Compare un couple par pixel et un encodeur par suites bornées.",
+      "relances": [
+        "Trouve une entrée où ils produisent autant de couples.",
+        "Trouve une entrée où ils diffèrent."
+      ],
+      "elements": [
+        "Les deux peuvent être corrects. Les bandes homogènes favorisent le regroupement, les bandes alternées donnent peu de gain."
+      ],
+      "appreciation": [
+        "Distingue conformité et compacité."
+      ],
+      "transfert": "Comment comparer sur plusieurs bandes ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "rle-preuve",
+      "laboratoire": "rle",
+      "competence": "A",
+      "objectif": "preuve",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Comment vérifier le résultat si le programme annonce seulement identique ?",
+      "relances": [
+        "Quelles données le verdict devrait-il utiliser ?",
+        "Distingue sortie annoncée et stockage réel."
+      ],
+      "elements": [
+        "Décode indépendamment les couples effectivement stockés puis compare à l’entrée et à la sortie."
+      ],
+      "appreciation": [
+        "Explique l’indépendance du contrôle."
+      ],
+      "transfert": "Imagine un programme qui affirme toujours True.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "rle-transfert",
+      "laboratoire": "rle",
+      "competence": "P",
+      "objectif": "transfert",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Adapte un compteur à une capacité de deux bits pour une suite de dix occurrences.",
+      "relances": [
+        "Calcule d’abord la capacité.",
+        "Écris une décomposition et un test."
+      ],
+      "elements": [
+        "La capacité vaut 3. Les longueurs 3,3,3,1 forment une décomposition valide parmi d’autres."
+      ],
+      "appreciation": [
+        "Vérifie chaque compteur et la somme."
+      ],
+      "transfert": "Applique le raisonnement à une suite de onze.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "rle-observation",
+      "laboratoire": "rle",
+      "competence": "O",
+      "objectif": "observation",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Sur le cas affiché, quel contrôle quantitatif ferais-tu pour départager écrêtage et fractionnement ?",
+      "relances": [
+        "Relève la longueur d’une suite ou de la restitution.",
+        "Compare aux couples réellement produits."
+      ],
+      "elements": [
+        "La somme des compteurs donne la longueur décodée si les couples sont valides. Une comparaison terme à terme vérifie aussi l’ordre et les valeurs."
+      ],
+      "appreciation": [
+        "Appuie l’explication sur un fait du cas en précisant sa portée."
+      ],
+      "transfert": "Invente une restitution de bonne longueur mais erronée.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-identite",
+      "laboratoire": "references",
+      "competence": "C",
+      "objectif": "identité",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Deux sommets ayant x = 4 sont-ils la même instance ?",
+      "relances": [
+        "Imagine deux constructions séparées.",
+        "Quel test Python répond à la question d’identité ?"
+      ],
+      "elements": [
+        "La valeur commune de x ne dit rien de l’identité. Le test is compare les instances."
+      ],
+      "appreciation": [
+        "Distingue un attribut et l’objet qui le porte."
+      ],
+      "transfert": "Et si b = a ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-mutation",
+      "laboratoire": "references",
+      "competence": "P",
+      "objectif": "mutation",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Que voient les assemblages si le sommet partagé subit x += 4 ?",
+      "relances": [
+        "Suis les liens avant et après.",
+        "Qu’est-ce qui a changé dans l’instance ?"
+      ],
+      "elements": [
+        "Les assemblages reliés voient la nouvelle valeur de x sur la même instance."
+      ],
+      "appreciation": [
+        "Décris la valeur et l’identité avant et après."
+      ],
+      "transfert": "Que voit un assemblage relié à un autre sommet de même valeur ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-remplacement",
+      "laboratoire": "references",
+      "competence": "C",
+      "objectif": "remplacement",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Que deviennent les liens des assemblages quand le registre reçoit une nouvelle tuile ?",
+      "relances": [
+        "Compte les emplacements auxquels on affecte une valeur.",
+        "Suis un assemblage qui n’a reçu aucune affectation."
+      ],
+      "elements": [
+        "L’emplacement du registre référence la nouvelle instance. Les assemblages inchangés continuent de référencer l’ancienne."
+      ],
+      "appreciation": [
+        "Localise la réaffectation."
+      ],
+      "transfert": "Que se passe-t-il si on réattache un seul assemblage ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-graphe",
+      "laboratoire": "references",
+      "competence": "O",
+      "objectif": "graphe",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Explique la différence entre le nom origine, un emplacement et l’instance dans le graphe.",
+      "relances": [
+        "Repère les flèches qui partent vers le même nœud.",
+        "Le numéro symbolique est-il une adresse ?"
+      ],
+      "elements": [
+        "Un nom et un emplacement peuvent référencer la même instance. Le numéro identifie un nœud pour cet essai."
+      ],
+      "appreciation": [
+        "Utilise un lien précis du graphe."
+      ],
+      "transfert": "Dessine le cas d’un second nom donné à la même liste.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-experience",
+      "laboratoire": "references",
+      "competence": "A",
+      "objectif": "expérience",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quel test sépare un remplacement involontaire d’une mutation attendue ?",
+      "relances": [
+        "Observe une valeur et une identité.",
+        "Conserve une référence vers l’instance initiale."
+      ],
+      "elements": [
+        "Capture l’instance avant et compare ensuite avec is, puis lis l’attribut pour caractériser la modification."
+      ],
+      "appreciation": [
+        "Propose une expérience qui sépare les deux comportements."
+      ],
+      "transfert": "Quel échec ne permettrait pas d’identifier la cause ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-tranche",
+      "laboratoire": "references",
+      "competence": "P",
+      "objectif": "tranche",
+      "contrats": [
+        "initial"
+      ],
+      "activite": "Comment vérifier qu’une affectation par tranche unitaire conserve la longueur du registre ?",
+      "relances": [
+        "Compare la taille de la tranche et celle de la séquence insérée.",
+        "Observe aussi les voisins de la tuile 0."
+      ],
+      "elements": [
+        "Une tranche d’un élément remplacée par un seul conserve la longueur et les autres positions."
+      ],
+      "appreciation": [
+        "Vérifie longueur et identités des voisins."
+      ],
+      "transfert": "Que se passe-t-il avec deux éléments insérés ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-egalite",
+      "laboratoire": "references",
+      "competence": "C",
+      "objectif": "égalité",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Pourquoi éviter de déduire une identité du résultat de == ?",
+      "relances": [
+        "Considère une classe qui compare ses attributs.",
+        "Quel opérateur teste une propriété différente ?"
+      ],
+      "elements": [
+        "Une classe peut définir une égalité de valeur entre instances distinctes. is vérifie l’identité."
+      ],
+      "appreciation": [
+        "Fournis un exemple à valeurs égales."
+      ],
+      "transfert": "Que change une mutation sur une seule instance ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-temoin",
+      "laboratoire": "references",
+      "competence": "A",
+      "objectif": "témoin",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Comment construire un contre-exemple à une implémentation qui repère les tuiles par x ?",
+      "relances": [
+        "Cherche un état où x n’identifie pas un sommet.",
+        "Choisis laquelle des deux instances doit rester liée."
+      ],
+      "elements": [
+        "Deux instances différentes peuvent partager x. Vérifie que le lien cible celle prescrite par le contrat."
+      ],
+      "appreciation": [
+        "Le test discrimine valeurs et références."
+      ],
+      "transfert": "Utilise trois instances, dont deux de même valeur.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-operation",
+      "laboratoire": "references",
+      "competence": "O",
+      "objectif": "operation",
+      "contrats": [
+        "transfert"
+      ],
+      "activite": "Nomme et justifie chaque opération nécessaire pour remplacer puis réattacher la tuile du second assemblage.",
+      "relances": [
+        "Repère les emplacements ciblés.",
+        "Le premier assemblage doit-il recevoir une nouvelle affectation ?"
+      ],
+      "elements": [
+        "Construire la nouvelle instance, remplacer la référence du registre et modifier le lien du second assemblage suffisent si le premier reste intact."
+      ],
+      "appreciation": [
+        "Décrit précisément l’effet de chaque affectation."
+      ],
+      "transfert": "Adapte le raisonnement à un troisième assemblage.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-transfert",
+      "laboratoire": "references",
+      "competence": "P",
+      "objectif": "transfert",
+      "contrats": [
+        "transfert"
+      ],
+      "activite": "Que vérifier après avoir réattaché seulement le deuxième assemblage ?",
+      "relances": [
+        "Compare chaque lien à l’ancienne et à la nouvelle instance.",
+        "Ajoute une mutation de la nouvelle instance pour éprouver l’explication."
+      ],
+      "elements": [
+        "Le deuxième et le registre partagent la nouvelle instance. Le premier conserve l’ancienne."
+      ],
+      "appreciation": [
+        "Justifie les comparaisons d’identité séparément."
+      ],
+      "transfert": "Réattache le premier à son tour et compare.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-copie",
+      "laboratoire": "references",
+      "competence": "C",
+      "objectif": "copie",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Copier une liste d’objets produit-il de nouvelles instances pour chaque objet ?",
+      "relances": [
+        "Distingue le contenant et ses éléments.",
+        "Imagine une copie superficielle puis une mutation d’un attribut."
+      ],
+      "elements": [
+        "Une copie superficielle crée un contenant distinct avec des références vers les mêmes objets."
+      ],
+      "appreciation": [
+        "Décrit les deux niveaux."
+      ],
+      "transfert": "Quel test montre que les conteneurs sont distincts ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "references-observation",
+      "laboratoire": "references",
+      "competence": "O",
+      "objectif": "observation",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Que permettent d’affirmer les liens observés dans ce cas, et que laisse-t-on à vérifier ?",
+      "relances": [
+        "Choisis deux liens vers des instances observées.",
+        "Distingue une égalité de valeurs d´un lien partagé."
+      ],
+      "elements": [
+        "Les liens et identités sont des constats du cas. Ils peuvent être comparés au contrat sans expliquer automatiquement la cause d’un écart."
+      ],
+      "appreciation": [
+        "Cite le cas et délimite la conclusion."
+      ],
+      "transfert": "Change une coordonnée sans changer les liens.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-pk",
+      "laboratoire": "sql",
+      "competence": "C",
+      "objectif": "pk",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Pourquoi chaque emprunt a-t-il son propre code ?",
+      "relances": [
+        "Pense à deux emprunts du même objet le même jour.",
+        "Quelle colonne peut distinguer ces deux événements ?"
+      ],
+      "elements": [
+        "La clé primaire identifie chaque emprunt, même si objet et jour sont identiques."
+      ],
+      "appreciation": [
+        "Cite les lignes qu’une clé mal choisie confondrait."
+      ],
+      "transfert": "Propose une clé pour une nouvelle table des sections.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-fk",
+      "laboratoire": "sql",
+      "competence": "C",
+      "objectif": "fk",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quel lien relie emprunts.objet à objets.code ?",
+      "relances": [
+        "Détermine dans quelle table se trouve la cible.",
+        "Explique ce que signifierait un code objet absent."
+      ],
+      "elements": [
+        "C’est une clé étrangère vers la clé des objets. Elle impose une référence existante lorsque le contrôle est actif."
+      ],
+      "appreciation": [
+        "Distingue direction du lien et rôle de chaque attribut."
+      ],
+      "transfert": "Que faut-il créer avant d’ajouter un emprunt ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-jointure",
+      "laboratoire": "sql",
+      "competence": "P",
+      "objectif": "jointure",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Comment repérer une jointure e.code = o.code qui réussit fortuitement ?",
+      "relances": [
+        "Donne des codes d’emprunt différents des codes objet.",
+        "Compare avec la liaison du schéma."
+      ],
+      "elements": [
+        "La bonne jointure utilise e.objet = o.code. Des jeux où les clés des emprunts ne coïncident pas avec les codes objet révèlent ce défaut."
+      ],
+      "appreciation": [
+        "Distingue la relation réelle d’une coïncidence du jeu."
+      ],
+      "transfert": "Construis une coïncidence trompeuse supplémentaire.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-predicat",
+      "laboratoire": "sql",
+      "competence": "A",
+      "objectif": "predicat",
+      "contrats": [
+        "initial"
+      ],
+      "activite": "Quel cas sépare après le jour 6 de à partir du jour 6 ?",
+      "relances": [
+        "Choisis une seule date charnière.",
+        "Précise l’effet de > et de >=."
+      ],
+      "elements": [
+        "Le jour 6 est exclu par > 6 et inclus par >= 6."
+      ],
+      "appreciation": [
+        "Identifie précisément la différence et un témoin."
+      ],
+      "transfert": "Transpose au contrat jour >= 12.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-projection",
+      "laboratoire": "sql",
+      "competence": "C",
+      "objectif": "projection",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Que devient la multiplicité si on projette seulement le jour de deux emprunts distincts ?",
+      "relances": [
+        "Imagine deux lignes de jour 8.",
+        "Que ferait DISTINCT ?"
+      ],
+      "elements": [
+        "Sans DISTINCT, les deux lignes projetées restent présentes. DISTINCT les fusionne sur les colonnes projetées."
+      ],
+      "appreciation": [
+        "Explique la différence entre retirer des colonnes et des lignes."
+      ],
+      "transfert": "Propose une projection qui distingue les deux emprunts.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-test",
+      "laboratoire": "sql",
+      "competence": "A",
+      "objectif": "test",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Construis un cas qui détecte une projection avec colonnes échangées.",
+      "relances": [
+        "Utilise un code texte et un jour entier.",
+        "Écris le schéma de sortie attendu."
+      ],
+      "elements": [
+        "Compare la position et le type de chaque valeur, par exemple ('E1',8) et (8,'E1')."
+      ],
+      "appreciation": [
+        "Précise l’ordre des colonnes du contrat."
+      ],
+      "transfert": "Ajoute une ligne supplémentaire.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-tri",
+      "laboratoire": "sql",
+      "competence": "O",
+      "objectif": "tri",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Une requête sans ORDER BY sort aujourd’hui les bons résultats. Que peux-tu affirmer ?",
+      "relances": [
+        "Compare exécution et garantie.",
+        "Choisis deux lignes du même jour."
+      ],
+      "elements": [
+        "On constate un ordre pour cette exécution. Le contrat porte sur un tri explicite dont le départage par code doit aussi être établi."
+      ],
+      "appreciation": [
+        "Sépare ordre observé et garanti."
+      ],
+      "transfert": "Donne un jeu qui distingue les deux clés de tri.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-agregation",
+      "laboratoire": "sql",
+      "competence": "P",
+      "objectif": "agrégation",
+      "contrats": [
+        "transfert"
+      ],
+      "activite": "Dans le transfert, comment obtenir un nombre par section pour les jours 12 et suivants ?",
+      "relances": [
+        "Quelle ligne écarte le prédicat ?",
+        "Dans quel ensemble compte-t-on les emprunts ?"
+      ],
+      "elements": [
+        "Relier, filtrer jour >= 12, regrouper par section, compter les lignes retenues et trier les sections."
+      ],
+      "appreciation": [
+        "Explique pourquoi le jour 11 est exclu."
+      ],
+      "transfert": "Ajoute un emprunt de musique le jour 12.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-alternative",
+      "laboratoire": "sql",
+      "competence": "O",
+      "objectif": "alternative",
+      "contrats": [
+        "initial"
+      ],
+      "activite": "Quand un filtre avec IN peut-il remplacer la jointure dans ce laboratoire ?",
+      "relances": [
+        "Regarde quelles colonnes doivent être affichées.",
+        "Le code objet est-il unique dans sa table ?"
+      ],
+      "elements": [
+        "Pour le contrat initial, la table objets identifie chaque code et seul le code d’emprunt et le jour sont projetés. IN sur les codes scientifiques peut conserver les mêmes emprunts."
+      ],
+      "appreciation": [
+        "Explique le rôle de l’unicité et de la projection."
+      ],
+      "transfert": "Qu’est-ce qui changerait si la section devait être affichée ?",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-vide",
+      "laboratoire": "sql",
+      "competence": "C",
+      "objectif": "vide",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Que signifie un résultat vide après filtrage ?",
+      "relances": [
+        "Énumère deux causes possibles.",
+        "Compare à un cas où une ligne doit survivre."
+      ],
+      "elements": [
+        "Un résultat vide peut être conforme ou révéler un défaut. Il faut comparer aux données et au prédicat."
+      ],
+      "appreciation": [
+        "Évite une attribution certaine sur la seule absence de ligne."
+      ],
+      "transfert": "Construis un cas vide légitime et un cas positif.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-transfert",
+      "laboratoire": "sql",
+      "competence": "P",
+      "objectif": "transfert",
+      "contrats": [
+        "transfert"
+      ],
+      "activite": "Deux emprunts de la même section et du même jour doivent-ils compter une fois ou deux ?",
+      "relances": [
+        "Quelle entité compte le contrat ?",
+        "Compare COUNT(*) et COUNT(DISTINCT jour)."
+      ],
+      "elements": [
+        "Le contrat compte deux emprunts. Le nombre de jours distincts serait un autre indicateur."
+      ],
+      "appreciation": [
+        "Justifie la multiplicité à partir des événements."
+      ],
+      "transfert": "Propose une consigne où COUNT(DISTINCT jour) serait adapté.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "sql-observation",
+      "laboratoire": "sql",
+      "competence": "O",
+      "objectif": "observation",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Sur le cas affiché, comment localiser un écart de lignes sans supposer sa cause ?",
+      "relances": [
+        "Compare effectifs puis valeurs et ordre.",
+        "Choisis une requête intermédiaire simple à observer."
+      ],
+      "elements": [
+        "Un écart observé conduit à tester séparément liaison, prédicat, projection, multiplicité et tri selon le contrat."
+      ],
+      "appreciation": [
+        "Appuie une relance sur les résultats affichés."
+      ],
+      "transfert": "Construis une ligne qui sépare deux hypothèses.",
+      "niveau": "atelier"
+    },
+    {
+      "id": "rle-cas-conforme",
+      "laboratoire": "rle",
+      "competence": "O",
+      "objectif": "Cas conforme",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quels contrôles confirment la reconstruction de cette bande ?",
+      "relances": [
+        "Compare le décodage du stockage aux pixels d’entrée.",
+        "Qu’est-ce qu’un autre cas pourrait encore mettre à l’épreuve ?"
+      ],
+      "elements": [
+        "L’identité vérifiée sur cette bande ne garantit pas les autres entrées."
+      ],
+      "appreciation": [
+        "S’appuie sur le cas et délimite la portée du constat."
+      ],
+      "transfert": "Propose un changement de donnée qui mette à l’épreuve ton explication.",
+      "niveau": "atelier",
+      "observation": true
+    },
+    {
+      "id": "rle-ecart-observe",
+      "laboratoire": "rle",
+      "competence": "O",
+      "objectif": "Écart observé",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "À quel endroit la reconstruction de ce cas diffère-t-elle de l’entrée ?",
+      "relances": [
+        "Compare les longueurs puis repère la première valeur différente.",
+        "Qu’est-ce qu’un autre cas pourrait encore mettre à l’épreuve ?"
+      ],
+      "elements": [
+        "La première différence ou une fin prématurée est un constat, à départager par un nouvel essai."
+      ],
+      "appreciation": [
+        "S’appuie sur le cas et délimite la portée du constat."
+      ],
+      "transfert": "Propose un changement de donnée qui mette à l’épreuve ton explication.",
+      "niveau": "atelier",
+      "observation": true
+    },
+    {
+      "id": "rle-invariant-observe",
+      "laboratoire": "rle",
+      "competence": "O",
+      "objectif": "Invariant signalé",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quel invariant le diagnostic signale-t-il sur ce stockage ou sa restitution ?",
+      "relances": [
+        "Relis précisément la propriété attendue et le résultat obtenu.",
+        "Qu’est-ce qu’un autre cas pourrait encore mettre à l’épreuve ?"
+      ],
+      "elements": [
+        "L’invariant signalé peut porter sur le type, les bornes ou la cohérence du décodage. Il faut relever lequel dans le diagnostic."
+      ],
+      "appreciation": [
+        "S’appuie sur le cas et délimite la portée du constat."
+      ],
+      "transfert": "Propose un changement de donnée qui mette à l’épreuve ton explication.",
+      "niveau": "atelier",
+      "observation": true
+    },
+    {
+      "id": "references-cas-conforme",
+      "laboratoire": "references",
+      "competence": "O",
+      "objectif": "Cas conforme",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quels liens observés respectent le contrat sur ce cas ?",
+      "relances": [
+        "Suis une arête et compare l’identité de sa cible avec celle attendue.",
+        "Qu’est-ce qu’un autre cas pourrait encore mettre à l’épreuve ?"
+      ],
+      "elements": [
+        "Deux emplacements pointent vers la même instance uniquement si leurs identifiants symboliques coïncident."
+      ],
+      "appreciation": [
+        "S’appuie sur le cas et délimite la portée du constat."
+      ],
+      "transfert": "Propose un changement de donnée qui mette à l’épreuve ton explication.",
+      "niveau": "atelier",
+      "observation": true
+    },
+    {
+      "id": "references-ecart-observe",
+      "laboratoire": "references",
+      "competence": "O",
+      "objectif": "Écart observé",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quel lien observé diffère du lien attendu sur ce cas ?",
+      "relances": [
+        "Compare le registre et chaque assemblage séparément.",
+        "Qu’est-ce qu’un autre cas pourrait encore mettre à l’épreuve ?"
+      ],
+      "elements": [
+        "On peut décrire une divergence d’identité avant de chercher ce qui l’a causée."
+      ],
+      "appreciation": [
+        "S’appuie sur le cas et délimite la portée du constat."
+      ],
+      "transfert": "Propose un changement de donnée qui mette à l’épreuve ton explication.",
+      "niveau": "atelier",
+      "observation": true
+    },
+    {
+      "id": "references-invariant-observe",
+      "laboratoire": "references",
+      "competence": "O",
+      "objectif": "Invariant signalé",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quelle propriété des instances ou de leurs liens le contrôle signale-t-il ?",
+      "relances": [
+        "Compare l’état observé à l’invariant indiqué.",
+        "Qu’est-ce qu’un autre cas pourrait encore mettre à l’épreuve ?"
+      ],
+      "elements": [
+        "Les valeurs égales ne suffisent pas à établir une identité. La propriété signalée dépend du cas."
+      ],
+      "appreciation": [
+        "S’appuie sur le cas et délimite la portée du constat."
+      ],
+      "transfert": "Propose un changement de donnée qui mette à l’épreuve ton explication.",
+      "niveau": "atelier",
+      "observation": true
+    },
+    {
+      "id": "sql-cas-conforme",
+      "laboratoire": "sql",
+      "competence": "O",
+      "objectif": "Cas conforme",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Pourquoi les lignes obtenues sont-elles cohérentes avec le contrat de ce cas ?",
+      "relances": [
+        "Justifie une ligne ou un groupe depuis les données et le prédicat.",
+        "Qu’est-ce qu’un autre cas pourrait encore mettre à l’épreuve ?"
+      ],
+      "elements": [
+        "On peut retracer les emprunts ou les groupes attendus. L’ordre observé ne suffit pas à garantir l’ordre sur tout jeu."
+      ],
+      "appreciation": [
+        "S’appuie sur le cas et délimite la portée du constat."
+      ],
+      "transfert": "Propose un changement de donnée qui mette à l’épreuve ton explication.",
+      "niveau": "atelier",
+      "observation": true
+    },
+    {
+      "id": "sql-ecart-observe",
+      "laboratoire": "sql",
+      "competence": "O",
+      "objectif": "Écart observé",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quelle ligne, multiplicité ou position distingue le résultat observé de l’attendu ?",
+      "relances": [
+        "Compare d’abord l’effectif, puis les valeurs et leur ordre.",
+        "Qu’est-ce qu’un autre cas pourrait encore mettre à l’épreuve ?"
+      ],
+      "elements": [
+        "Un écart observé conduit à tester séparément la relation, le filtre et la projection, sans présumer la cause."
+      ],
+      "appreciation": [
+        "S’appuie sur le cas et délimite la portée du constat."
+      ],
+      "transfert": "Propose un changement de donnée qui mette à l’épreuve ton explication.",
+      "niveau": "atelier",
+      "observation": true
+    },
+    {
+      "id": "sql-invariant-observe",
+      "laboratoire": "sql",
+      "competence": "O",
+      "objectif": "Invariant signalé",
+      "contrats": [
+        "initial",
+        "transfert"
+      ],
+      "activite": "Quelle propriété du tableau est signalée par le contrôle indépendant ?",
+      "relances": [
+        "Relis le type, la structure ou l’ordre attendu dans le diagnostic.",
+        "Qu’est-ce qu’un autre cas pourrait encore mettre à l’épreuve ?"
+      ],
+      "elements": [
+        "Une valeur numériquement égale peut être d’un type différent. On doit identifier la propriété effectivement signalée."
+      ],
+      "appreciation": [
+        "S’appuie sur le cas et délimite la portée du constat."
+      ],
+      "transfert": "Propose un changement de donnée qui mette à l’épreuve ton explication.",
+      "niveau": "atelier",
+      "observation": true
+    }
+  ]
+}

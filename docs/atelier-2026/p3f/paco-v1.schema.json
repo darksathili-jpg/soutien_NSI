@@ -1,0 +1,1069 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "questions": {
+          "type": "array",
+          "minItems": 36,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "laboratoire": {
+                "enum": [
+                  "rle",
+                  "references",
+                  "sql"
+                ]
+              },
+              "competence": {
+                "enum": [
+                  "P",
+                  "A",
+                  "C",
+                  "O"
+                ]
+              },
+              "objectif": {
+                "type": "string",
+                "minLength": 1
+              },
+              "contrats": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "initial",
+                    "transfert"
+                  ]
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "activite": {
+                "type": "string",
+                "minLength": 1
+              },
+              "relances": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 2
+              },
+              "elements": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1
+              },
+              "appreciation": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1
+              },
+              "transfert": {
+                "type": "string",
+                "minLength": 1
+              },
+              "niveau": {
+                "enum": [
+                  "atelier",
+                  "approfondissement"
+                ]
+              },
+              "observation": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "laboratoire",
+              "competence",
+              "objectif",
+              "contrats",
+              "activite",
+              "relances",
+              "elements",
+              "appreciation",
+              "transfert",
+              "niveau"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "version",
+        "questions"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "entrees": {
+          "type": "array",
+          "maxItems": 500,
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "annotation",
+                  "preparation",
+                  "autoevaluation",
+                  "autoexplication",
+                  "hypothese",
+                  "strategie",
+                  "appreciation",
+                  "observation"
+                ]
+              },
+              "auteur": {
+                "enum": [
+                  "eleve",
+                  "moteur",
+                  "enseignant"
+                ]
+              },
+              "contexte": {
+                "type": "object",
+                "properties": {
+                  "laboratoire": {
+                    "enum": [
+                      "rle",
+                      "references",
+                      "sql"
+                    ]
+                  },
+                  "contrat": {
+                    "enum": [
+                      "initial",
+                      "transfert"
+                    ]
+                  },
+                  "essai": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^[a-zA-Z0-9_-]{1,80}$"
+                  },
+                  "cas": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 1,
+                    "maximum": 100
+                  },
+                  "etat": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 159
+                  },
+                  "question": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^[a-z-]{1,50}$"
+                  }
+                },
+                "required": [
+                  "laboratoire",
+                  "contrat",
+                  "essai",
+                  "cas",
+                  "etat",
+                  "question"
+                ],
+                "additionalProperties": false,
+                "allOf": [
+                  {
+                    "if": {
+                      "properties": {
+                        "cas": {
+                          "type": "integer"
+                        }
+                      }
+                    },
+                    "then": {
+                      "properties": {
+                        "essai": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "if": {
+                      "properties": {
+                        "etat": {
+                          "type": "integer"
+                        }
+                      }
+                    },
+                    "then": {
+                      "properties": {
+                        "cas": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "if": {
+                      "properties": {
+                        "question": {
+                          "enum": [
+                            "rle-observation",
+                            "references-observation",
+                            "sql-observation",
+                            "rle-cas-conforme",
+                            "rle-ecart-observe",
+                            "rle-invariant-observe",
+                            "references-cas-conforme",
+                            "references-ecart-observe",
+                            "references-invariant-observe",
+                            "sql-cas-conforme",
+                            "sql-ecart-observe",
+                            "sql-invariant-observe"
+                          ]
+                        }
+                      }
+                    },
+                    "then": {
+                      "properties": {
+                        "cas": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "texte": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100000,
+                "pattern": "\\S"
+              },
+              "instantane": {
+                "type": "object",
+                "properties": {
+                  "version": {
+                    "const": 1
+                  },
+                  "extrait": {
+                    "type": "string",
+                    "maxLength": 1000
+                  },
+                  "etat": {
+                    "oneOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "source": {
+                            "const": "python"
+                          },
+                          "phase": {
+                            "type": "string"
+                          },
+                          "ligne": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 100000
+                          },
+                          "fonction": {
+                            "type": "string"
+                          },
+                          "variables": {
+                            "type": "object"
+                          }
+                        },
+                        "required": [
+                          "source",
+                          "phase",
+                          "ligne",
+                          "fonction",
+                          "variables"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "source": {
+                            "const": "harnais"
+                          },
+                          "phase": {
+                            "type": "string"
+                          },
+                          "liens": {
+                            "type": "array",
+                            "minItems": 3,
+                            "maxItems": 3,
+                            "items": {
+                              "type": "array",
+                              "maxItems": 20,
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "instance": {
+                                    "type": "integer",
+                                    "minimum": 1,
+                                    "maximum": 100
+                                  },
+                                  "x": {
+                                    "type": "number"
+                                  }
+                                },
+                                "required": [
+                                  "instance",
+                                  "x"
+                                ],
+                                "additionalProperties": false
+                              }
+                            }
+                          },
+                          "ancien": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 100
+                          }
+                        },
+                        "required": [
+                          "source",
+                          "phase",
+                          "liens",
+                          "ancien"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "source": {
+                            "const": "sqlite-guide"
+                          },
+                          "phase": {
+                            "type": "string"
+                          },
+                          "requete": {
+                            "type": "string"
+                          },
+                          "colonnes": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "lignes": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": [
+                                  "string",
+                                  "number",
+                                  "null"
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        "required": [
+                          "source",
+                          "phase",
+                          "requete",
+                          "colonnes",
+                          "lignes"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "version",
+                  "extrait",
+                  "etat"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "type",
+              "auteur",
+              "contexte",
+              "texte"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "annotation"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "auteur": {
+                      "const": "eleve"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "preparation"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "auteur": {
+                      "const": "eleve"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "autoevaluation"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "auteur": {
+                      "const": "eleve"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "autoexplication"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "auteur": {
+                      "const": "eleve"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "hypothese"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "auteur": {
+                      "const": "eleve"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "strategie"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "auteur": {
+                      "const": "eleve"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "appreciation"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "auteur": {
+                      "const": "enseignant"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "observation"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "auteur": {
+                      "const": "moteur"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "laboratoire": {
+                          "const": "rle"
+                        }
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "instantane": {
+                      "properties": {
+                        "etat": {
+                          "properties": {
+                            "source": {
+                              "const": "python"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "laboratoire": {
+                          "const": "references"
+                        }
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "instantane": {
+                      "properties": {
+                        "etat": {
+                          "properties": {
+                            "source": {
+                              "const": "harnais"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "laboratoire": {
+                          "const": "sql"
+                        }
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "instantane": {
+                      "properties": {
+                        "etat": {
+                          "properties": {
+                            "source": {
+                              "const": "sqlite-guide"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "required": [
+                    "instantane"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "type": {
+                      "const": "annotation"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "observation"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "essai": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "const": "annotation"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "etat": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "not": {
+                        "const": "annotation"
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "etat": {
+                          "const": null
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "not": {
+                        "enum": [
+                          "preparation",
+                          "autoevaluation",
+                          "appreciation"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "question": {
+                          "const": null
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "required": [
+                    "instantane"
+                  ],
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "laboratoire": {
+                          "const": "sql"
+                        }
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "contrat": {
+                          "const": "initial"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "enum": [
+                        "preparation",
+                        "autoevaluation",
+                        "appreciation"
+                      ]
+                    },
+                    "contexte": {
+                      "properties": {
+                        "laboratoire": {
+                          "const": "rle"
+                        },
+                        "contrat": {
+                          "const": "initial"
+                        }
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "question": {
+                          "enum": [
+                            "rle-compteur",
+                            "rle-fraction",
+                            "rle-frontiere",
+                            "rle-decode",
+                            "rle-vide",
+                            "rle-invariant",
+                            "rle-taille",
+                            "rle-alternance",
+                            "rle-comparaison",
+                            "rle-preuve",
+                            "rle-transfert",
+                            "rle-observation",
+                            "rle-cas-conforme",
+                            "rle-ecart-observe",
+                            "rle-invariant-observe"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "enum": [
+                        "preparation",
+                        "autoevaluation",
+                        "appreciation"
+                      ]
+                    },
+                    "contexte": {
+                      "properties": {
+                        "laboratoire": {
+                          "const": "rle"
+                        },
+                        "contrat": {
+                          "const": "transfert"
+                        }
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "question": {
+                          "enum": [
+                            "rle-compteur",
+                            "rle-fraction",
+                            "rle-frontiere",
+                            "rle-decode",
+                            "rle-vide",
+                            "rle-invariant",
+                            "rle-taille",
+                            "rle-alternance",
+                            "rle-comparaison",
+                            "rle-preuve",
+                            "rle-transfert",
+                            "rle-observation",
+                            "rle-cas-conforme",
+                            "rle-ecart-observe",
+                            "rle-invariant-observe"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "enum": [
+                        "preparation",
+                        "autoevaluation",
+                        "appreciation"
+                      ]
+                    },
+                    "contexte": {
+                      "properties": {
+                        "laboratoire": {
+                          "const": "references"
+                        },
+                        "contrat": {
+                          "const": "initial"
+                        }
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "question": {
+                          "enum": [
+                            "references-identite",
+                            "references-mutation",
+                            "references-remplacement",
+                            "references-graphe",
+                            "references-experience",
+                            "references-tranche",
+                            "references-egalite",
+                            "references-temoin",
+                            "references-copie",
+                            "references-observation",
+                            "references-cas-conforme",
+                            "references-ecart-observe",
+                            "references-invariant-observe"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "enum": [
+                        "preparation",
+                        "autoevaluation",
+                        "appreciation"
+                      ]
+                    },
+                    "contexte": {
+                      "properties": {
+                        "laboratoire": {
+                          "const": "references"
+                        },
+                        "contrat": {
+                          "const": "transfert"
+                        }
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "question": {
+                          "enum": [
+                            "references-identite",
+                            "references-mutation",
+                            "references-remplacement",
+                            "references-graphe",
+                            "references-experience",
+                            "references-egalite",
+                            "references-temoin",
+                            "references-operation",
+                            "references-transfert",
+                            "references-copie",
+                            "references-observation",
+                            "references-cas-conforme",
+                            "references-ecart-observe",
+                            "references-invariant-observe"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "enum": [
+                        "preparation",
+                        "autoevaluation",
+                        "appreciation"
+                      ]
+                    },
+                    "contexte": {
+                      "properties": {
+                        "laboratoire": {
+                          "const": "sql"
+                        },
+                        "contrat": {
+                          "const": "initial"
+                        }
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "question": {
+                          "enum": [
+                            "sql-pk",
+                            "sql-fk",
+                            "sql-jointure",
+                            "sql-predicat",
+                            "sql-projection",
+                            "sql-test",
+                            "sql-tri",
+                            "sql-alternative",
+                            "sql-vide",
+                            "sql-observation",
+                            "sql-cas-conforme",
+                            "sql-ecart-observe",
+                            "sql-invariant-observe"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "enum": [
+                        "preparation",
+                        "autoevaluation",
+                        "appreciation"
+                      ]
+                    },
+                    "contexte": {
+                      "properties": {
+                        "laboratoire": {
+                          "const": "sql"
+                        },
+                        "contrat": {
+                          "const": "transfert"
+                        }
+                      }
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "contexte": {
+                      "properties": {
+                        "question": {
+                          "enum": [
+                            "sql-pk",
+                            "sql-fk",
+                            "sql-jointure",
+                            "sql-projection",
+                            "sql-test",
+                            "sql-tri",
+                            "sql-agregation",
+                            "sql-vide",
+                            "sql-transfert",
+                            "sql-observation",
+                            "sql-cas-conforme",
+                            "sql-ecart-observe",
+                            "sql-invariant-observe"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "required": [
+        "version",
+        "entrees"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}
