@@ -18,7 +18,7 @@ Base locale `4cd9c76f3b9cfed0dcb16f86a296b725459a19e9`. Base publique `aca967b25
 | RF12 | PASS | Parcours avec transfert effectif, modes de correction et relances de l’oral. [Parcours](recette/p3fr/interface.log) |
 | RF13 | PASS | Export et réouverture d’annotation authentique, import invalide rejeté, carnet à 2 Mio réimporté à l’octet près. [Carnet](recette/p3fr/carnet-synthetique.json) · [Frontière](recette/p3fr/volume.json) |
 | RF14 | PASS | [79 originaux](recette/p3fr/integrite.json) et 308 fichiers 2025 vérifiés. |
-| RF15 | À VÉRIFIER | Vérification de l’accessibilité GitHub attendue. |
+| RF15 | PASS | Dossier de revue vérifié publiquement. Voir l’attestation de transfert. |
 
 ## Captures
 
@@ -27,3 +27,9 @@ Base locale `4cd9c76f3b9cfed0dcb16f86a296b725459a19e9`. Base publique `aca967b25
 ## Décision proposée
 
 Soumettre la fidélité et l’intégration graphique à ChatGPT et au propriétaire. **G337 est vérifié sur l’identité des fichiers et l’intégration technique. R13 reste PARTIEL** jusqu’à la revue artistique indépendante. **G161 reste BLOCKED et G344 reste PARTIEL**. La conservation durable du carnet et des brouillons via le stockage P2-H devra constituer une barrière bloquante lors de P3-G. Avis favorable conditionnel pour P3-G après revue, sans l’engager à ce stade.
+
+## Attestation de transfert
+
+Les 73 changements sont confinés au dossier P3-F. Le transfert part du commit audité. Les 705 objets historiques et les fichiers nouveaux ou modifiés ont été confrontés à l’inventaire d’exclusion. Le SVG historique, déjà présent sur la branche publique précédente, est supprimé de l’arborescence active. Les deux planches intégrales, les originaux NSI et les corrections privées sont absents des ajouts.
+
+Les 154 fichiers courants du dossier P3-F ont été téléchargés anonymement et comparés octet par octet. La référence de `main` est restée inchangée. GitHub Pages reste configuré sur `main` et GitHub Actions indique zéro exécution pour `revue-p3fr`. [Livraison initiale vérifiée](https://github.com/darksathili-jpg/soutien_NSI/commit/2429e4a1c5a5786a45ae493f0a42df1dc8cb71dc)
