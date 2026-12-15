@@ -1,0 +1,11 @@
+import io
+from contextlib import redirect_stdout
+from corriges import *
+
+CASES = [('balise("NSI")', None, 'N\nS\nI\n'), ('balise("")', None, ''), ('signal("AB")', None, 'Bip\nBip\nFin\n'), ('signal("")', None, 'Fin\n'), ('longueur("NSI")', 3, ''), ('longueur("")', 0, ''), ('numeros(4)', [1, 2, 3, 4], ''), ('numeros(0)', [], ''), ('decompte(3)', None, '3\n2\n1\nDécollage\n'), ('decompte(0)', None, 'Décollage\n'), ('pairs(5)', [0, 2, 4], ''), ('pairs(0)', [0], ''), ('journal("AB")', None, '0 A\n1 B\n'), ('journal("")', None, ''), ('(lambda t: (calibrer(t), t))([2,-1,0])', (None, [4, -2, 0]), ''), ('(lambda t: (calibrer(t), t))([])', (None, []), ''), ('ecarts([2,5,4])', [3, -1], ''), ('ecarts([])', [], ''), ('ecarts([1])', [], ''), ('alertes([2,5,8,5],5)', 1, ''), ('alertes([],5)', 0, ''), ('filtre([9,10,20,21,15])', [10, 20, 15], ''), ('filtre([])', [], ''), ('occurrences("Alliance","l")', 2, ''), ('occurrences("","a")', 0, ''), ('affiche(3)', None, '1\n2\n3\n'), ('affiche(0)', None, ''), ('cycles(10)', 4, ''), ('cycles(0)', 0, ''), ('cycles(9)', 3, ''), ('lire_while("AB")', None, 'A\nB\n'), ('lire_while("")', None, ''), ('total([4,-2,7])', 9, ''), ('total([])', 0, ''), ('moyenne([2,4,9])', 5.0, ''), ('moyenne([7])', 7.0, ''), ('maximum([-7,-2,-9])', -2, ''), ('maximum([5])', 5, ''), ('contient([4,8],8)', True, ''), ('contient([4,8],1)', False, ''), ('contient([],1)', False, ''), ('rectangle(2,3)', None, '***\n***\n'), ('rectangle(0,2)', None, ''), ('rectangle(2,0)', None, '\n\n'), ('somme_grille([[1,2],[],[3]])', 6, ''), ('somme_grille([])', 0, ''), ('anomalies([[1,-1],[-2,0]])', [(0, 1), (1, 0)], ''), ('anomalies([[]])', [], ''), ('triangle(3)', None, '*\n**\n***\n'), ('triangle_while(3)', None, '*\n**\n***\n'), ('triangleInverse(3)', None, '***\n**\n*\n'), ('triangle(0)', None, ''), ('triangle_while(0)', None, ''), ('triangleInverse(0)', None, ''), ('triangleGauche(3)', None, '  *\n **\n***\n'), ('triangleGauche(0)', None, ''), ('pyramide(5)', None, '  *\n ***\n*****\n'), ('pyramide(1)', None, '*\n')]
+for expr, expected, output in CASES:
+    buf = io.StringIO()
+    with redirect_stdout(buf):
+        actual = eval(expr)
+    assert actual == expected and buf.getvalue() == output, expr
+print(f"{len(CASES)} tests réussis")
