@@ -1,0 +1,25 @@
+MICROALBERT / SECTOR 7 — PARCOURS ET VOISINS
+Première NSI — 20 exercices et un bonus — 3 h 15
+
+DÉMARRAGE
+Décompresser l'archive et ouvrir index.html dans un navigateur moderne.
+Aucun serveur, CDN ou accès Internet requis pour les activités et simulations.
+Pour GitHub Pages, publier index.html et les deux scripts Python dans le dossier choisi.
+
+UTILISATION
+Mode Activités seules : énoncés, rédaction et suivi manuel.
+Mode Correction & cours : rappels, corrigés, tests, transfert et simulations.
+Télécharger le script élève, le compléter dans Thonny et décommenter les tests.
+Le script corrigé peut être exécuté directement : python TP_Parcours_corrige.py.
+Les réponses sont sauvegardées dans le navigateur si le stockage local est autorisé.
+Utiliser Exporter mes réponses pour conserver une copie indépendante.
+Les modes sombre, clair et vidéoprojecteur sont disponibles.
+
+SOURCES
+Fiche élève Word transmise précédemment ; corrigé Word et script élève joints à cette demande.
+Les 21 énoncés sont conservés. Les compléments pédagogiques sont ajoutés séparément.
+
+LIMITES
+Les simulateurs exécutent des algorithmes prédéfinis en JavaScript, pas le Python saisi.
+Le mode Activités masque les corrections sans assurer leur confidentialité.
+La navigation file:// étant bloquée dans l'environnement de test, Chromium a chargé le HTML directement avec stockage simulé. La persistance réelle et l'impression sont à confirmer sur le poste cible.

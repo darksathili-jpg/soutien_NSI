@@ -1,0 +1,8 @@
+RECETTE TECHNIQUE — MICROALBERT / SECTOR 7
+- 21 énoncés et corrections extraits des deux fichiers Word ; 7 sections.
+- 14 fonctions reprises du corrigé enseignant ; 51 instructions assert extraites du script élève, toutes exécutées avec succès sous Python.
+- 22 scénarios de simulation : résultats finaux contrôlés, navigation avant/arrière et réinitialisation.
+- Chromium : modes sujet/correction, ouverture/repli de toutes les corrections, recherche, progression, restauration depuis stockage simulé, téléchargements des scripts, affichage mobile à 390 px sans débordement horizontal.
+- 0 erreur JavaScript relevée durant cette recette.
+- Inspection visuelle de l'accueil et du laboratoire ; captures disponibles durant le développement.
+- Réserves : stockage navigateur réel et impression physique non qualifiés ; aucun moteur Python embarqué, pas de publication GitHub effectuée.
